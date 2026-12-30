@@ -1,0 +1,302 @@
+[
+  {
+    "id": "de-001",
+    "de": "die Voraussetzung",
+    "ja": "前提条件、必要条件",
+    "note": "複数形：Voraussetzungen"
+  },
+  {
+    "id": "de-002",
+    "de": "die Herausforderung",
+    "ja": "難題、挑戦",
+    "note": "複数形：Herausforderungen"
+  },
+  {
+    "id": "de-003",
+    "de": "die Maßnahme",
+    "ja": "措置、対策",
+    "note": "複数形：Maßnahmen"
+  },
+  {
+    "id": "de-004",
+    "de": "die Auswirkung",
+    "ja": "影響、作用（結果としての）",
+    "note": "複数形：Auswirkungen"
+  },
+  {
+    "id": "de-005",
+    "de": "die Absicht",
+    "ja": "意図、つもり",
+    "note": "複数形：Absichten"
+  },
+  {
+    "id": "de-006",
+    "de": "die Gelegenheit",
+    "ja": "機会、好機",
+    "note": "複数形：Gelegenheiten"
+  },
+  {
+    "id": "de-007",
+    "de": "die Rücksicht",
+    "ja": "配慮、思いやり",
+    "note": "Rücksicht auf + Akk.：〜への配慮"
+  },
+  {
+    "id": "de-008",
+    "de": "die Verantwortung",
+    "ja": "責任",
+    "note": "Verantwortung übernehmen：責任を引き受ける"
+  },
+  {
+    "id": "de-009",
+    "de": "die Vereinbarung",
+    "ja": "取り決め、合意",
+    "note": "複数形：Vereinbarungen"
+  },
+  {
+    "id": "de-010",
+    "de": "die Wahrnehmung",
+    "ja": "知覚、認識",
+    "note": "複数形：Wahrnehmungen"
+  },
+  {
+    "id": "de-011",
+    "de": "die Einstellung",
+    "ja": "考え方、態度；設定",
+    "note": "複数形：Einstellungen"
+  },
+  {
+    "id": "de-012",
+    "de": "die Bedeutung",
+    "ja": "意味、重要性",
+    "note": "複数形：Bedeutungen"
+  },
+  {
+    "id": "de-013",
+    "de": "der Zusammenhang",
+    "ja": "関連、文脈",
+    "note": "複数形：Zusammenhänge"
+  },
+  {
+    "id": "de-014",
+    "de": "der Aufwand",
+    "ja": "手間、労力、費用",
+    "note": "文脈によって時間・資源の投入を表す"
+  },
+  {
+    "id": "de-015",
+    "de": "der Anlass",
+    "ja": "きっかけ、理由、機会",
+    "note": "複数形：Anlässe"
+  },
+  {
+    "id": "de-016",
+    "de": "der Hinweis",
+    "ja": "指摘、注意、手がかり",
+    "note": "複数形：Hinweise"
+  },
+  {
+    "id": "de-017",
+    "de": "der Unterschied",
+    "ja": "違い、相違",
+    "note": "複数形：Unterschiede"
+  },
+  {
+    "id": "de-018",
+    "de": "der Vorteil",
+    "ja": "利点、有利な点",
+    "note": "複数形：Vorteile"
+  },
+  {
+    "id": "de-019",
+    "de": "der Mangel",
+    "ja": "不足、欠陥",
+    "note": "複数形：Mängel"
+  },
+  {
+    "id": "de-020",
+    "de": "der Eindruck",
+    "ja": "印象",
+    "note": "複数形：Eindrücke"
+  },
+  {
+    "id": "de-021",
+    "de": "der Anspruch",
+    "ja": "要求、権利、期待水準",
+    "note": "Anspruch auf + Akk.：〜に対する権利"
+  },
+  {
+    "id": "de-022",
+    "de": "das Verhalten",
+    "ja": "行動、振る舞い",
+    "note": "通常は単数で使用"
+  },
+  {
+    "id": "de-023",
+    "de": "das Ergebnis",
+    "ja": "結果、成果",
+    "note": "複数形：Ergebnisse"
+  },
+  {
+    "id": "de-024",
+    "de": "das Bedürfnis",
+    "ja": "欲求、必要性",
+    "note": "複数形：Bedürfnisse"
+  },
+  {
+    "id": "de-025",
+    "de": "das Verhältnis",
+    "ja": "関係、比率",
+    "note": "複数形：Verhältnisse"
+  },
+  {
+    "id": "de-026",
+    "de": "das Hindernis",
+    "ja": "障害、妨げ",
+    "note": "複数形：Hindernisse"
+  },
+  {
+    "id": "de-027",
+    "de": "das Bewusstsein",
+    "ja": "意識、自覚",
+    "note": ""
+  },
+  {
+    "id": "de-028",
+    "de": "berücksichtigen",
+    "ja": "考慮する",
+    "note": "他動詞：etwas berücksichtigen"
+  },
+  {
+    "id": "de-029",
+    "de": "vermeiden",
+    "ja": "避ける",
+    "note": "vermeiden – vermied – vermieden"
+  },
+  {
+    "id": "de-030",
+    "de": "verzichten",
+    "ja": "断念する、〜なしで済ませる",
+    "note": "auf + Akk."
+  },
+  {
+    "id": "de-031",
+    "de": "erfordern",
+    "ja": "必要とする、要求する",
+    "note": "etwas erfordern"
+  },
+  {
+    "id": "de-032",
+    "de": "ermöglichen",
+    "ja": "可能にする",
+    "note": "jemandem etwas ermöglichen"
+  },
+  {
+    "id": "de-033",
+    "de": "beurteilen",
+    "ja": "評価する、判断する",
+    "note": "etwas beurteilen"
+  },
+  {
+    "id": "de-034",
+    "de": "überzeugen",
+    "ja": "納得させる、説得する",
+    "note": "jemanden von + Dat. überzeugen"
+  },
+  {
+    "id": "de-035",
+    "de": "feststellen",
+    "ja": "確認する、突き止める",
+    "note": "分離動詞：stellt fest"
+  },
+  {
+    "id": "de-036",
+    "de": "annehmen",
+    "ja": "受け入れる、仮定する",
+    "note": "分離動詞：nimmt an"
+  },
+  {
+    "id": "de-037",
+    "de": "ablehnen",
+    "ja": "拒否する、断る",
+    "note": "分離動詞：lehnt ab"
+  },
+  {
+    "id": "de-038",
+    "de": "sich bemühen",
+    "ja": "努力する、努める",
+    "note": "sich um + Akk. bemühen"
+  },
+  {
+    "id": "de-039",
+    "de": "sich ergeben",
+    "ja": "生じる、結果として得られる",
+    "note": "文脈によっては「降伏する」"
+  },
+  {
+    "id": "de-040",
+    "de": "bestehen",
+    "ja": "存在する；合格する",
+    "note": "aus + Dat.：〜から成る"
+  },
+  {
+    "id": "de-041",
+    "de": "beitragen",
+    "ja": "寄与する、貢献する",
+    "note": "分離動詞：zu + Dat. beitragen"
+  },
+  {
+    "id": "de-042",
+    "de": "entstehen",
+    "ja": "生じる、発生する",
+    "note": "entstehen – entstand – entstanden"
+  },
+  {
+    "id": "de-043",
+    "de": "erheblich",
+    "ja": "かなりの、著しい",
+    "note": ""
+  },
+  {
+    "id": "de-044",
+    "de": "wesentlich",
+    "ja": "本質的な、重要な；かなり",
+    "note": ""
+  },
+  {
+    "id": "de-045",
+    "de": "verfügbar",
+    "ja": "利用できる、入手可能な",
+    "note": ""
+  },
+  {
+    "id": "de-046",
+    "de": "zuverlässig",
+    "ja": "信頼できる、確実な",
+    "note": ""
+  },
+  {
+    "id": "de-047",
+    "de": "geeignet",
+    "ja": "適した、適切な",
+    "note": "für + Akk. geeignet"
+  },
+  {
+    "id": "de-048",
+    "de": "ausreichend",
+    "ja": "十分な、十分に",
+    "note": ""
+  },
+  {
+    "id": "de-049",
+    "de": "allerdings",
+    "ja": "ただし、もっとも；確かに",
+    "note": ""
+  },
+  {
+    "id": "de-050",
+    "de": "inzwischen",
+    "ja": "その間に、今では",
+    "note": ""
+  }
+]
