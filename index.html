@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#173b35">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="manifest" href="./manifest.webmanifest?v=0.1.0">
-<link rel="apple-touch-icon" href="./icon-192.png?v=0.1.0">
+<link rel="manifest" href="./manifest.webmanifest?v=0.2.0">
+<link rel="apple-touch-icon" href="./icon-192.png?v=0.2.0">
 <title>Deutsch Trainer</title>
 <style>
 :root{color-scheme:light;--ink:#173b35;--accent:#24765e;--muted:#59716b;--bg:#edf3ef;--line:#d7e2dc;--paper:#fff}
@@ -16,27 +16,52 @@ main{max-width:520px;margin:auto}header{display:flex;justify-content:space-betwe
 .stats{display:flex;gap:12px;justify-content:space-between;margin:14px 0 18px;font-size:14px;color:var(--muted)}.stats strong{color:var(--ink);font-variant-numeric:tabular-nums}
 .flashcard{background:var(--paper);border:1px solid var(--line);border-radius:22px;min-height:254px;padding:25px 20px;display:flex;flex-direction:column;justify-content:center;text-align:center;box-shadow:0 5px 20px #173b3509;overflow-wrap:anywhere}.flashcard .label{font-size:13px;color:var(--muted);margin-bottom:10px}.word{font-size:clamp(26px,7.3vw,38px);font-weight:680;letter-spacing:-.7px;line-height:1.22;margin:8px 0}.answer{border-top:1px solid var(--line);padding-top:18px;margin-top:24px}.meaning{font-size:23px;font-weight:650;line-height:1.45}.note{font-size:14px;color:var(--muted);margin:10px 0 0}.hint{font-size:14px;margin-top:24px;color:var(--muted)}
 .actions{margin-top:18px}button{display:block;width:100%;min-height:56px;border:0;border-radius:13px;font:inherit;font-weight:650;padding:12px 15px;background:var(--accent);color:white;cursor:pointer;touch-action:manipulation}button:active{filter:brightness(.91)}button:focus-visible{outline:3px solid #82baab;outline-offset:3px}button:disabled{opacity:.45;cursor:default}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.miss{background:#fff;color:#a84736;border:1px solid #d8b2a8}.secondary{color:var(--ink);background:transparent;border:1px solid var(--line);margin-top:10px}.quiet{background:transparent;color:var(--muted);font-size:14px;min-height:44px;margin-top:16px}.summary{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:24px;text-align:center}.summary h2{margin:0 0 6px;font-size:25px}.summary p{color:var(--muted)}.totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}.total{background:var(--bg);padding:15px 6px;border-radius:12px}.total strong{display:block;font-size:32px;line-height:1.3}.total span{font-size:14px;color:var(--muted)}footer{color:var(--muted);text-align:center;font-size:12px;margin-top:22px} [hidden]{display:none!important}.error{color:#983a2b}
+ 
+.setup{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:14px}
+.setup label{display:block;font-size:14px;font-weight:650;margin:18px 0 7px}.setup label:first-child{margin-top:0}
+select,input[type=number]{font:inherit;color:var(--ink);background:#f8faf9;border:1px solid var(--line);border-radius:10px;padding:12px;width:100%;min-height:48px}
+.presets{display:flex;gap:8px;margin:9px 0 4px}.presets button{min-height:40px;font-size:14px;padding:7px;background:#edf3ef;color:var(--ink);border:1px solid var(--line)}.presets button[aria-pressed=true]{background:var(--ink);color:white}
+.setstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:16px 0 0}
+.setstats div{text-align:center;background:var(--bg);border-radius:9px;padding:9px 2px}.setstats strong{display:block;font-size:21px;line-height:1.2}.setstats span{font-size:11px;color:var(--muted)}
+.count-hint{font-size:13px;color:var(--muted);margin:8px 0 16px}.resume{margin-bottom:14px}.resume p{font-size:14px;color:var(--muted);margin:0 0 10px}
+.choices{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.choices button{font-size:clamp(12px,3.6vw,15px);padding:10px 3px;min-height:58px}.partial{background:#fff8eb;color:#946416;border:1px solid #e5c58b}
+.example{margin-top:18px;padding:14px 12px;text-align:left;background:#f2f6f3;border-radius:12px}.example .label{margin:0 0 6px}.example-de{font-size:18px;line-height:1.45;font-weight:550}.example-ja{font-size:14px;color:#546c64;margin-top:5px}
+.totals{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.total span{font-size:12px}.total strong{font-size:28px}.stats{font-size:13px;gap:5px}
 </style>
 </head>
 <body><main>
-<header><div><h1>Deutsch Trainer</h1><p>ドイツ語 → 日本語</p></div><span class="version">v0.1</span></header>
+<header><div><h1>Deutsch Trainer</h1><p>ドイツ語 → 日本語</p></div><span class="version">v0.2</span></header>
 <div id="loading" role="status">教材を読み込み中…</div>
+<section id="menu" hidden>
+<div class="setup resume" id="resume-box" hidden><p id="resume-info"></p><button id="resume">途中から再開</button></div>
+<div class="setup">
+<label for="set-select">単語セット</label><select id="set-select"></select>
+<div class="setstats">
+<div><strong id="set-new">0</strong><span>未学習</span></div><div><strong id="set-know">0</strong><span>覚えた</span></div><div><strong id="set-partial">0</strong><span>うろ覚え</span></div><div><strong id="set-miss">0</strong><span>覚えていない</span></div>
+</div>
+<label for="mode-select">出題対象</label><select id="mode-select"><option value="all">全体（未学習優先）</option><option value="new">未学習のみ</option><option value="miss">覚えていないもののみ</option><option value="partial">うろ覚えのみ</option><option value="weak">うろ覚え＋覚えていない</option><option value="know">覚えたもののみ</option></select>
+<label for="count">1回の問題数</label>
+<input id="count" type="number" inputmode="numeric" min="1" step="1" value="10">
+<div class="presets"><button id="preset-10" type="button">10問</button><button id="preset-20" type="button">20問</button><button id="preset-all" type="button">全部</button></div>
+<p id="count-hint" class="count-hint" role="status"></p><button id="start">学習開始</button>
+</div></section>
 <section id="study" hidden>
-<div class="progress-row"><span id="round">全50語</span><span id="position"></span></div>
-<div class="track" role="progressbar" aria-label="進捗" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0"><div id="bar" class="fill"></div></div>
-<div class="stats"><span>覚えた <strong id="ok">0</strong></span><span>要復習 <strong id="ng">0</strong></span></div>
+<div class="progress-row"><span id="round"></span><span id="position"></span></div>
+<div class="track" role="progressbar" aria-label="進捗" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><div id="bar" class="fill"></div></div>
+<div class="stats"><span>覚えた <strong id="ok">0</strong></span><span>うろ覚え <strong id="part">0</strong></span><span>未習得 <strong id="ng">0</strong></span></div>
 <div class="flashcard">
 <div class="label">意味を思い出してください</div><h2 id="word" class="word" lang="de"></h2>
 <div id="hint" class="hint">日本語の意味を思い浮かべてから答えを確認</div>
-<div id="answer" class="answer" hidden aria-live="polite"><div class="meaning" id="meaning"></div><p class="note" id="note"></p></div>
+<div id="answer" class="answer" hidden aria-live="polite"><div class="meaning" id="meaning"></div><p class="note" id="note"></p>
+<div class="example"><div class="label">例文</div><div class="example-de" id="example" lang="de"></div><div class="example-ja" id="example-ja"></div></div></div>
 </div>
-<div class="actions"><button id="reveal">答えを見る</button><div id="choices" class="choices" hidden><button id="miss" class="miss">覚えていない</button><button id="know">覚えた</button></div></div>
-<button class="quiet" id="restart">最初からやり直す</button>
+<div class="actions"><button id="reveal">答えを見る</button><div id="choices" class="choices" hidden><button id="miss" class="miss">覚えていない</button><button id="partial" class="partial">うろ覚え</button><button id="know">覚えた</button></div></div>
+<button class="quiet" id="back">中断してメニューへ</button>
 </section>
 <section id="finished" class="summary" hidden>
-<h2>一巡完了</h2><p id="summary-title"></p>
-<div class="totals"><div class="total"><strong id="final-ok"></strong><span>覚えた</span></div><div class="total"><strong id="final-ng"></strong><span>要復習</span></div></div>
-<button id="review">要復習だけを練習</button><button id="again" class="secondary">全50語をもう一度</button>
+<h2>学習終了</h2><p id="summary-title"></p>
+<div class="totals"><div class="total"><strong id="final-ok"></strong><span>覚えた</span></div><div class="total"><strong id="final-part"></strong><span>うろ覚え</span></div><div class="total"><strong id="final-ng"></strong><span>覚えていない</span></div></div>
+<button id="review">今回の要復習をもう一度</button><button id="again" class="secondary">同じ条件で次の学習</button><button id="finish-menu" class="quiet">メニューへ</button>
 </section>
 <footer><span id="offline" role="status">オフライン準備を確認中</span><span id="saved"></span></footer>
-</main><script src="./app.js?v=0.1.0" defer></script></body></html>
+</main><script src="./app.js?v=0.2.0" defer></script></body></html>

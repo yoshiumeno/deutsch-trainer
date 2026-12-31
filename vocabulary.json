@@ -1,302 +1,817 @@
-[
-  {
-    "id": "de-001",
-    "de": "die Voraussetzung",
-    "ja": "前提条件、必要条件",
-    "note": "複数形：Voraussetzungen"
-  },
-  {
-    "id": "de-002",
-    "de": "die Herausforderung",
-    "ja": "難題、挑戦",
-    "note": "複数形：Herausforderungen"
-  },
-  {
-    "id": "de-003",
-    "de": "die Maßnahme",
-    "ja": "措置、対策",
-    "note": "複数形：Maßnahmen"
-  },
-  {
-    "id": "de-004",
-    "de": "die Auswirkung",
-    "ja": "影響、作用（結果としての）",
-    "note": "複数形：Auswirkungen"
-  },
-  {
-    "id": "de-005",
-    "de": "die Absicht",
-    "ja": "意図、つもり",
-    "note": "複数形：Absichten"
-  },
-  {
-    "id": "de-006",
-    "de": "die Gelegenheit",
-    "ja": "機会、好機",
-    "note": "複数形：Gelegenheiten"
-  },
-  {
-    "id": "de-007",
-    "de": "die Rücksicht",
-    "ja": "配慮、思いやり",
-    "note": "Rücksicht auf + Akk.：〜への配慮"
-  },
-  {
-    "id": "de-008",
-    "de": "die Verantwortung",
-    "ja": "責任",
-    "note": "Verantwortung übernehmen：責任を引き受ける"
-  },
-  {
-    "id": "de-009",
-    "de": "die Vereinbarung",
-    "ja": "取り決め、合意",
-    "note": "複数形：Vereinbarungen"
-  },
-  {
-    "id": "de-010",
-    "de": "die Wahrnehmung",
-    "ja": "知覚、認識",
-    "note": "複数形：Wahrnehmungen"
-  },
-  {
-    "id": "de-011",
-    "de": "die Einstellung",
-    "ja": "考え方、態度；設定",
-    "note": "複数形：Einstellungen"
-  },
-  {
-    "id": "de-012",
-    "de": "die Bedeutung",
-    "ja": "意味、重要性",
-    "note": "複数形：Bedeutungen"
-  },
-  {
-    "id": "de-013",
-    "de": "der Zusammenhang",
-    "ja": "関連、文脈",
-    "note": "複数形：Zusammenhänge"
-  },
-  {
-    "id": "de-014",
-    "de": "der Aufwand",
-    "ja": "手間、労力、費用",
-    "note": "文脈によって時間・資源の投入を表す"
-  },
-  {
-    "id": "de-015",
-    "de": "der Anlass",
-    "ja": "きっかけ、理由、機会",
-    "note": "複数形：Anlässe"
-  },
-  {
-    "id": "de-016",
-    "de": "der Hinweis",
-    "ja": "指摘、注意、手がかり",
-    "note": "複数形：Hinweise"
-  },
-  {
-    "id": "de-017",
-    "de": "der Unterschied",
-    "ja": "違い、相違",
-    "note": "複数形：Unterschiede"
-  },
-  {
-    "id": "de-018",
-    "de": "der Vorteil",
-    "ja": "利点、有利な点",
-    "note": "複数形：Vorteile"
-  },
-  {
-    "id": "de-019",
-    "de": "der Mangel",
-    "ja": "不足、欠陥",
-    "note": "複数形：Mängel"
-  },
-  {
-    "id": "de-020",
-    "de": "der Eindruck",
-    "ja": "印象",
-    "note": "複数形：Eindrücke"
-  },
-  {
-    "id": "de-021",
-    "de": "der Anspruch",
-    "ja": "要求、権利、期待水準",
-    "note": "Anspruch auf + Akk.：〜に対する権利"
-  },
-  {
-    "id": "de-022",
-    "de": "das Verhalten",
-    "ja": "行動、振る舞い",
-    "note": "通常は単数で使用"
-  },
-  {
-    "id": "de-023",
-    "de": "das Ergebnis",
-    "ja": "結果、成果",
-    "note": "複数形：Ergebnisse"
-  },
-  {
-    "id": "de-024",
-    "de": "das Bedürfnis",
-    "ja": "欲求、必要性",
-    "note": "複数形：Bedürfnisse"
-  },
-  {
-    "id": "de-025",
-    "de": "das Verhältnis",
-    "ja": "関係、比率",
-    "note": "複数形：Verhältnisse"
-  },
-  {
-    "id": "de-026",
-    "de": "das Hindernis",
-    "ja": "障害、妨げ",
-    "note": "複数形：Hindernisse"
-  },
-  {
-    "id": "de-027",
-    "de": "das Bewusstsein",
-    "ja": "意識、自覚",
-    "note": ""
-  },
-  {
-    "id": "de-028",
-    "de": "berücksichtigen",
-    "ja": "考慮する",
-    "note": "他動詞：etwas berücksichtigen"
-  },
-  {
-    "id": "de-029",
-    "de": "vermeiden",
-    "ja": "避ける",
-    "note": "vermeiden – vermied – vermieden"
-  },
-  {
-    "id": "de-030",
-    "de": "verzichten",
-    "ja": "断念する、〜なしで済ませる",
-    "note": "auf + Akk."
-  },
-  {
-    "id": "de-031",
-    "de": "erfordern",
-    "ja": "必要とする、要求する",
-    "note": "etwas erfordern"
-  },
-  {
-    "id": "de-032",
-    "de": "ermöglichen",
-    "ja": "可能にする",
-    "note": "jemandem etwas ermöglichen"
-  },
-  {
-    "id": "de-033",
-    "de": "beurteilen",
-    "ja": "評価する、判断する",
-    "note": "etwas beurteilen"
-  },
-  {
-    "id": "de-034",
-    "de": "überzeugen",
-    "ja": "納得させる、説得する",
-    "note": "jemanden von + Dat. überzeugen"
-  },
-  {
-    "id": "de-035",
-    "de": "feststellen",
-    "ja": "確認する、突き止める",
-    "note": "分離動詞：stellt fest"
-  },
-  {
-    "id": "de-036",
-    "de": "annehmen",
-    "ja": "受け入れる、仮定する",
-    "note": "分離動詞：nimmt an"
-  },
-  {
-    "id": "de-037",
-    "de": "ablehnen",
-    "ja": "拒否する、断る",
-    "note": "分離動詞：lehnt ab"
-  },
-  {
-    "id": "de-038",
-    "de": "sich bemühen",
-    "ja": "努力する、努める",
-    "note": "sich um + Akk. bemühen"
-  },
-  {
-    "id": "de-039",
-    "de": "sich ergeben",
-    "ja": "生じる、結果として得られる",
-    "note": "文脈によっては「降伏する」"
-  },
-  {
-    "id": "de-040",
-    "de": "bestehen",
-    "ja": "存在する；合格する",
-    "note": "aus + Dat.：〜から成る"
-  },
-  {
-    "id": "de-041",
-    "de": "beitragen",
-    "ja": "寄与する、貢献する",
-    "note": "分離動詞：zu + Dat. beitragen"
-  },
-  {
-    "id": "de-042",
-    "de": "entstehen",
-    "ja": "生じる、発生する",
-    "note": "entstehen – entstand – entstanden"
-  },
-  {
-    "id": "de-043",
-    "de": "erheblich",
-    "ja": "かなりの、著しい",
-    "note": ""
-  },
-  {
-    "id": "de-044",
-    "de": "wesentlich",
-    "ja": "本質的な、重要な；かなり",
-    "note": ""
-  },
-  {
-    "id": "de-045",
-    "de": "verfügbar",
-    "ja": "利用できる、入手可能な",
-    "note": ""
-  },
-  {
-    "id": "de-046",
-    "de": "zuverlässig",
-    "ja": "信頼できる、確実な",
-    "note": ""
-  },
-  {
-    "id": "de-047",
-    "de": "geeignet",
-    "ja": "適した、適切な",
-    "note": "für + Akk. geeignet"
-  },
-  {
-    "id": "de-048",
-    "de": "ausreichend",
-    "ja": "十分な、十分に",
-    "note": ""
-  },
-  {
-    "id": "de-049",
-    "de": "allerdings",
-    "ja": "ただし、もっとも；確かに",
-    "note": ""
-  },
-  {
-    "id": "de-050",
-    "de": "inzwischen",
-    "ja": "その間に、今では",
-    "note": ""
-  }
-]
+{
+  "schemaVersion": 2,
+  "sets": [
+    {
+      "id": "set-01",
+      "title": "Set 01 · 基本語彙",
+      "words": [
+        {
+          "id": "de-001",
+          "de": "die Voraussetzung",
+          "ja": "前提条件、必要条件",
+          "note": "複数形：Voraussetzungen",
+          "example": "Gute Kenntnisse der deutschen Sprache sind eine wichtige Voraussetzung für diese Stelle.",
+          "exampleJa": "ドイツ語の十分な知識はこの職の重要な前提条件だ。"
+        },
+        {
+          "id": "de-002",
+          "de": "die Herausforderung",
+          "ja": "難題、挑戦",
+          "note": "複数形：Herausforderungen",
+          "example": "Diese Aufgabe stellt uns vor eine große Herausforderung.",
+          "exampleJa": "この課題は私たちに大きな難題を突きつけている。"
+        },
+        {
+          "id": "de-003",
+          "de": "die Maßnahme",
+          "ja": "措置、対策",
+          "note": "複数形：Maßnahmen",
+          "example": "Die Regierung hat neue Maßnahmen beschlossen.",
+          "exampleJa": "政府は新たな対策を決定した。"
+        },
+        {
+          "id": "de-004",
+          "de": "die Auswirkung",
+          "ja": "影響、作用（結果としての）",
+          "note": "複数形：Auswirkungen",
+          "example": "Welche Auswirkungen hat diese Entscheidung auf uns?",
+          "exampleJa": "この決定は私たちにどのような影響を与えるのか。"
+        },
+        {
+          "id": "de-005",
+          "de": "die Absicht",
+          "ja": "意図、つもり",
+          "note": "複数形：Absichten",
+          "example": "Ich hatte nicht die Absicht, dich zu verletzen.",
+          "exampleJa": "君を傷つけるつもりはなかった。"
+        },
+        {
+          "id": "de-006",
+          "de": "die Gelegenheit",
+          "ja": "機会、好機",
+          "note": "複数形：Gelegenheiten",
+          "example": "Ich hatte gestern Gelegenheit, mit ihr zu sprechen.",
+          "exampleJa": "昨日、彼女と話す機会があった。"
+        },
+        {
+          "id": "de-007",
+          "de": "die Rücksicht",
+          "ja": "配慮、思いやり",
+          "note": "Rücksicht auf + Akk.：〜への配慮",
+          "example": "Bitte nehmen Sie Rücksicht auf die anderen Gäste.",
+          "exampleJa": "ほかのお客様への配慮をお願いします。"
+        },
+        {
+          "id": "de-008",
+          "de": "die Verantwortung",
+          "ja": "責任",
+          "note": "Verantwortung übernehmen：責任を引き受ける",
+          "example": "Wer übernimmt die Verantwortung für diesen Fehler?",
+          "exampleJa": "このミスの責任は誰が取るのか。"
+        },
+        {
+          "id": "de-009",
+          "de": "die Vereinbarung",
+          "ja": "取り決め、合意",
+          "note": "複数形：Vereinbarungen",
+          "example": "Wir haben eine klare Vereinbarung getroffen.",
+          "exampleJa": "私たちは明確な取り決めをした。"
+        },
+        {
+          "id": "de-010",
+          "de": "die Wahrnehmung",
+          "ja": "知覚、認識",
+          "note": "複数形：Wahrnehmungen",
+          "example": "Stress kann unsere Wahrnehmung verändern.",
+          "exampleJa": "ストレスは私たちの知覚を変えることがある。"
+        },
+        {
+          "id": "de-011",
+          "de": "die Einstellung",
+          "ja": "考え方、態度；設定",
+          "note": "複数形：Einstellungen",
+          "example": "Sie hat eine positive Einstellung zur Arbeit.",
+          "exampleJa": "彼女は仕事に対して前向きな姿勢を持っている。"
+        },
+        {
+          "id": "de-012",
+          "de": "die Bedeutung",
+          "ja": "意味、重要性",
+          "note": "複数形：Bedeutungen",
+          "example": "Diese Frage ist von großer Bedeutung.",
+          "exampleJa": "この問題は非常に重要だ。"
+        },
+        {
+          "id": "de-013",
+          "de": "der Zusammenhang",
+          "ja": "関連、文脈",
+          "note": "複数形：Zusammenhänge",
+          "example": "Ich sehe keinen Zusammenhang zwischen den beiden Ereignissen.",
+          "exampleJa": "私にはその二つの出来事に関連があるとは思えない。"
+        },
+        {
+          "id": "de-014",
+          "de": "der Aufwand",
+          "ja": "手間、労力、費用",
+          "note": "文脈によって時間・資源の投入を表す",
+          "example": "Der Aufwand für die Reparatur war größer als erwartet.",
+          "exampleJa": "修理の手間は予想以上だった。"
+        },
+        {
+          "id": "de-015",
+          "de": "der Anlass",
+          "ja": "きっかけ、理由、機会",
+          "note": "複数形：Anlässe",
+          "example": "Was war der Anlass für das Treffen?",
+          "exampleJa": "その会合のきっかけは何だったのか。"
+        },
+        {
+          "id": "de-016",
+          "de": "der Hinweis",
+          "ja": "指摘、注意、手がかり",
+          "note": "複数形：Hinweise",
+          "example": "Vielen Dank für den hilfreichen Hinweis.",
+          "exampleJa": "役に立つ指摘をありがとうございます。"
+        },
+        {
+          "id": "de-017",
+          "de": "der Unterschied",
+          "ja": "違い、相違",
+          "note": "複数形：Unterschiede",
+          "example": "Was ist der Unterschied zwischen diesen beiden Methoden?",
+          "exampleJa": "この二つの方法の違いは何ですか。"
+        },
+        {
+          "id": "de-018",
+          "de": "der Vorteil",
+          "ja": "利点、有利な点",
+          "note": "複数形：Vorteile",
+          "example": "Diese Lösung hat einen großen Vorteil.",
+          "exampleJa": "この解決策には大きな利点がある。"
+        },
+        {
+          "id": "de-019",
+          "de": "der Mangel",
+          "ja": "不足、欠陥",
+          "note": "複数形：Mängel",
+          "example": "Es herrscht ein Mangel an qualifizierten Arbeitskräften.",
+          "exampleJa": "有資格の労働力が不足している。"
+        },
+        {
+          "id": "de-020",
+          "de": "der Eindruck",
+          "ja": "印象",
+          "note": "複数形：Eindrücke",
+          "example": "Das Gespräch hat einen guten Eindruck bei mir hinterlassen.",
+          "exampleJa": "その会話は私によい印象を残した。"
+        },
+        {
+          "id": "de-021",
+          "de": "der Anspruch",
+          "ja": "要求、権利、期待水準",
+          "note": "Anspruch auf + Akk.：〜に対する権利",
+          "example": "Sie haben Anspruch auf eine Erstattung.",
+          "exampleJa": "あなたには払い戻しを受ける権利があります。"
+        },
+        {
+          "id": "de-022",
+          "de": "das Verhalten",
+          "ja": "行動、振る舞い",
+          "note": "通常は単数で使用",
+          "example": "Sein Verhalten war völlig unangemessen.",
+          "exampleJa": "彼の振る舞いはまったく不適切だった。"
+        },
+        {
+          "id": "de-023",
+          "de": "das Ergebnis",
+          "ja": "結果、成果",
+          "note": "複数形：Ergebnisse",
+          "example": "Das Ergebnis hat uns überrascht.",
+          "exampleJa": "その結果は私たちを驚かせた。"
+        },
+        {
+          "id": "de-024",
+          "de": "das Bedürfnis",
+          "ja": "欲求、必要性",
+          "note": "複数形：Bedürfnisse",
+          "example": "Viele Menschen haben ein Bedürfnis nach Sicherheit.",
+          "exampleJa": "多くの人は安心を求めている。"
+        },
+        {
+          "id": "de-025",
+          "de": "das Verhältnis",
+          "ja": "関係、比率",
+          "note": "複数形：Verhältnisse",
+          "example": "Sie hat ein gutes Verhältnis zu ihren Kollegen.",
+          "exampleJa": "彼女は同僚と良好な関係にある。"
+        },
+        {
+          "id": "de-026",
+          "de": "das Hindernis",
+          "ja": "障害、妨げ",
+          "note": "複数形：Hindernisse",
+          "example": "Die hohen Kosten sind ein großes Hindernis.",
+          "exampleJa": "高額な費用は大きな障害だ。"
+        },
+        {
+          "id": "de-027",
+          "de": "das Bewusstsein",
+          "ja": "意識、自覚",
+          "note": "",
+          "example": "Das Bewusstsein für Umweltprobleme wächst.",
+          "exampleJa": "環境問題への意識が高まっている。"
+        },
+        {
+          "id": "de-028",
+          "de": "berücksichtigen",
+          "ja": "考慮する",
+          "note": "他動詞：etwas berücksichtigen",
+          "example": "Wir müssen auch die Kosten berücksichtigen.",
+          "exampleJa": "費用も考慮しなければならない。"
+        },
+        {
+          "id": "de-029",
+          "de": "vermeiden",
+          "ja": "避ける",
+          "note": "vermeiden – vermied – vermieden",
+          "example": "Ich versuche, unnötige Konflikte zu vermeiden.",
+          "exampleJa": "不要な対立を避けるようにしている。"
+        },
+        {
+          "id": "de-030",
+          "de": "verzichten",
+          "ja": "断念する、〜なしで済ませる",
+          "note": "auf + Akk.",
+          "example": "Auf Kaffee möchte ich nicht verzichten.",
+          "exampleJa": "コーヒーなしで過ごしたくはない。"
+        },
+        {
+          "id": "de-031",
+          "de": "erfordern",
+          "ja": "必要とする、要求する",
+          "note": "etwas erfordern",
+          "example": "Diese Aufgabe erfordert viel Geduld.",
+          "exampleJa": "この課題には多くの忍耐が必要だ。"
+        },
+        {
+          "id": "de-032",
+          "de": "ermöglichen",
+          "ja": "可能にする",
+          "note": "jemandem etwas ermöglichen",
+          "example": "Die Technik ermöglicht uns eine schnellere Kommunikation.",
+          "exampleJa": "その技術は私たちにより迅速な意思疎通を可能にする。"
+        },
+        {
+          "id": "de-033",
+          "de": "beurteilen",
+          "ja": "評価する、判断する",
+          "note": "etwas beurteilen",
+          "example": "Es ist schwer, die Lage richtig zu beurteilen.",
+          "exampleJa": "状況を正しく判断するのは難しい。"
+        },
+        {
+          "id": "de-034",
+          "de": "überzeugen",
+          "ja": "納得させる、説得する",
+          "note": "jemanden von + Dat. überzeugen",
+          "example": "Sie hat mich von ihrer Idee überzeugt.",
+          "exampleJa": "彼女は自分の考えについて私を納得させた。"
+        },
+        {
+          "id": "de-035",
+          "de": "feststellen",
+          "ja": "確認する、突き止める",
+          "note": "分離動詞：stellt fest",
+          "example": "Wir haben festgestellt, dass die Daten unvollständig sind.",
+          "exampleJa": "私たちはデータが不完全であることを確認した。"
+        },
+        {
+          "id": "de-036",
+          "de": "annehmen",
+          "ja": "受け入れる、仮定する",
+          "note": "分離動詞：nimmt an",
+          "example": "Ich nehme an, dass er morgen kommt.",
+          "exampleJa": "彼は明日来ると思う。"
+        },
+        {
+          "id": "de-037",
+          "de": "ablehnen",
+          "ja": "拒否する、断る",
+          "note": "分離動詞：lehnt ab",
+          "example": "Sie hat das Angebot abgelehnt.",
+          "exampleJa": "彼女はその申し出を断った。"
+        },
+        {
+          "id": "de-038",
+          "de": "sich bemühen",
+          "ja": "努力する、努める",
+          "note": "sich um + Akk. bemühen",
+          "example": "Er bemüht sich um eine Lösung.",
+          "exampleJa": "彼は解決策を見つけようと努力している。"
+        },
+        {
+          "id": "de-039",
+          "de": "sich ergeben",
+          "ja": "生じる、結果として得られる",
+          "note": "文脈によっては「降伏する」",
+          "example": "Aus den Ergebnissen ergibt sich eine neue Frage.",
+          "exampleJa": "その結果から新たな疑問が生じる。"
+        },
+        {
+          "id": "de-040",
+          "de": "bestehen",
+          "ja": "存在する；合格する",
+          "note": "aus + Dat.：〜から成る",
+          "example": "Sie hat die Prüfung bestanden.",
+          "exampleJa": "彼女は試験に合格した。"
+        },
+        {
+          "id": "de-041",
+          "de": "beitragen",
+          "ja": "寄与する、貢献する",
+          "note": "分離動詞：zu + Dat. beitragen",
+          "example": "Diese Maßnahme trägt zur Verbesserung der Situation bei.",
+          "exampleJa": "この措置は状況の改善に寄与する。"
+        },
+        {
+          "id": "de-042",
+          "de": "entstehen",
+          "ja": "生じる、発生する",
+          "note": "entstehen – entstand – entstanden",
+          "example": "Durch den Fehler sind zusätzliche Kosten entstanden.",
+          "exampleJa": "そのミスによって追加費用が発生した。"
+        },
+        {
+          "id": "de-043",
+          "de": "erheblich",
+          "ja": "かなりの、著しい",
+          "note": "",
+          "example": "Die Preise sind erheblich gestiegen.",
+          "exampleJa": "価格は著しく上昇した。"
+        },
+        {
+          "id": "de-044",
+          "de": "wesentlich",
+          "ja": "本質的な、重要な；かなり",
+          "note": "",
+          "example": "Die neue Methode ist wesentlich schneller.",
+          "exampleJa": "新しい方法はかなり速い。"
+        },
+        {
+          "id": "de-045",
+          "de": "verfügbar",
+          "ja": "利用できる、入手可能な",
+          "note": "",
+          "example": "Sind noch freie Plätze verfügbar?",
+          "exampleJa": "まだ空席はありますか。"
+        },
+        {
+          "id": "de-046",
+          "de": "zuverlässig",
+          "ja": "信頼できる、確実な",
+          "note": "",
+          "example": "Die Informationen sind nicht zuverlässig.",
+          "exampleJa": "その情報は信頼できない。"
+        },
+        {
+          "id": "de-047",
+          "de": "geeignet",
+          "ja": "適した、適切な",
+          "note": "für + Akk. geeignet",
+          "example": "Dieses Buch ist für Anfänger geeignet.",
+          "exampleJa": "この本は初心者に適している。"
+        },
+        {
+          "id": "de-048",
+          "de": "ausreichend",
+          "ja": "十分な、十分に",
+          "note": "",
+          "example": "Wir haben ausreichend Zeit.",
+          "exampleJa": "私たちには十分な時間がある。"
+        },
+        {
+          "id": "de-049",
+          "de": "allerdings",
+          "ja": "ただし、もっとも；確かに",
+          "note": "",
+          "example": "Das ist möglich, allerdings nicht ganz einfach.",
+          "exampleJa": "それは可能だが、さほど簡単ではない。"
+        },
+        {
+          "id": "de-050",
+          "de": "inzwischen",
+          "ja": "その間に、今では",
+          "note": "",
+          "example": "Inzwischen hat sich die Situation geändert.",
+          "exampleJa": "その間に状況が変化した。"
+        }
+      ]
+    },
+    {
+      "id": "set-02",
+      "title": "Set 02 · 基本語彙",
+      "words": [
+        {
+          "id": "de-051",
+          "de": "die Entscheidung",
+          "ja": "決定、決断",
+          "note": "複数形：Entscheidungen",
+          "example": "Wir müssen bald eine Entscheidung treffen.",
+          "exampleJa": "私たちはそろそろ決断しなければならない。"
+        },
+        {
+          "id": "de-052",
+          "de": "die Erfahrung",
+          "ja": "経験",
+          "note": "複数形：Erfahrungen",
+          "example": "Mit dieser Methode habe ich gute Erfahrungen gemacht.",
+          "exampleJa": "この方法について私はよい経験をした。"
+        },
+        {
+          "id": "de-053",
+          "de": "die Entwicklung",
+          "ja": "発展、変化、開発",
+          "note": "複数形：Entwicklungen",
+          "example": "Wir beobachten die Entwicklung mit Interesse.",
+          "exampleJa": "私たちはその展開を関心を持って見守っている。"
+        },
+        {
+          "id": "de-054",
+          "de": "die Anforderung",
+          "ja": "要求、要件",
+          "note": "複数形：Anforderungen",
+          "example": "Das Gerät erfüllt alle Anforderungen.",
+          "exampleJa": "その装置はすべての要件を満たしている。"
+        },
+        {
+          "id": "de-055",
+          "de": "die Fähigkeit",
+          "ja": "能力",
+          "note": "複数形：Fähigkeiten",
+          "example": "Sie hat die Fähigkeit, komplexe Probleme zu lösen.",
+          "exampleJa": "彼女には複雑な問題を解く能力がある。"
+        },
+        {
+          "id": "de-056",
+          "de": "die Gewohnheit",
+          "ja": "習慣",
+          "note": "複数形：Gewohnheiten",
+          "example": "Es ist schwer, alte Gewohnheiten zu ändern.",
+          "exampleJa": "古い習慣を変えるのは難しい。"
+        },
+        {
+          "id": "de-057",
+          "de": "die Zustimmung",
+          "ja": "同意、賛成",
+          "note": "",
+          "example": "Dafür brauchen wir die Zustimmung des Chefs.",
+          "exampleJa": "そのためには上司の同意が必要だ。"
+        },
+        {
+          "id": "de-058",
+          "de": "die Beschwerde",
+          "ja": "苦情、訴え",
+          "note": "複数形：Beschwerden",
+          "example": "Ich möchte eine Beschwerde einreichen.",
+          "exampleJa": "苦情を申し立てたいのですが。"
+        },
+        {
+          "id": "de-059",
+          "de": "die Ausnahme",
+          "ja": "例外",
+          "note": "複数形：Ausnahmen",
+          "example": "Es gibt keine Regel ohne Ausnahme.",
+          "exampleJa": "例外のない規則はない。"
+        },
+        {
+          "id": "de-060",
+          "de": "die Auswahl",
+          "ja": "選択、品ぞろえ",
+          "note": "",
+          "example": "Das Geschäft bietet eine große Auswahl an Büchern.",
+          "exampleJa": "その店には豊富な種類の本がある。"
+        },
+        {
+          "id": "de-061",
+          "de": "die Frist",
+          "ja": "期限",
+          "note": "複数形：Fristen",
+          "example": "Die Frist endet am Freitag.",
+          "exampleJa": "期限は金曜日までだ。"
+        },
+        {
+          "id": "de-062",
+          "de": "die Lösung",
+          "ja": "解決策、解答",
+          "note": "複数形：Lösungen",
+          "example": "Wir suchen nach einer besseren Lösung.",
+          "exampleJa": "私たちはよりよい解決策を探している。"
+        },
+        {
+          "id": "de-063",
+          "de": "der Beitrag",
+          "ja": "貢献、記事、会費",
+          "note": "複数形：Beiträge",
+          "example": "Er hat einen wichtigen Beitrag zur Diskussion geleistet.",
+          "exampleJa": "彼は議論に重要な貢献をした。"
+        },
+        {
+          "id": "de-064",
+          "de": "der Bedarf",
+          "ja": "需要、必要性",
+          "note": "Bedarf an + Dat.",
+          "example": "Der Bedarf an Energie steigt.",
+          "exampleJa": "エネルギーの需要は増加している。"
+        },
+        {
+          "id": "de-065",
+          "de": "der Betrieb",
+          "ja": "操業、事業所",
+          "note": "複数形：Betriebe",
+          "example": "Die Anlage ist wieder in Betrieb.",
+          "exampleJa": "設備は再び稼働している。"
+        },
+        {
+          "id": "de-066",
+          "de": "der Zweifel",
+          "ja": "疑い",
+          "note": "複数形：Zweifel",
+          "example": "Ich habe Zweifel an seiner Erklärung.",
+          "exampleJa": "私は彼の説明に疑問を持っている。"
+        },
+        {
+          "id": "de-067",
+          "de": "der Vorschlag",
+          "ja": "提案",
+          "note": "複数形：Vorschläge",
+          "example": "Was halten Sie von meinem Vorschlag?",
+          "exampleJa": "私の提案についてどう思われますか。"
+        },
+        {
+          "id": "de-068",
+          "de": "der Einfluss",
+          "ja": "影響、影響力",
+          "note": "複数形：Einflüsse",
+          "example": "Das Wetter hat großen Einfluss auf unsere Pläne.",
+          "exampleJa": "天候は私たちの計画に大きな影響を与える。"
+        },
+        {
+          "id": "de-069",
+          "de": "der Verlauf",
+          "ja": "経過、推移",
+          "note": "複数形：Verläufe",
+          "example": "Der Verlauf der Krankheit war ungewöhnlich.",
+          "exampleJa": "病気の経過は普通ではなかった。"
+        },
+        {
+          "id": "de-070",
+          "de": "der Umgang",
+          "ja": "扱い方、付き合い",
+          "note": "Umgang mit + Dat.",
+          "example": "Der Umgang mit Kunden erfordert Geduld.",
+          "exampleJa": "顧客への対応には忍耐が必要だ。"
+        },
+        {
+          "id": "de-071",
+          "de": "das Angebot",
+          "ja": "申し出、提供、品ぞろえ",
+          "note": "複数形：Angebote",
+          "example": "Ich werde über Ihr Angebot nachdenken.",
+          "exampleJa": "あなたの申し出について考えます。"
+        },
+        {
+          "id": "de-072",
+          "de": "das Anliegen",
+          "ja": "要望、関心事",
+          "note": "複数形：Anliegen",
+          "example": "Ich möchte Ihnen mein Anliegen erklären.",
+          "exampleJa": "私の要望を説明したいのですが。"
+        },
+        {
+          "id": "de-073",
+          "de": "das Ziel",
+          "ja": "目標、目的地",
+          "note": "複数形：Ziele",
+          "example": "Wir haben unser Ziel erreicht.",
+          "exampleJa": "私たちは目標を達成した。"
+        },
+        {
+          "id": "de-074",
+          "de": "das Verfahren",
+          "ja": "手順、方法、手続き",
+          "note": "複数形：Verfahren",
+          "example": "Dieses Verfahren spart Zeit und Geld.",
+          "exampleJa": "この方法は時間と費用を節約できる。"
+        },
+        {
+          "id": "de-075",
+          "de": "das Ereignis",
+          "ja": "出来事、事件",
+          "note": "複数形：Ereignisse",
+          "example": "Das Ereignis hat viele Menschen bewegt.",
+          "exampleJa": "その出来事は多くの人の心を動かした。"
+        },
+        {
+          "id": "de-076",
+          "de": "das Risiko",
+          "ja": "危険、リスク",
+          "note": "複数形：Risiken",
+          "example": "Wir sollten das Risiko nicht unterschätzen.",
+          "exampleJa": "そのリスクを過小評価すべきではない。"
+        },
+        {
+          "id": "de-077",
+          "de": "das Vertrauen",
+          "ja": "信頼",
+          "note": "Vertrauen in + Akk.",
+          "example": "Sie hat großes Vertrauen in ihre Kollegen.",
+          "exampleJa": "彼女は同僚を心から信頼している。"
+        },
+        {
+          "id": "de-078",
+          "de": "sich entscheiden",
+          "ja": "決心する、選択する",
+          "note": "für / gegen + Akk.",
+          "example": "Ich habe mich für diese Lösung entschieden.",
+          "exampleJa": "私はこの解決策に決めた。"
+        },
+        {
+          "id": "de-079",
+          "de": "sich gewöhnen",
+          "ja": "慣れる",
+          "note": "an + Akk.",
+          "example": "Ich muss mich an die neue Umgebung gewöhnen.",
+          "exampleJa": "新しい環境に慣れる必要がある。"
+        },
+        {
+          "id": "de-080",
+          "de": "sich kümmern",
+          "ja": "世話をする、対処する",
+          "note": "um + Akk.",
+          "example": "Wer kümmert sich um das Problem?",
+          "exampleJa": "誰がその問題に対処するのか。"
+        },
+        {
+          "id": "de-081",
+          "de": "sich beziehen",
+          "ja": "関係する、言及する",
+          "note": "auf + Akk.",
+          "example": "Meine Frage bezieht sich auf den letzten Punkt.",
+          "exampleJa": "私の質問は最後の点に関するものだ。"
+        },
+        {
+          "id": "de-082",
+          "de": "gelingen",
+          "ja": "うまくいく、成功する",
+          "note": "gelingen – gelang – gelungen; 人は与格",
+          "example": "Es ist mir gelungen, das Problem zu lösen.",
+          "exampleJa": "私はその問題を解決することに成功した。"
+        },
+        {
+          "id": "de-083",
+          "de": "scheitern",
+          "ja": "失敗する",
+          "note": "an + Dat.",
+          "example": "Das Projekt ist an den hohen Kosten gescheitert.",
+          "exampleJa": "そのプロジェクトは高額な費用のために失敗した。"
+        },
+        {
+          "id": "de-084",
+          "de": "erreichen",
+          "ja": "到達する、達成する；連絡がつく",
+          "note": "",
+          "example": "Wir können ihn telefonisch erreichen.",
+          "exampleJa": "彼には電話で連絡が取れる。"
+        },
+        {
+          "id": "de-085",
+          "de": "erkennen",
+          "ja": "認識する、見分ける",
+          "note": "erkannte – erkannt",
+          "example": "Ich habe ihn sofort erkannt.",
+          "exampleJa": "私はすぐに彼だと分かった。"
+        },
+        {
+          "id": "de-086",
+          "de": "unterscheiden",
+          "ja": "区別する",
+          "note": "zwischen + Dat.",
+          "example": "Kannst du zwischen diesen Farben unterscheiden?",
+          "exampleJa": "この色を区別できますか。"
+        },
+        {
+          "id": "de-087",
+          "de": "nachweisen",
+          "ja": "証明する、立証する",
+          "note": "分離動詞：weist nach",
+          "example": "Die Studie weist einen Zusammenhang nach.",
+          "exampleJa": "その研究は関連があることを証明している。"
+        },
+        {
+          "id": "de-088",
+          "de": "vorhaben",
+          "ja": "〜するつもりである",
+          "note": "分離動詞：hat vor",
+          "example": "Was hast du am Wochenende vor?",
+          "exampleJa": "週末は何をする予定ですか。"
+        },
+        {
+          "id": "de-089",
+          "de": "abschätzen",
+          "ja": "見積もる、推測する",
+          "note": "分離動詞：schätzt ab",
+          "example": "Wir können die Folgen noch nicht abschätzen.",
+          "exampleJa": "私たちはまだ結果を予測できない。"
+        },
+        {
+          "id": "de-090",
+          "de": "aufgeben",
+          "ja": "諦める；発送する、提出する",
+          "note": "分離動詞：gibt auf",
+          "example": "Auch bei Schwierigkeiten solltest du nicht aufgeben.",
+          "exampleJa": "困難があっても諦めるべきではない。"
+        },
+        {
+          "id": "de-091",
+          "de": "stattfinden",
+          "ja": "開催される、行われる",
+          "note": "分離動詞：findet statt",
+          "example": "Das Treffen findet morgen statt.",
+          "exampleJa": "会合は明日行われる。"
+        },
+        {
+          "id": "de-092",
+          "de": "übernehmen",
+          "ja": "引き受ける、引き継ぐ",
+          "note": "übernimmt – übernahm – übernommen",
+          "example": "Kannst du diese Aufgabe übernehmen?",
+          "exampleJa": "この仕事を引き受けてもらえますか。"
+        },
+        {
+          "id": "de-093",
+          "de": "notwendig",
+          "ja": "必要な",
+          "note": "",
+          "example": "Eine Änderung ist dringend notwendig.",
+          "exampleJa": "早急な変更が必要だ。"
+        },
+        {
+          "id": "de-094",
+          "de": "verantwortlich",
+          "ja": "責任のある、担当の",
+          "note": "für + Akk.",
+          "example": "Wer ist für die Organisation verantwortlich?",
+          "exampleJa": "運営の責任者は誰ですか。"
+        },
+        {
+          "id": "de-095",
+          "de": "unabhängig",
+          "ja": "独立した、無関係な",
+          "note": "von + Dat.",
+          "example": "Das Ergebnis ist unabhängig von der Temperatur.",
+          "exampleJa": "その結果は温度に依存しない。"
+        },
+        {
+          "id": "de-096",
+          "de": "angemessen",
+          "ja": "ふさわしい、適切な",
+          "note": "",
+          "example": "Wir müssen eine angemessene Lösung finden.",
+          "exampleJa": "適切な解決策を見つけなければならない。"
+        },
+        {
+          "id": "de-097",
+          "de": "ausdrücklich",
+          "ja": "明示的に、はっきりと",
+          "note": "",
+          "example": "Er hat uns ausdrücklich davor gewarnt.",
+          "exampleJa": "彼はそのことについて私たちに明確に警告した。"
+        },
+        {
+          "id": "de-098",
+          "de": "dennoch",
+          "ja": "それにもかかわらず",
+          "note": "",
+          "example": "Es regnete. Dennoch gingen wir spazieren.",
+          "exampleJa": "雨が降っていた。それでも私たちは散歩に行った。"
+        },
+        {
+          "id": "de-099",
+          "de": "grundsätzlich",
+          "ja": "原則として、根本的に",
+          "note": "",
+          "example": "Grundsätzlich bin ich damit einverstanden.",
+          "exampleJa": "原則として私はそれに賛成だ。"
+        },
+        {
+          "id": "de-100",
+          "de": "vermutlich",
+          "ja": "おそらく",
+          "note": "",
+          "example": "Er kommt vermutlich morgen zurück.",
+          "exampleJa": "彼はおそらく明日帰ってくる。"
+        }
+      ]
+    }
+  ]
+}

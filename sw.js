@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.1.0';
+const VERSION='0.2.0';
 const PREFIX='deutsch-trainer:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const urls=['./','./index.html','./app.js?v='+VERSION,'./vocabulary.json?v='+VERSION,'./manifest.webmanifest?v='+VERSION,'./icon-192.png?v='+VERSION,'./icon-512.png?v='+VERSION].map(x=>new URL(x,self.registration.scope).href);
