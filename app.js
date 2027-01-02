@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.2.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
+const VERSION='0.3.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
 const $=id=>document.getElementById(id);
 const GRADES=['know','partial','miss'], MODES=['all','new','miss','partial','weak','know'];
 let sets=[], bySet=new Map(), byId=new Map(), db, screen='menu', revealed=false;
@@ -68,7 +68,7 @@ function setMenuCounts(){
 }
 function showMenu(){
  screen='menu';revealed=false;
- $('menu').hidden=false;$('study').hidden=true;$('finished').hidden=true;$('loading').hidden=true;
+ $('menu').hidden=false;$('word-list').hidden=true;$('study').hidden=true;$('finished').hidden=true;$('loading').hidden=true;
  $('set-select').value=db.settings.setId;$('mode-select').value=db.settings.mode;$('count').value=String(db.settings.count);
  const s=db.session, pending=s&&s.results.length<s.queue.length;
  $('resume-box').hidden=!pending;
@@ -90,7 +90,7 @@ function render(){
  if(screen==='menu'){showMenu();return;}
  const s=db.session;if(!s){showMenu();return;}
  const done=s.results.length===s.queue.length,c=getCounts(s);
- $('menu').hidden=true;$('loading').hidden=true;$('study').hidden=done;$('finished').hidden=!done;
+ $('menu').hidden=true;$('word-list').hidden=true;$('loading').hidden=true;$('study').hidden=done;$('finished').hidden=!done;
  if(done){
   screen='finished';$('summary-title').textContent=bySet.get(s.setId).title+' · '+s.queue.length+'問';
   $('final-ok').textContent=c.know;$('final-part').textContent=c.partial;$('final-ng').textContent=c.miss;
@@ -110,6 +110,31 @@ function grade(g){
  const s=db.session;if(screen!=='study'||!revealed||!GRADES.includes(g)||!s||s.results.length>=s.queue.length)return;
  const id=s.queue[s.results.length];gradeRecord(id,g);s.results.push({id,grade:g});revealed=false;save();render();
 }
+
+const STATUS_TEXT={new:'未学習',know:'覚えた',partial:'うろ覚え',miss:'覚えていない'};
+function renderList(){
+ const set=bySet.get($('list-set').value);if(!set)return;
+ const filter=$('list-filter').value;
+ const shown=set.words.filter(w=>filter==='all'||(filter==='weak'?['partial','miss'].includes(status(w.id)):status(w.id)===filter));
+ const body=$('list-body');body.replaceChildren();
+ for(const w of shown){
+  const row=document.createElement('tr'),de=document.createElement('td'),ja=document.createElement('td'),st=document.createElement('td'),tag=document.createElement('span'),g=status(w.id);
+  de.className='list-de';de.lang='de';de.textContent=w.de;
+  ja.className='list-ja';ja.textContent=w.ja;
+  st.className='list-status';tag.className='learning-label '+g;tag.textContent=STATUS_TEXT[g];st.append(tag);
+  row.append(de,ja,st);body.append(row);
+ }
+ $('list-count').textContent=shown.length+' / '+set.words.length+'語';
+ $('list-table').hidden=!shown.length;$('list-empty').hidden=!!shown.length;
+}
+function showList(){
+ screen='list';revealed=false;$('menu').hidden=true;$('study').hidden=true;$('finished').hidden=true;$('word-list').hidden=false;
+ $('list-set').value=db.settings.setId;$('list-filter').value='all';renderList();window.scrollTo(0,0);
+}
+function leaveList(){showMenu();window.scrollTo(0,0);}
+$('open-list').onclick=showList;$('list-back').onclick=leaveList;$('list-bottom-back').onclick=leaveList;
+$('list-filter').onchange=renderList;$('list-set').onchange=renderList;
+
 $('set-select').onchange=()=>{db.settings.setId=$('set-select').value;save();setMenuCounts();};
 $('mode-select').onchange=()=>{db.settings.mode=$('mode-select').value;save();setMenuCounts();};
 $('count').oninput=()=>{const n=readCount();if(n!==null){db.settings.count=n;save();}setMenuCounts();};
@@ -139,7 +164,7 @@ async function init(){
     if(typeof w.id!=='string'||!w.id||byId.has(w.id)||!w.de||!w.ja||!w.example||!w.exampleJa)throw Error('単語の形式またはIDが正しくありません。');
     byId.set(w.id,w);
    }
-   const option=document.createElement('option');option.value=set.id;option.textContent=set.title+'（'+set.words.length+'語）';$('set-select').append(option);
+   const option=document.createElement('option');option.value=set.id;option.textContent=set.title+'（'+set.words.length+'語）';$('set-select').append(option);const listOption=document.createElement('option');listOption.value=set.id;listOption.textContent=option.textContent;$('list-set').append(listOption);
   }
   restore();save();showMenu();
  }catch(e){$('loading').textContent=e.message+' オンラインで再読み込みしてください。';$('loading').classList.add('error');}

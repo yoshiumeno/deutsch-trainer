@@ -812,6 +812,818 @@
           "exampleJa": "彼はおそらく明日帰ってくる。"
         }
       ]
+    },
+    {
+      "id": "set-03",
+      "title": "Set 03 · 実用語彙",
+      "words": [
+        {
+          "id": "de-101",
+          "de": "die Nachfrage",
+          "ja": "需要、問い合わせ",
+          "note": "Nachfrage nach + Dat.",
+          "example": "Die Nachfrage nach Wohnungen ist gestiegen.",
+          "exampleJa": "住宅の需要が増えた。"
+        },
+        {
+          "id": "de-102",
+          "de": "die Enttäuschung",
+          "ja": "失望",
+          "note": "複数形：Enttäuschungen",
+          "example": "Seine Reaktion war eine große Enttäuschung für mich.",
+          "exampleJa": "彼の反応には大いに失望した。"
+        },
+        {
+          "id": "de-103",
+          "de": "die Überzeugung",
+          "ja": "信念、確信",
+          "note": "aus Überzeugung：信念から",
+          "example": "Ich bin aus Überzeugung gegen diesen Vorschlag.",
+          "exampleJa": "私は信念に基づいてこの提案に反対している。"
+        },
+        {
+          "id": "de-104",
+          "de": "die Bemerkung",
+          "ja": "発言、指摘",
+          "note": "複数形：Bemerkungen",
+          "example": "Ihre Bemerkung hat mich zum Nachdenken gebracht.",
+          "exampleJa": "彼女の発言で考えさせられた。"
+        },
+        {
+          "id": "de-105",
+          "de": "die Absprache",
+          "ja": "打ち合わせ、申し合わせ",
+          "note": "nach Absprache：相談の上で",
+          "example": "Nach Absprache mit dem Team haben wir den Termin verschoben.",
+          "exampleJa": "チームと相談の上で日程を変更した。"
+        },
+        {
+          "id": "de-106",
+          "de": "die Auseinandersetzung",
+          "ja": "対立、論争；取り組み",
+          "note": "mit + Dat.",
+          "example": "Die Auseinandersetzung mit dem Thema ist wichtig.",
+          "exampleJa": "そのテーマと向き合うことは重要だ。"
+        },
+        {
+          "id": "de-107",
+          "de": "die Auskunft",
+          "ja": "情報、回答",
+          "note": "複数形：Auskünfte",
+          "example": "Könnten Sie mir darüber Auskunft geben?",
+          "exampleJa": "それについて教えていただけますか。"
+        },
+        {
+          "id": "de-108",
+          "de": "die Genehmigung",
+          "ja": "許可、承認",
+          "note": "複数形：Genehmigungen",
+          "example": "Wir warten noch auf die Genehmigung.",
+          "exampleJa": "私たちはまだ許可を待っている。"
+        },
+        {
+          "id": "de-109",
+          "de": "die Einschränkung",
+          "ja": "制限、制約",
+          "note": "複数形：Einschränkungen",
+          "example": "Das Angebot gilt mit gewissen Einschränkungen.",
+          "exampleJa": "その提供条件には一定の制約がある。"
+        },
+        {
+          "id": "de-110",
+          "de": "die Abweichung",
+          "ja": "相違、逸脱",
+          "note": "Abweichung von + Dat.",
+          "example": "Wir haben eine Abweichung vom erwarteten Wert festgestellt.",
+          "exampleJa": "予想値からのずれを確認した。"
+        },
+        {
+          "id": "de-111",
+          "de": "die Verbesserung",
+          "ja": "改善、向上",
+          "note": "複数形：Verbesserungen",
+          "example": "Wir hoffen auf eine deutliche Verbesserung.",
+          "exampleJa": "私たちは大幅な改善を期待している。"
+        },
+        {
+          "id": "de-112",
+          "de": "die Ursache",
+          "ja": "原因",
+          "note": "複数形：Ursachen",
+          "example": "Die Ursache des Problems ist noch unklar.",
+          "exampleJa": "問題の原因はまだ不明だ。"
+        },
+        {
+          "id": "de-113",
+          "de": "der Umfang",
+          "ja": "範囲、規模",
+          "note": "複数形：Umfänge",
+          "example": "Der Umfang des Projekts wurde erweitert.",
+          "exampleJa": "プロジェクトの範囲が拡大された。"
+        },
+        {
+          "id": "de-114",
+          "de": "der Nachteil",
+          "ja": "欠点、不利な点",
+          "note": "複数形：Nachteile",
+          "example": "Diese Methode hat auch einige Nachteile.",
+          "exampleJa": "この方法にもいくつかの欠点がある。"
+        },
+        {
+          "id": "de-115",
+          "de": "der Vergleich",
+          "ja": "比較",
+          "note": "im Vergleich zu + Dat.",
+          "example": "Im Vergleich zum Vorjahr sind die Kosten gesunken.",
+          "exampleJa": "前年に比べて費用は減少した。"
+        },
+        {
+          "id": "de-116",
+          "de": "der Verlust",
+          "ja": "損失、喪失",
+          "note": "複数形：Verluste",
+          "example": "Der Verlust wichtiger Daten wäre ärgerlich.",
+          "exampleJa": "重要なデータを失うのは困る。"
+        },
+        {
+          "id": "de-117",
+          "de": "der Zugang",
+          "ja": "アクセス、入口",
+          "note": "Zugang zu + Dat.",
+          "example": "Nur Mitglieder haben Zugang zu diesem Bereich.",
+          "exampleJa": "会員だけがこのエリアにアクセスできる。"
+        },
+        {
+          "id": "de-118",
+          "de": "der Umgangston",
+          "ja": "話し方、語調",
+          "note": "",
+          "example": "Der Umgangston in der Diskussion war freundlich.",
+          "exampleJa": "議論での話し方は友好的だった。"
+        },
+        {
+          "id": "de-119",
+          "de": "der Standpunkt",
+          "ja": "立場、見解",
+          "note": "複数形：Standpunkte",
+          "example": "Ich kann seinen Standpunkt gut verstehen.",
+          "exampleJa": "彼の立場はよく理解できる。"
+        },
+        {
+          "id": "de-120",
+          "de": "das Missverständnis",
+          "ja": "誤解",
+          "note": "複数形：Missverständnisse",
+          "example": "Wir konnten das Missverständnis schnell klären.",
+          "exampleJa": "私たちはすぐに誤解を解くことができた。"
+        },
+        {
+          "id": "de-121",
+          "de": "das Ausmaß",
+          "ja": "程度、規模",
+          "note": "複数形：Ausmaße",
+          "example": "Das Ausmaß des Schadens wurde erst später deutlich.",
+          "exampleJa": "被害の規模が明らかになったのは後になってからだった。"
+        },
+        {
+          "id": "de-122",
+          "de": "das Vorhaben",
+          "ja": "計画、企て",
+          "note": "複数形：Vorhaben",
+          "example": "Wir unterstützen dieses Vorhaben.",
+          "exampleJa": "私たちはこの計画を支持する。"
+        },
+        {
+          "id": "de-123",
+          "de": "das Gleichgewicht",
+          "ja": "均衡、バランス",
+          "note": "",
+          "example": "Es ist wichtig, ein Gleichgewicht zwischen Arbeit und Freizeit zu finden.",
+          "exampleJa": "仕事と余暇のバランスを取ることが大切だ。"
+        },
+        {
+          "id": "de-124",
+          "de": "das Merkmal",
+          "ja": "特徴、特性",
+          "note": "複数形：Merkmale",
+          "example": "Das ist ein typisches Merkmal dieser Methode.",
+          "exampleJa": "それはこの方法の典型的な特徴だ。"
+        },
+        {
+          "id": "de-125",
+          "de": "das Umfeld",
+          "ja": "周囲の環境",
+          "note": "",
+          "example": "Sie arbeitet in einem internationalen Umfeld.",
+          "exampleJa": "彼女は国際的な環境で働いている。"
+        },
+        {
+          "id": "de-126",
+          "de": "bedauern",
+          "ja": "残念に思う、遺憾に思う",
+          "note": "",
+          "example": "Ich bedauere, dass ich nicht teilnehmen kann.",
+          "exampleJa": "参加できないことを残念に思います。"
+        },
+        {
+          "id": "de-127",
+          "de": "behaupten",
+          "ja": "主張する、言い張る",
+          "note": "",
+          "example": "Er behauptet, davon nichts gewusst zu haben.",
+          "exampleJa": "彼はそのことを何も知らなかったと主張している。"
+        },
+        {
+          "id": "de-128",
+          "de": "bestätigen",
+          "ja": "確認する、認める",
+          "note": "",
+          "example": "Können Sie den Termin bitte bestätigen?",
+          "exampleJa": "日程を確認していただけますか。"
+        },
+        {
+          "id": "de-129",
+          "de": "einhalten",
+          "ja": "守る、遵守する",
+          "note": "分離動詞：hält ein",
+          "example": "Wir müssen die vereinbarte Frist einhalten.",
+          "exampleJa": "取り決めた期限を守らなければならない。"
+        },
+        {
+          "id": "de-130",
+          "de": "einschätzen",
+          "ja": "評価する、見積もる",
+          "note": "分離動詞：schätzt ein",
+          "example": "Wie schätzen Sie die aktuelle Lage ein?",
+          "exampleJa": "現状をどのように評価しますか。"
+        },
+        {
+          "id": "de-131",
+          "de": "erläutern",
+          "ja": "説明する、詳しく解説する",
+          "note": "",
+          "example": "Könnten Sie Ihren Vorschlag kurz erläutern?",
+          "exampleJa": "ご提案を簡単に説明していただけますか。"
+        },
+        {
+          "id": "de-132",
+          "de": "erwähnen",
+          "ja": "言及する",
+          "note": "",
+          "example": "Sie hat dieses Problem bereits erwähnt.",
+          "exampleJa": "彼女はすでにこの問題に言及した。"
+        },
+        {
+          "id": "de-133",
+          "de": "fördern",
+          "ja": "促進する、支援する",
+          "note": "",
+          "example": "Das Programm fördert den internationalen Austausch.",
+          "exampleJa": "そのプログラムは国際交流を促進する。"
+        },
+        {
+          "id": "de-134",
+          "de": "infrage stellen",
+          "ja": "疑問視する",
+          "note": "",
+          "example": "Diese Ergebnisse stellen die bisherige Annahme infrage.",
+          "exampleJa": "これらの結果は従来の仮定に疑問を投げかける。"
+        },
+        {
+          "id": "de-135",
+          "de": "nachvollziehen",
+          "ja": "理解する、筋道を追う",
+          "note": "分離動詞：vollzieht nach",
+          "example": "Ich kann Ihre Bedenken gut nachvollziehen.",
+          "exampleJa": "ご懸念はよく理解できます。"
+        },
+        {
+          "id": "de-136",
+          "de": "rechtfertigen",
+          "ja": "正当化する",
+          "note": "",
+          "example": "Wie lässt sich dieser Aufwand rechtfertigen?",
+          "exampleJa": "この労力はどう正当化できるのか。"
+        },
+        {
+          "id": "de-137",
+          "de": "sich auswirken",
+          "ja": "影響を及ぼす",
+          "note": "auf + Akk.",
+          "example": "Die Änderung wirkt sich auf die Qualität aus.",
+          "exampleJa": "その変更は品質に影響を及ぼす。"
+        },
+        {
+          "id": "de-138",
+          "de": "sich verlassen",
+          "ja": "頼る、信頼する",
+          "note": "auf + Akk.",
+          "example": "Auf seine Hilfe kann man sich verlassen.",
+          "exampleJa": "彼の助けは当てにできる。"
+        },
+        {
+          "id": "de-139",
+          "de": "sich unterscheiden",
+          "ja": "異なる",
+          "note": "von + Dat.",
+          "example": "Die beiden Verfahren unterscheiden sich deutlich voneinander.",
+          "exampleJa": "二つの方法は互いに明らかに異なる。"
+        },
+        {
+          "id": "de-140",
+          "de": "unterstellen",
+          "ja": "決めつける、（根拠なく）想定する",
+          "note": "jemandem etwas unterstellen",
+          "example": "Bitte unterstellen Sie mir keine böse Absicht.",
+          "exampleJa": "私に悪意があると決めつけないでください。"
+        },
+        {
+          "id": "de-141",
+          "de": "veranlassen",
+          "ja": "手配する、引き起こす",
+          "note": "",
+          "example": "Wir werden die Reparatur veranlassen.",
+          "exampleJa": "修理を手配します。"
+        },
+        {
+          "id": "de-142",
+          "de": "verhindern",
+          "ja": "妨げる、防止する",
+          "note": "",
+          "example": "Wir wollen weitere Fehler verhindern.",
+          "exampleJa": "さらなるミスを防ぎたい。"
+        },
+        {
+          "id": "de-143",
+          "de": "vorliegen",
+          "ja": "存在する、提出されている",
+          "note": "分離動詞：liegt vor",
+          "example": "Uns liegen noch keine Ergebnisse vor.",
+          "exampleJa": "まだ結果が手元にない。"
+        },
+        {
+          "id": "de-144",
+          "de": "wahrnehmen",
+          "ja": "知覚する、気づく；（機会を）利用する",
+          "note": "分離動詞：nimmt wahr",
+          "example": "Ich konnte keinen Unterschied wahrnehmen.",
+          "exampleJa": "違いを認識できなかった。"
+        },
+        {
+          "id": "de-145",
+          "de": "auffällig",
+          "ja": "目立つ、顕著な",
+          "note": "",
+          "example": "Es gab auffällige Unterschiede zwischen den Gruppen.",
+          "exampleJa": "グループ間には顕著な違いがあった。"
+        },
+        {
+          "id": "de-146",
+          "de": "ausführlich",
+          "ja": "詳しい、詳細に",
+          "note": "",
+          "example": "Wir haben das Problem ausführlich besprochen.",
+          "exampleJa": "その問題について詳しく話し合った。"
+        },
+        {
+          "id": "de-147",
+          "de": "eindeutig",
+          "ja": "明白な、一義的な",
+          "note": "",
+          "example": "Das Ergebnis ist nicht eindeutig.",
+          "exampleJa": "結果は明白ではない。"
+        },
+        {
+          "id": "de-148",
+          "de": "entsprechend",
+          "ja": "相応の、対応する；〜に従って",
+          "note": "",
+          "example": "Wir haben die Planung entsprechend angepasst.",
+          "exampleJa": "それに応じて計画を調整した。"
+        },
+        {
+          "id": "de-149",
+          "de": "entscheidend",
+          "ja": "決定的な、極めて重要な",
+          "note": "",
+          "example": "Das war der entscheidende Faktor.",
+          "exampleJa": "それが決定的な要因だった。"
+        },
+        {
+          "id": "de-150",
+          "de": "nachträglich",
+          "ja": "後から、事後に",
+          "note": "",
+          "example": "Die Angaben können nachträglich ergänzt werden.",
+          "exampleJa": "情報は後から補足できる。"
+        }
+      ]
+    },
+    {
+      "id": "set-04",
+      "title": "Set 04 · 熟語・定型表現",
+      "words": [
+        {
+          "id": "de-151",
+          "de": "in Betracht ziehen",
+          "ja": "考慮に入れる",
+          "note": "etwas in Betracht ziehen",
+          "example": "Wir sollten auch diese Möglichkeit in Betracht ziehen.",
+          "exampleJa": "この可能性も考慮すべきだ。"
+        },
+        {
+          "id": "de-152",
+          "de": "zur Verfügung stehen",
+          "ja": "利用できる、使える状態にある",
+          "note": "jemandem zur Verfügung stehen",
+          "example": "Uns stehen mehrere Möglichkeiten zur Verfügung.",
+          "exampleJa": "私たちには複数の選択肢がある。"
+        },
+        {
+          "id": "de-153",
+          "de": "zur Verfügung stellen",
+          "ja": "提供する、利用可能にする",
+          "note": "jemandem etwas zur Verfügung stellen",
+          "example": "Die Universität stellt den Studierenden Geräte zur Verfügung.",
+          "exampleJa": "大学は学生に機器を提供する。"
+        },
+        {
+          "id": "de-154",
+          "de": "in Frage kommen",
+          "ja": "候補となる、あり得る",
+          "note": "",
+          "example": "Für diese Aufgabe kommen mehrere Personen in Frage.",
+          "exampleJa": "この仕事には何人かの候補者がいる。"
+        },
+        {
+          "id": "de-155",
+          "de": "in Anspruch nehmen",
+          "ja": "利用する、（時間などを）要する",
+          "note": "",
+          "example": "Die Bearbeitung nimmt einige Tage in Anspruch.",
+          "exampleJa": "処理には数日かかる。"
+        },
+        {
+          "id": "de-156",
+          "de": "Wert auf etwas legen",
+          "ja": "〜を重視する",
+          "note": "auf + Akk.",
+          "example": "Ich lege großen Wert auf zuverlässige Daten.",
+          "exampleJa": "私は信頼できるデータを重視する。"
+        },
+        {
+          "id": "de-157",
+          "de": "eine Rolle spielen",
+          "ja": "役割を果たす、重要である",
+          "note": "",
+          "example": "Die Kosten spielen dabei eine wichtige Rolle.",
+          "exampleJa": "その際、費用は重要な役割を果たす。"
+        },
+        {
+          "id": "de-158",
+          "de": "eine Entscheidung treffen",
+          "ja": "決断を下す",
+          "note": "",
+          "example": "Wir sollten heute eine Entscheidung treffen.",
+          "exampleJa": "今日は決断を下すべきだ。"
+        },
+        {
+          "id": "de-159",
+          "de": "eine Vereinbarung treffen",
+          "ja": "取り決めをする",
+          "note": "",
+          "example": "Wir haben eine Vereinbarung über die Zusammenarbeit getroffen.",
+          "exampleJa": "私たちは協力に関する取り決めをした。"
+        },
+        {
+          "id": "de-160",
+          "de": "zum Ausdruck bringen",
+          "ja": "表現する、表明する",
+          "note": "",
+          "example": "Sie brachte ihre Dankbarkeit zum Ausdruck.",
+          "exampleJa": "彼女は感謝の気持ちを表明した。"
+        },
+        {
+          "id": "de-161",
+          "de": "in Verbindung stehen",
+          "ja": "関連している、連絡を取っている",
+          "note": "mit + Dat.",
+          "example": "Das Problem steht mit der Temperatur in Verbindung.",
+          "exampleJa": "その問題は温度と関連している。"
+        },
+        {
+          "id": "de-162",
+          "de": "sich etwas zunutze machen",
+          "ja": "〜を活用する",
+          "note": "",
+          "example": "Wir sollten uns diese Erfahrung zunutze machen.",
+          "exampleJa": "その経験を活用すべきだ。"
+        },
+        {
+          "id": "de-163",
+          "de": "etwas in Kauf nehmen",
+          "ja": "不利益を承知で受け入れる",
+          "note": "",
+          "example": "Für eine bessere Qualität nehmen wir höhere Kosten in Kauf.",
+          "exampleJa": "品質向上のために費用増を受け入れる。"
+        },
+        {
+          "id": "de-164",
+          "de": "auf dem Laufenden bleiben",
+          "ja": "最新の状況を把握し続ける",
+          "note": "",
+          "example": "Ich möchte über die Entwicklung auf dem Laufenden bleiben.",
+          "exampleJa": "進展について最新の情報を把握しておきたい。"
+        },
+        {
+          "id": "de-165",
+          "de": "jemanden auf dem Laufenden halten",
+          "ja": "〜に最新情報を知らせ続ける",
+          "note": "",
+          "example": "Bitte halten Sie mich auf dem Laufenden.",
+          "exampleJa": "随時状況を知らせてください。"
+        },
+        {
+          "id": "de-166",
+          "de": "mit etwas rechnen",
+          "ja": "〜を予想する、見込む",
+          "note": "mit + Dat.",
+          "example": "Wir müssen mit Verzögerungen rechnen.",
+          "exampleJa": "遅延を見込んでおく必要がある。"
+        },
+        {
+          "id": "de-167",
+          "de": "auf etwas hinauslaufen",
+          "ja": "結局〜になる、〜を意味する",
+          "note": "auf + Akk.",
+          "example": "Worauf läuft diese Diskussion hinaus?",
+          "exampleJa": "この議論は結局どこに行き着くのか。"
+        },
+        {
+          "id": "de-168",
+          "de": "es kommt darauf an",
+          "ja": "場合による、〜次第である",
+          "note": "",
+          "example": "Es kommt darauf an, wie viel Zeit wir haben.",
+          "exampleJa": "それはどれだけ時間があるか次第だ。"
+        },
+        {
+          "id": "de-169",
+          "de": "es geht um",
+          "ja": "〜が問題である、〜に関する",
+          "note": "um + Akk.",
+          "example": "Worum geht es in diesem Gespräch?",
+          "exampleJa": "この話は何についてですか。"
+        },
+        {
+          "id": "de-170",
+          "de": "davon ausgehen, dass …",
+          "ja": "〜と仮定する、〜と見込む",
+          "note": "",
+          "example": "Ich gehe davon aus, dass alles wie geplant läuft.",
+          "exampleJa": "すべて予定通りに進むと考えている。"
+        },
+        {
+          "id": "de-171",
+          "de": "darauf ankommen, dass …",
+          "ja": "〜することが重要である",
+          "note": "",
+          "example": "Es kommt darauf an, dass wir rechtzeitig reagieren.",
+          "exampleJa": "重要なのは適時に対応することだ。"
+        },
+        {
+          "id": "de-172",
+          "de": "im Hinblick auf",
+          "ja": "〜に関して、〜を考慮して",
+          "note": "auf + Akk.",
+          "example": "Im Hinblick auf die Kosten ist das eine gute Lösung.",
+          "exampleJa": "費用の観点からはよい解決策だ。"
+        },
+        {
+          "id": "de-173",
+          "de": "in Bezug auf",
+          "ja": "〜に関して",
+          "note": "auf + Akk.",
+          "example": "In Bezug auf Ihre Frage möchte ich Folgendes sagen.",
+          "exampleJa": "ご質問に関して次のことを申し上げたい。"
+        },
+        {
+          "id": "de-174",
+          "de": "unter der Voraussetzung, dass …",
+          "ja": "〜という条件で",
+          "note": "",
+          "example": "Wir stimmen zu, unter der Voraussetzung, dass die Kosten nicht steigen.",
+          "exampleJa": "費用が増えないという条件で同意する。"
+        },
+        {
+          "id": "de-175",
+          "de": "aus meiner Sicht",
+          "ja": "私の観点では",
+          "note": "",
+          "example": "Aus meiner Sicht gibt es keinen Widerspruch.",
+          "exampleJa": "私の見方では矛盾はない。"
+        },
+        {
+          "id": "de-176",
+          "de": "meines Erachtens",
+          "ja": "私の考えでは",
+          "note": "",
+          "example": "Meines Erachtens ist dieser Schritt notwendig.",
+          "exampleJa": "私の考えではこの措置は必要だ。"
+        },
+        {
+          "id": "de-177",
+          "de": "im Nachhinein",
+          "ja": "あとから振り返ると",
+          "note": "",
+          "example": "Im Nachhinein war das die richtige Entscheidung.",
+          "exampleJa": "振り返ってみると、それは正しい判断だった。"
+        },
+        {
+          "id": "de-178",
+          "de": "im Voraus",
+          "ja": "前もって",
+          "note": "",
+          "example": "Vielen Dank im Voraus für Ihre Hilfe.",
+          "exampleJa": "ご協力に前もってお礼申し上げます。"
+        },
+        {
+          "id": "de-179",
+          "de": "nach wie vor",
+          "ja": "依然として、相変わらず",
+          "note": "",
+          "example": "Das Problem besteht nach wie vor.",
+          "exampleJa": "その問題は依然として存在する。"
+        },
+        {
+          "id": "de-180",
+          "de": "von vornherein",
+          "ja": "最初から",
+          "note": "",
+          "example": "Das war von vornherein klar.",
+          "exampleJa": "それは最初から明らかだった。"
+        },
+        {
+          "id": "de-181",
+          "de": "unter Umständen",
+          "ja": "場合によっては",
+          "note": "",
+          "example": "Unter Umständen müssen wir den Termin ändern.",
+          "exampleJa": "場合によっては日程を変更しなければならない。"
+        },
+        {
+          "id": "de-182",
+          "de": "auf jeden Fall",
+          "ja": "いずれにせよ、必ず",
+          "note": "",
+          "example": "Ich werde auf jeden Fall kommen.",
+          "exampleJa": "必ず行きます。"
+        },
+        {
+          "id": "de-183",
+          "de": "auf keinen Fall",
+          "ja": "決して〜ない",
+          "note": "",
+          "example": "Das solltest du auf keinen Fall tun.",
+          "exampleJa": "それは絶対にしてはいけない。"
+        },
+        {
+          "id": "de-184",
+          "de": "in der Regel",
+          "ja": "通常、原則として",
+          "note": "",
+          "example": "Die Bearbeitung dauert in der Regel zwei Tage.",
+          "exampleJa": "処理には通常2日かかる。"
+        },
+        {
+          "id": "de-185",
+          "de": "im Grunde genommen",
+          "ja": "基本的に、突き詰めれば",
+          "note": "",
+          "example": "Im Grunde genommen sind wir uns einig.",
+          "exampleJa": "基本的には私たちの意見は一致している。"
+        },
+        {
+          "id": "de-186",
+          "de": "mehr oder weniger",
+          "ja": "多少なりとも、ほぼ",
+          "note": "",
+          "example": "Alle waren mehr oder weniger zufrieden.",
+          "exampleJa": "全員が多かれ少なかれ満足していた。"
+        },
+        {
+          "id": "de-187",
+          "de": "so gut wie",
+          "ja": "ほとんど、ほぼ",
+          "note": "",
+          "example": "Die Arbeit ist so gut wie fertig.",
+          "exampleJa": "仕事はほぼ終わっている。"
+        },
+        {
+          "id": "de-188",
+          "de": "je nachdem",
+          "ja": "状況次第で",
+          "note": "",
+          "example": "Je nachdem, wie das Wetter ist, fahren wir früher los.",
+          "exampleJa": "天候次第で早めに出発する。"
+        },
+        {
+          "id": "de-189",
+          "de": "soweit ich weiß",
+          "ja": "私の知る限り",
+          "note": "",
+          "example": "Soweit ich weiß, beginnt die Sitzung um neun.",
+          "exampleJa": "私の知る限り会議は9時に始まる。"
+        },
+        {
+          "id": "de-190",
+          "de": "ehrlich gesagt",
+          "ja": "正直に言うと",
+          "note": "",
+          "example": "Ehrlich gesagt überzeugt mich das nicht.",
+          "exampleJa": "正直なところ、それには納得できない。"
+        },
+        {
+          "id": "de-191",
+          "de": "anders ausgedrückt",
+          "ja": "別の言い方をすると",
+          "note": "",
+          "example": "Anders ausgedrückt ist die Methode zu ungenau.",
+          "exampleJa": "別の言い方をすると、その方法は精度が低すぎる。"
+        },
+        {
+          "id": "de-192",
+          "de": "das heißt",
+          "ja": "つまり、すなわち",
+          "note": "",
+          "example": "Er kommt erst morgen, das heißt, wir müssen warten.",
+          "exampleJa": "彼は明日にならないと来ない。つまり待つしかない。"
+        },
+        {
+          "id": "de-193",
+          "de": "es sei denn, …",
+          "ja": "〜でない限り、ただし〜なら別",
+          "note": "",
+          "example": "Wir treffen uns draußen, es sei denn, es regnet.",
+          "exampleJa": "雨が降らない限り外で会おう。"
+        },
+        {
+          "id": "de-194",
+          "de": "nicht zuletzt",
+          "ja": "とりわけ、少なからず",
+          "note": "",
+          "example": "Das liegt nicht zuletzt an den hohen Kosten.",
+          "exampleJa": "それは特に高額な費用にも起因する。"
+        },
+        {
+          "id": "de-195",
+          "de": "es lohnt sich",
+          "ja": "〜する価値がある",
+          "note": "",
+          "example": "Es lohnt sich, die Frage genauer zu untersuchen.",
+          "exampleJa": "その問題をもっと詳しく調べる価値がある。"
+        },
+        {
+          "id": "de-196",
+          "de": "es lässt sich …",
+          "ja": "〜することができる",
+          "note": "lassen + sich + 不定詞",
+          "example": "Das lässt sich leicht erklären.",
+          "exampleJa": "それは簡単に説明できる。"
+        },
+        {
+          "id": "de-197",
+          "de": "sich die Mühe machen",
+          "ja": "わざわざ努力する、手間をかける",
+          "note": "",
+          "example": "Sie hat sich die Mühe gemacht, alles zu prüfen.",
+          "exampleJa": "彼女はわざわざすべてを確認してくれた。"
+        },
+        {
+          "id": "de-198",
+          "de": "etwas im Auge behalten",
+          "ja": "〜に注意を払い続ける",
+          "note": "",
+          "example": "Wir sollten die Entwicklung im Auge behalten.",
+          "exampleJa": "その推移に注意を払い続けるべきだ。"
+        },
+        {
+          "id": "de-199",
+          "de": "sich mit etwas abfinden",
+          "ja": "〜をしぶしぶ受け入れる",
+          "note": "mit + Dat.",
+          "example": "Wir müssen uns mit der Situation abfinden.",
+          "exampleJa": "その状況を受け入れるしかない。"
+        },
+        {
+          "id": "de-200",
+          "de": "jemandem entgegenkommen",
+          "ja": "〜に譲歩する、便宜を図る",
+          "note": "jemandem + Dat.",
+          "example": "Könnten Sie uns beim Preis entgegenkommen?",
+          "exampleJa": "価格の面で譲歩していただけますか。"
+        }
+      ]
     }
   ]
 }
