@@ -1624,6 +1624,3254 @@
           "exampleJa": "価格の面で譲歩していただけますか。"
         }
       ]
+    },
+    {
+      "id": "b1-01",
+      "title": "B1-01 · 日常の基本動詞",
+      "words": [
+        {
+          "id": "de-201",
+          "de": "erledigen",
+          "ja": "済ませる、処理する",
+          "note": "",
+          "example": "Ich habe alle Aufgaben erledigt.",
+          "exampleJa": "すべての用事を済ませた。"
+        },
+        {
+          "id": "de-202",
+          "de": "besorgen",
+          "ja": "手に入れる、用意する",
+          "note": "",
+          "example": "Kannst du die Fahrkarten besorgen?",
+          "exampleJa": "切符を用意してくれる？"
+        },
+        {
+          "id": "de-203",
+          "de": "benötigen",
+          "ja": "必要とする",
+          "note": "",
+          "example": "Für die Anmeldung benötigen Sie einen Ausweis.",
+          "exampleJa": "申し込みには身分証明書が必要です。"
+        },
+        {
+          "id": "de-204",
+          "de": "behalten",
+          "ja": "取っておく、保持する",
+          "note": "behält – behielt – behalten",
+          "example": "Du kannst das Buch behalten.",
+          "exampleJa": "その本は持っていていいよ。"
+        },
+        {
+          "id": "de-205",
+          "de": "empfehlen",
+          "ja": "勧める",
+          "note": "empfiehlt – empfahl – empfohlen",
+          "example": "Welches Restaurant können Sie empfehlen?",
+          "exampleJa": "どのレストランがおすすめですか。"
+        },
+        {
+          "id": "de-206",
+          "de": "entdecken",
+          "ja": "発見する",
+          "note": "",
+          "example": "Wir haben einen Fehler entdeckt.",
+          "exampleJa": "ミスを発見した。"
+        },
+        {
+          "id": "de-207",
+          "de": "entfernen",
+          "ja": "取り除く、遠ざける",
+          "note": "",
+          "example": "Bitte entfernen Sie das alte Etikett.",
+          "exampleJa": "古いラベルを取り除いてください。"
+        },
+        {
+          "id": "de-208",
+          "de": "ersetzen",
+          "ja": "交換する、取って代わる",
+          "note": "etwas durch etwas ersetzen",
+          "example": "Wir ersetzen das defekte Teil durch ein neues.",
+          "exampleJa": "故障した部品を新品に交換する。"
+        },
+        {
+          "id": "de-209",
+          "de": "erlauben",
+          "ja": "許可する",
+          "note": "jemandem etwas erlauben",
+          "example": "Hier ist das Parken nicht erlaubt.",
+          "exampleJa": "ここは駐車禁止です。"
+        },
+        {
+          "id": "de-210",
+          "de": "verbieten",
+          "ja": "禁止する",
+          "note": "verbietet – verbot – verboten",
+          "example": "Das Schild verbietet das Fotografieren.",
+          "exampleJa": "その標識は撮影を禁止している。"
+        },
+        {
+          "id": "de-211",
+          "de": "verlangen",
+          "ja": "要求する、求める",
+          "note": "",
+          "example": "Der Vermieter verlangt eine Kaution.",
+          "exampleJa": "大家は敷金を要求している。"
+        },
+        {
+          "id": "de-212",
+          "de": "vermissen",
+          "ja": "恋しく思う、いないことを寂しく思う",
+          "note": "",
+          "example": "Ich vermisse meine Familie.",
+          "exampleJa": "家族が恋しい。"
+        },
+        {
+          "id": "de-213",
+          "de": "verlieren",
+          "ja": "失う、負ける",
+          "note": "verliert – verlor – verloren",
+          "example": "Ich habe meinen Schlüssel verloren.",
+          "exampleJa": "鍵をなくした。"
+        },
+        {
+          "id": "de-214",
+          "de": "verstecken",
+          "ja": "隠す",
+          "note": "",
+          "example": "Das Kind versteckt den Brief unter dem Bett.",
+          "exampleJa": "子供は手紙をベッドの下に隠す。"
+        },
+        {
+          "id": "de-215",
+          "de": "versuchen",
+          "ja": "試みる",
+          "note": "versuchen, … zu + 不定詞",
+          "example": "Ich versuche, pünktlich zu sein.",
+          "exampleJa": "時間を守るようにしている。"
+        },
+        {
+          "id": "de-216",
+          "de": "versprechen",
+          "ja": "約束する",
+          "note": "verspricht – versprach – versprochen",
+          "example": "Sie versprach, morgen anzurufen.",
+          "exampleJa": "彼女は明日電話すると約束した。"
+        },
+        {
+          "id": "de-217",
+          "de": "vertrauen",
+          "ja": "信頼する",
+          "note": "jemandem (Dat.) vertrauen",
+          "example": "Ich vertraue meinem Kollegen.",
+          "exampleJa": "同僚を信頼している。"
+        },
+        {
+          "id": "de-218",
+          "de": "behandeln",
+          "ja": "扱う、治療する",
+          "note": "",
+          "example": "Der Arzt behandelt viele Patienten.",
+          "exampleJa": "医師は多くの患者を治療している。"
+        },
+        {
+          "id": "de-219",
+          "de": "besprechen",
+          "ja": "話し合う",
+          "note": "bespricht – besprach – besprochen",
+          "example": "Wir müssen den Plan noch besprechen.",
+          "exampleJa": "まだ計画について話し合う必要がある。"
+        },
+        {
+          "id": "de-220",
+          "de": "beschreiben",
+          "ja": "描写する、説明する",
+          "note": "beschreibt – beschrieb – beschrieben",
+          "example": "Können Sie den Unfall beschreiben?",
+          "exampleJa": "事故の状況を説明できますか。"
+        },
+        {
+          "id": "de-221",
+          "de": "befürchten",
+          "ja": "恐れる、懸念する",
+          "note": "",
+          "example": "Ich befürchte, dass wir zu spät kommen.",
+          "exampleJa": "遅刻するのではないかと心配している。"
+        },
+        {
+          "id": "de-222",
+          "de": "bemerken",
+          "ja": "気づく",
+          "note": "",
+          "example": "Ich habe den Unterschied sofort bemerkt.",
+          "exampleJa": "すぐに違いに気づいた。"
+        },
+        {
+          "id": "de-223",
+          "de": "betreffen",
+          "ja": "関係する、影響する",
+          "note": "betrifft – betraf – betroffen",
+          "example": "Diese Regel betrifft alle Mitarbeiter.",
+          "exampleJa": "この規則は全従業員に関係する。"
+        },
+        {
+          "id": "de-224",
+          "de": "bieten",
+          "ja": "提供する",
+          "note": "bietet – bot – geboten",
+          "example": "Das Hotel bietet einen kostenlosen Shuttlebus.",
+          "exampleJa": "ホテルは無料の送迎バスを提供している。"
+        },
+        {
+          "id": "de-225",
+          "de": "bitten",
+          "ja": "頼む",
+          "note": "bittet – bat – gebeten; um + Akk.",
+          "example": "Darf ich Sie um Hilfe bitten?",
+          "exampleJa": "助けをお願いしてもよいですか。"
+        },
+        {
+          "id": "de-226",
+          "de": "dauern",
+          "ja": "時間がかかる、続く",
+          "note": "",
+          "example": "Die Fahrt dauert etwa zwei Stunden.",
+          "exampleJa": "移動には約2時間かかる。"
+        },
+        {
+          "id": "de-227",
+          "de": "drohen",
+          "ja": "脅す、〜する恐れがある",
+          "note": "jemandem drohen; mit + Dat.",
+          "example": "Die Verhandlungen drohen zu scheitern.",
+          "exampleJa": "交渉が失敗する恐れがある。"
+        },
+        {
+          "id": "de-228",
+          "de": "erfahren",
+          "ja": "知る、聞いて知る",
+          "note": "erfährt – erfuhr – erfahren",
+          "example": "Davon habe ich erst gestern erfahren.",
+          "exampleJa": "そのことは昨日初めて知った。"
+        },
+        {
+          "id": "de-229",
+          "de": "erhalten",
+          "ja": "受け取る、維持する",
+          "note": "erhält – erhielt – erhalten",
+          "example": "Ich habe Ihre Nachricht erhalten.",
+          "exampleJa": "あなたのメッセージを受け取りました。"
+        },
+        {
+          "id": "de-230",
+          "de": "erwarten",
+          "ja": "期待する、予想する",
+          "note": "",
+          "example": "Wir erwarten morgen Besuch.",
+          "exampleJa": "明日来客がある予定だ。"
+        },
+        {
+          "id": "de-231",
+          "de": "fehlen",
+          "ja": "不足する、欠けている",
+          "note": "jemandem (Dat.) fehlen",
+          "example": "Mir fehlt noch ein Dokument.",
+          "exampleJa": "まだ書類が一つ足りない。"
+        },
+        {
+          "id": "de-232",
+          "de": "folgen",
+          "ja": "従う、続く",
+          "note": "jemandem (Dat.) folgen",
+          "example": "Bitte folgen Sie mir.",
+          "exampleJa": "私について来てください。"
+        },
+        {
+          "id": "de-233",
+          "de": "gehören",
+          "ja": "所属する、所有される",
+          "note": "jemandem (Dat.) gehören",
+          "example": "Wem gehört diese Tasche?",
+          "exampleJa": "このかばんは誰のものですか。"
+        },
+        {
+          "id": "de-234",
+          "de": "genügen",
+          "ja": "十分である",
+          "note": "jemandem (Dat.) genügen",
+          "example": "Ein kurzer Anruf genügt.",
+          "exampleJa": "短い電話一本で十分だ。"
+        },
+        {
+          "id": "de-235",
+          "de": "genießen",
+          "ja": "楽しむ、享受する",
+          "note": "genießt – genoss – genossen",
+          "example": "Wir genießen die Ruhe am Wochenende.",
+          "exampleJa": "週末の静けさを楽しんでいる。"
+        },
+        {
+          "id": "de-236",
+          "de": "greifen",
+          "ja": "つかむ、手を伸ばす",
+          "note": "greift – griff – gegriffen; nach + Dat.",
+          "example": "Er griff nach seinem Handy.",
+          "exampleJa": "彼は携帯電話に手を伸ばした。"
+        },
+        {
+          "id": "de-237",
+          "de": "heben",
+          "ja": "持ち上げる",
+          "note": "hebt – hob – gehoben",
+          "example": "Kannst du diesen Koffer heben?",
+          "exampleJa": "このスーツケースを持ち上げられる？"
+        },
+        {
+          "id": "de-238",
+          "de": "leihen",
+          "ja": "貸す、借りる",
+          "note": "leiht – lieh – geliehen; sich etwas leihen",
+          "example": "Ich leihe mir ein Fahrrad.",
+          "exampleJa": "自転車を借りる。"
+        },
+        {
+          "id": "de-239",
+          "de": "liefern",
+          "ja": "届ける、供給する",
+          "note": "",
+          "example": "Die Firma liefert das Paket morgen.",
+          "exampleJa": "会社は明日荷物を届ける。"
+        },
+        {
+          "id": "de-240",
+          "de": "lügen",
+          "ja": "うそをつく",
+          "note": "lügt – log – gelogen",
+          "example": "Warum hast du gelogen?",
+          "exampleJa": "なぜうそをついたの？"
+        },
+        {
+          "id": "de-241",
+          "de": "passen",
+          "ja": "合う、適する",
+          "note": "jemandem passen; zu + Dat.",
+          "example": "Passt dir dieser Termin?",
+          "exampleJa": "この日程で都合はいい？"
+        },
+        {
+          "id": "de-242",
+          "de": "prüfen",
+          "ja": "確認する、検査する",
+          "note": "",
+          "example": "Ich werde die Rechnung prüfen.",
+          "exampleJa": "請求書を確認します。"
+        },
+        {
+          "id": "de-243",
+          "de": "reagieren",
+          "ja": "反応する",
+          "note": "auf + Akk.",
+          "example": "Wie hat sie auf die Nachricht reagiert?",
+          "exampleJa": "彼女はその知らせにどう反応した？"
+        },
+        {
+          "id": "de-244",
+          "de": "reparieren",
+          "ja": "修理する",
+          "note": "",
+          "example": "Kann man das Gerät noch reparieren?",
+          "exampleJa": "その機器はまだ修理できる？"
+        },
+        {
+          "id": "de-245",
+          "de": "schaffen",
+          "ja": "成し遂げる、間に合わせる；作り出す",
+          "note": "達成：schaffte – geschafft；創造：schuf – geschaffen",
+          "example": "Wir haben es rechtzeitig geschafft.",
+          "exampleJa": "時間内になんとかできた。"
+        },
+        {
+          "id": "de-246",
+          "de": "schaden",
+          "ja": "害を与える",
+          "note": "jemandem (Dat.) schaden",
+          "example": "Zu viel Lärm schadet der Konzentration.",
+          "exampleJa": "過度な騒音は集中力を妨げる。"
+        },
+        {
+          "id": "de-247",
+          "de": "schätzen",
+          "ja": "見積もる、評価する、重んじる",
+          "note": "",
+          "example": "Ich schätze deine Ehrlichkeit.",
+          "exampleJa": "君の正直さを高く評価している。"
+        },
+        {
+          "id": "de-248",
+          "de": "schützen",
+          "ja": "守る、保護する",
+          "note": "vor + Dat.",
+          "example": "Die Jacke schützt vor Regen.",
+          "exampleJa": "その上着は雨から守ってくれる。"
+        },
+        {
+          "id": "de-249",
+          "de": "sparen",
+          "ja": "節約する、貯める",
+          "note": "auf + Akk. sparen：〜のために貯める",
+          "example": "Wir sparen auf eine neue Küche.",
+          "exampleJa": "新しいキッチンのために貯金している。"
+        },
+        {
+          "id": "de-250",
+          "de": "überprüfen",
+          "ja": "点検する、確認する",
+          "note": "",
+          "example": "Bitte überprüfen Sie Ihre Daten.",
+          "exampleJa": "入力した情報を確認してください。"
+        }
+      ]
+    },
+    {
+      "id": "b1-02",
+      "title": "B1-02 · 分離動詞・非分離動詞",
+      "words": [
+        {
+          "id": "de-251",
+          "de": "abfahren",
+          "ja": "出発する",
+          "note": "fährt ab – fuhr ab – ist abgefahren",
+          "example": "Der Zug fährt um acht ab.",
+          "exampleJa": "列車は8時に出発する。"
+        },
+        {
+          "id": "de-252",
+          "de": "abgeben",
+          "ja": "提出する、渡す",
+          "note": "gibt ab – gab ab – abgegeben",
+          "example": "Bitte geben Sie das Formular am Schalter ab.",
+          "exampleJa": "窓口に書類を提出してください。"
+        },
+        {
+          "id": "de-253",
+          "de": "abheben",
+          "ja": "引き出す、離陸する",
+          "note": "hebt ab – hob ab – abgehoben",
+          "example": "Ich möchte Geld am Automaten abheben.",
+          "exampleJa": "ATMでお金を引き出したい。"
+        },
+        {
+          "id": "de-254",
+          "de": "abholen",
+          "ja": "迎えに行く、受け取る",
+          "note": "",
+          "example": "Ich hole dich am Bahnhof ab.",
+          "exampleJa": "駅まで迎えに行くよ。"
+        },
+        {
+          "id": "de-255",
+          "de": "absagen",
+          "ja": "取り消す、断る",
+          "note": "",
+          "example": "Wir mussten den Termin absagen.",
+          "exampleJa": "予定を取り消さなければならなかった。"
+        },
+        {
+          "id": "de-256",
+          "de": "abschließen",
+          "ja": "施錠する、締結する、完了する",
+          "note": "schließt ab – schloss ab – abgeschlossen",
+          "example": "Wir haben einen neuen Vertrag abgeschlossen.",
+          "exampleJa": "新しい契約を締結した。"
+        },
+        {
+          "id": "de-257",
+          "de": "abstellen",
+          "ja": "置く、停止する",
+          "note": "",
+          "example": "Bitte stellen Sie den Motor ab.",
+          "exampleJa": "エンジンを止めてください。"
+        },
+        {
+          "id": "de-258",
+          "de": "anbieten",
+          "ja": "提供する、申し出る",
+          "note": "bietet an – bot an – angeboten",
+          "example": "Er bot mir seine Hilfe an.",
+          "exampleJa": "彼は助けを申し出てくれた。"
+        },
+        {
+          "id": "de-259",
+          "de": "anfordern",
+          "ja": "取り寄せる、要求する",
+          "note": "",
+          "example": "Wir haben die Unterlagen angefordert.",
+          "exampleJa": "書類を取り寄せた。"
+        },
+        {
+          "id": "de-260",
+          "de": "ankündigen",
+          "ja": "予告する、発表する",
+          "note": "",
+          "example": "Die Firma hat eine Änderung angekündigt.",
+          "exampleJa": "会社が変更を発表した。"
+        },
+        {
+          "id": "de-261",
+          "de": "anrufen",
+          "ja": "電話をかける",
+          "note": "ruft an – rief an – angerufen",
+          "example": "Ich rufe dich später an.",
+          "exampleJa": "あとで電話するよ。"
+        },
+        {
+          "id": "de-262",
+          "de": "anschalten",
+          "ja": "スイッチを入れる",
+          "note": "",
+          "example": "Kannst du bitte das Licht anschalten?",
+          "exampleJa": "電気をつけてくれる？"
+        },
+        {
+          "id": "de-263",
+          "de": "anschließen",
+          "ja": "接続する、つなぐ",
+          "note": "schließt an – schloss an – angeschlossen",
+          "example": "Schließen Sie das Kabel hier an.",
+          "exampleJa": "ケーブルをここに接続してください。"
+        },
+        {
+          "id": "de-264",
+          "de": "anstellen",
+          "ja": "雇う、（機器を）つける",
+          "note": "",
+          "example": "Die Firma stellt neue Mitarbeiter an.",
+          "exampleJa": "会社は新しい従業員を雇う。"
+        },
+        {
+          "id": "de-265",
+          "de": "auffallen",
+          "ja": "目立つ、気づかれる",
+          "note": "fällt auf – fiel auf – ist aufgefallen; jemandem (Dat.)",
+          "example": "Mir ist ein Fehler aufgefallen.",
+          "exampleJa": "ミスに気づいた。"
+        },
+        {
+          "id": "de-266",
+          "de": "auffordern",
+          "ja": "要求する、促す",
+          "note": "jemanden auffordern, … zu",
+          "example": "Er forderte mich auf, zu warten.",
+          "exampleJa": "彼は私に待つよう求めた。"
+        },
+        {
+          "id": "de-267",
+          "de": "aufhalten",
+          "ja": "引き止める、遅らせる",
+          "note": "hält auf – hielt auf – aufgehalten",
+          "example": "Der Stau hat uns lange aufgehalten.",
+          "exampleJa": "渋滞のため長時間足止めされた。"
+        },
+        {
+          "id": "de-268",
+          "de": "aufheben",
+          "ja": "拾う、取っておく、廃止する",
+          "note": "hebt auf – hob auf – aufgehoben",
+          "example": "Heb die Quittung bitte auf.",
+          "exampleJa": "領収書は取っておいてね。"
+        },
+        {
+          "id": "de-269",
+          "de": "aufhören",
+          "ja": "やめる、終わる",
+          "note": "mit + Dat. aufhören",
+          "example": "Wann hört der Regen endlich auf?",
+          "exampleJa": "雨はいつようやく止むのだろう。"
+        },
+        {
+          "id": "de-270",
+          "de": "aufladen",
+          "ja": "充電する、積み込む",
+          "note": "lädt auf – lud auf – aufgeladen",
+          "example": "Ich muss mein Handy aufladen.",
+          "exampleJa": "携帯を充電しなければならない。"
+        },
+        {
+          "id": "de-271",
+          "de": "aufpassen",
+          "ja": "注意する、見張る",
+          "note": "auf + Akk.",
+          "example": "Pass auf deine Tasche auf.",
+          "exampleJa": "かばんに注意してね。"
+        },
+        {
+          "id": "de-272",
+          "de": "aufstehen",
+          "ja": "起きる、立ち上がる",
+          "note": "steht auf – stand auf – ist aufgestanden",
+          "example": "Ich bin heute früh aufgestanden.",
+          "exampleJa": "今日は早起きした。"
+        },
+        {
+          "id": "de-273",
+          "de": "auftragen",
+          "ja": "塗る、命じる",
+          "note": "trägt auf – trug auf – aufgetragen",
+          "example": "Tragen Sie die Creme dünn auf.",
+          "exampleJa": "クリームを薄く塗ってください。"
+        },
+        {
+          "id": "de-274",
+          "de": "ausfallen",
+          "ja": "中止になる、故障する",
+          "note": "fällt aus – fiel aus – ist ausgefallen",
+          "example": "Der Unterricht fällt heute aus.",
+          "exampleJa": "今日は授業が休講です。"
+        },
+        {
+          "id": "de-275",
+          "de": "ausfüllen",
+          "ja": "記入する、満たす",
+          "note": "",
+          "example": "Bitte füllen Sie dieses Formular aus.",
+          "exampleJa": "この用紙に記入してください。"
+        },
+        {
+          "id": "de-276",
+          "de": "ausgeben",
+          "ja": "支出する、配布する",
+          "note": "gibt aus – gab aus – ausgegeben",
+          "example": "Er gibt viel Geld für Bücher aus.",
+          "exampleJa": "彼は本に多くのお金を使う。"
+        },
+        {
+          "id": "de-277",
+          "de": "ausgehen",
+          "ja": "外出する、消える、尽きる",
+          "note": "geht aus – ging aus – ist ausgegangen",
+          "example": "Uns ist das Benzin ausgegangen.",
+          "exampleJa": "ガソリンが切れた。"
+        },
+        {
+          "id": "de-278",
+          "de": "aushalten",
+          "ja": "耐える、我慢する",
+          "note": "hält aus – hielt aus – ausgehalten",
+          "example": "Ich halte diese Hitze kaum aus.",
+          "exampleJa": "この暑さにはほとんど耐えられない。"
+        },
+        {
+          "id": "de-279",
+          "de": "ausleihen",
+          "ja": "借りる、貸し出す",
+          "note": "leiht aus – lieh aus – ausgeliehen",
+          "example": "Ich habe mir ein Buch ausgeliehen.",
+          "exampleJa": "本を借りた。"
+        },
+        {
+          "id": "de-280",
+          "de": "ausmachen",
+          "ja": "消す、占める、取り決める、気に障る",
+          "note": "jemandem etwas ausmachen：人にとって不都合である（Dat.）",
+          "example": "Macht es dir etwas aus, wenn ich das Fenster öffne?",
+          "exampleJa": "窓を開けても構わない？"
+        },
+        {
+          "id": "de-281",
+          "de": "ausprobieren",
+          "ja": "試してみる",
+          "note": "",
+          "example": "Ich möchte die neue App ausprobieren.",
+          "exampleJa": "新しいアプリを試してみたい。"
+        },
+        {
+          "id": "de-282",
+          "de": "ausreichen",
+          "ja": "十分である",
+          "note": "",
+          "example": "Das Geld reicht für die Reparatur aus.",
+          "exampleJa": "お金は修理に十分足りる。"
+        },
+        {
+          "id": "de-283",
+          "de": "ausrichten",
+          "ja": "伝える、開催する、向きを合わせる",
+          "note": "",
+          "example": "Richten Sie ihm bitte Grüße aus.",
+          "exampleJa": "彼によろしくお伝えください。"
+        },
+        {
+          "id": "de-284",
+          "de": "ausschalten",
+          "ja": "スイッチを切る",
+          "note": "",
+          "example": "Schalten Sie bitte das Gerät aus.",
+          "exampleJa": "機器の電源を切ってください。"
+        },
+        {
+          "id": "de-285",
+          "de": "aussehen",
+          "ja": "〜に見える",
+          "note": "sieht aus – sah aus – ausgesehen",
+          "example": "Das sieht schwierig aus.",
+          "exampleJa": "難しそうに見える。"
+        },
+        {
+          "id": "de-286",
+          "de": "einfallen",
+          "ja": "思いつく",
+          "note": "fällt ein – fiel ein – ist eingefallen; jemandem (Dat.)",
+          "example": "Mir fällt gerade nichts ein.",
+          "exampleJa": "今は何も思いつかない。"
+        },
+        {
+          "id": "de-287",
+          "de": "einführen",
+          "ja": "導入する、輸入する",
+          "note": "",
+          "example": "Die Schule führt neue Regeln ein.",
+          "exampleJa": "学校は新しい規則を導入する。"
+        },
+        {
+          "id": "de-288",
+          "de": "eingeben",
+          "ja": "入力する",
+          "note": "gibt ein – gab ein – eingegeben",
+          "example": "Geben Sie hier Ihr Passwort ein.",
+          "exampleJa": "ここにパスワードを入力してください。"
+        },
+        {
+          "id": "de-289",
+          "de": "einladen",
+          "ja": "招待する",
+          "note": "lädt ein – lud ein – eingeladen",
+          "example": "Sie hat uns zum Essen eingeladen.",
+          "exampleJa": "彼女は私たちを食事に招いた。"
+        },
+        {
+          "id": "de-290",
+          "de": "einrichten",
+          "ja": "設置する、整える",
+          "note": "",
+          "example": "Wir richten das neue Büro ein.",
+          "exampleJa": "新しいオフィスを整えている。"
+        },
+        {
+          "id": "de-291",
+          "de": "einsteigen",
+          "ja": "乗り込む、参入する",
+          "note": "steigt ein – stieg ein – ist eingestiegen",
+          "example": "Bitte steigen Sie hinten ein.",
+          "exampleJa": "後ろから乗ってください。"
+        },
+        {
+          "id": "de-292",
+          "de": "festhalten",
+          "ja": "保持する、記録する",
+          "note": "hält fest – hielt fest – festgehalten",
+          "example": "Wir halten die Ergebnisse schriftlich fest.",
+          "exampleJa": "結果を書面に記録する。"
+        },
+        {
+          "id": "de-293",
+          "de": "herstellen",
+          "ja": "製造する、作り出す",
+          "note": "",
+          "example": "Die Firma stellt Maschinen her.",
+          "exampleJa": "会社は機械を製造している。"
+        },
+        {
+          "id": "de-294",
+          "de": "mitbringen",
+          "ja": "持参する",
+          "note": "bringt mit – brachte mit – mitgebracht",
+          "example": "Bring bitte deinen Ausweis mit.",
+          "exampleJa": "身分証を持ってきてね。"
+        },
+        {
+          "id": "de-295",
+          "de": "nachfragen",
+          "ja": "尋ねる、問い合わせる",
+          "note": "",
+          "example": "Ich frage beim Kundenservice nach.",
+          "exampleJa": "カスタマーサービスに問い合わせる。"
+        },
+        {
+          "id": "de-296",
+          "de": "nachschlagen",
+          "ja": "調べる",
+          "note": "schlägt nach – schlug nach – nachgeschlagen",
+          "example": "Ich schlage das Wort im Wörterbuch nach.",
+          "exampleJa": "辞書でその単語を調べる。"
+        },
+        {
+          "id": "de-297",
+          "de": "umsteigen",
+          "ja": "乗り換える",
+          "note": "steigt um – stieg um – ist umgestiegen",
+          "example": "In Köln müssen wir umsteigen.",
+          "exampleJa": "ケルンで乗り換えなければならない。"
+        },
+        {
+          "id": "de-298",
+          "de": "verschieben",
+          "ja": "延期する、ずらす",
+          "note": "verschiebt – verschob – verschoben（非分離）",
+          "example": "Wir verschieben das Treffen auf Freitag.",
+          "exampleJa": "会合を金曜日に延期する。"
+        },
+        {
+          "id": "de-299",
+          "de": "zusagen",
+          "ja": "承諾する、確約する；気に入る",
+          "note": "",
+          "example": "Er hat für morgen zugesagt.",
+          "exampleJa": "彼は明日の参加を承諾した。"
+        },
+        {
+          "id": "de-300",
+          "de": "zurückgeben",
+          "ja": "返す",
+          "note": "gibt zurück – gab zurück – zurückgegeben",
+          "example": "Ich muss das Buch morgen zurückgeben.",
+          "exampleJa": "明日本を返さなければならない。"
+        }
+      ]
+    },
+    {
+      "id": "b1-03",
+      "title": "B1-03 · 再帰動詞・前置詞を伴う動詞",
+      "words": [
+        {
+          "id": "de-301",
+          "de": "sich erinnern",
+          "ja": "思い出す、覚えている",
+          "note": "an + Akk.",
+          "example": "Ich erinnere mich gern an diese Reise.",
+          "exampleJa": "その旅行を懐かしく思い出す。"
+        },
+        {
+          "id": "de-302",
+          "de": "sich freuen",
+          "ja": "喜ぶ、楽しみにする",
+          "note": "über + Akk.（喜ぶ）；auf + Akk.（楽しみ）",
+          "example": "Ich freue mich auf das Wochenende.",
+          "exampleJa": "週末を楽しみにしている。"
+        },
+        {
+          "id": "de-303",
+          "de": "sich ärgern",
+          "ja": "腹を立てる",
+          "note": "über + Akk.",
+          "example": "Sie ärgert sich über den Fehler.",
+          "exampleJa": "彼女はそのミスに腹を立てている。"
+        },
+        {
+          "id": "de-304",
+          "de": "sich entschuldigen",
+          "ja": "謝る",
+          "note": "bei + Dat.（相手）；für + Akk.（理由）",
+          "example": "Ich möchte mich für die Verspätung entschuldigen.",
+          "exampleJa": "遅刻をおわびしたいです。"
+        },
+        {
+          "id": "de-305",
+          "de": "sich bedanken",
+          "ja": "お礼を言う",
+          "note": "bei + Dat.；für + Akk.",
+          "example": "Ich bedanke mich bei Ihnen für Ihre Hilfe.",
+          "exampleJa": "ご協力に感謝します。"
+        },
+        {
+          "id": "de-306",
+          "de": "sich beschweren",
+          "ja": "苦情を言う",
+          "note": "bei + Dat.；über + Akk.",
+          "example": "Er beschwert sich über den Lärm.",
+          "exampleJa": "彼は騒音に苦情を言っている。"
+        },
+        {
+          "id": "de-307",
+          "de": "sich interessieren",
+          "ja": "関心を持つ",
+          "note": "für + Akk.",
+          "example": "Sie interessiert sich für moderne Kunst.",
+          "exampleJa": "彼女は現代美術に関心がある。"
+        },
+        {
+          "id": "de-308",
+          "de": "sich konzentrieren",
+          "ja": "集中する",
+          "note": "auf + Akk.",
+          "example": "Ich muss mich auf die Arbeit konzentrieren.",
+          "exampleJa": "仕事に集中しなければならない。"
+        },
+        {
+          "id": "de-309",
+          "de": "sich vorbereiten",
+          "ja": "準備する",
+          "note": "auf + Akk.",
+          "example": "Wir bereiten uns auf die Prüfung vor.",
+          "exampleJa": "私たちは試験に備えている。"
+        },
+        {
+          "id": "de-310",
+          "de": "sich informieren",
+          "ja": "情報を得る、調べる",
+          "note": "über + Akk.",
+          "example": "Ich informiere mich über die Öffnungszeiten.",
+          "exampleJa": "営業時間について調べる。"
+        },
+        {
+          "id": "de-311",
+          "de": "sich erkundigen",
+          "ja": "問い合わせる",
+          "note": "nach + Dat.; bei + Dat.",
+          "example": "Ich erkundige mich nach den Kosten.",
+          "exampleJa": "費用について問い合わせる。"
+        },
+        {
+          "id": "de-312",
+          "de": "sich bewerben",
+          "ja": "応募する",
+          "note": "um + Akk.; bei + Dat.",
+          "example": "Sie bewirbt sich um eine Stelle.",
+          "exampleJa": "彼女は職に応募している。"
+        },
+        {
+          "id": "de-313",
+          "de": "sich unterhalten",
+          "ja": "会話する",
+          "note": "mit + Dat.; über + Akk.",
+          "example": "Wir haben uns lange über die Reise unterhalten.",
+          "exampleJa": "旅行について長く話した。"
+        },
+        {
+          "id": "de-314",
+          "de": "sich treffen",
+          "ja": "会う、待ち合わせる",
+          "note": "mit + Dat.",
+          "example": "Ich treffe mich morgen mit einem Freund.",
+          "exampleJa": "明日友人と会う。"
+        },
+        {
+          "id": "de-315",
+          "de": "sich verabreden",
+          "ja": "会う約束をする",
+          "note": "mit + Dat.",
+          "example": "Wir haben uns für Samstag verabredet.",
+          "exampleJa": "土曜日に会う約束をした。"
+        },
+        {
+          "id": "de-316",
+          "de": "sich streiten",
+          "ja": "口論する",
+          "note": "mit + Dat.; über・um + Akk.",
+          "example": "Die Kinder streiten sich um ein Spielzeug.",
+          "exampleJa": "子供たちはおもちゃを巡ってけんかしている。"
+        },
+        {
+          "id": "de-317",
+          "de": "sich vertragen",
+          "ja": "仲よくする、仲直りする",
+          "note": "mit + Dat.",
+          "example": "Die beiden vertragen sich wieder.",
+          "exampleJa": "二人はまた仲よくなった。"
+        },
+        {
+          "id": "de-318",
+          "de": "sich wundern",
+          "ja": "驚く、不思議に思う",
+          "note": "über + Akk.",
+          "example": "Ich wundere mich über seine Antwort.",
+          "exampleJa": "彼の答えを不思議に思う。"
+        },
+        {
+          "id": "de-319",
+          "de": "sich fürchten",
+          "ja": "怖がる",
+          "note": "vor + Dat.",
+          "example": "Das Kind fürchtet sich vor Hunden.",
+          "exampleJa": "その子は犬を怖がる。"
+        },
+        {
+          "id": "de-320",
+          "de": "sich schämen",
+          "ja": "恥ずかしく思う",
+          "note": "für + Akk.",
+          "example": "Er schämt sich für sein Verhalten.",
+          "exampleJa": "彼は自分の振る舞いを恥じている。"
+        },
+        {
+          "id": "de-321",
+          "de": "sich sorgen",
+          "ja": "心配する",
+          "note": "um + Akk.",
+          "example": "Sie sorgt sich um ihre Mutter.",
+          "exampleJa": "彼女は母親を心配している。"
+        },
+        {
+          "id": "de-322",
+          "de": "sich erholen",
+          "ja": "休養する、回復する",
+          "note": "von + Dat.",
+          "example": "Ich muss mich von der Reise erholen.",
+          "exampleJa": "旅行の疲れを癒やさなければならない。"
+        },
+        {
+          "id": "de-323",
+          "de": "sich entspannen",
+          "ja": "くつろぐ、緊張を解く",
+          "note": "",
+          "example": "Am Abend entspanne ich mich gern zu Hause.",
+          "exampleJa": "夜は家でゆっくりするのが好きだ。"
+        },
+        {
+          "id": "de-324",
+          "de": "sich beeilen",
+          "ja": "急ぐ",
+          "note": "",
+          "example": "Wir müssen uns beeilen.",
+          "exampleJa": "急がなければならない。"
+        },
+        {
+          "id": "de-325",
+          "de": "sich verspäten",
+          "ja": "遅れる",
+          "note": "",
+          "example": "Der Bus hat sich verspätet.",
+          "exampleJa": "バスが遅れた。"
+        },
+        {
+          "id": "de-326",
+          "de": "sich verirren",
+          "ja": "道に迷う",
+          "note": "",
+          "example": "Wir haben uns in der Altstadt verirrt.",
+          "exampleJa": "旧市街で道に迷った。"
+        },
+        {
+          "id": "de-327",
+          "de": "sich ausruhen",
+          "ja": "休む",
+          "note": "",
+          "example": "Ruh dich ein bisschen aus.",
+          "exampleJa": "少し休んでね。"
+        },
+        {
+          "id": "de-328",
+          "de": "sich anmelden",
+          "ja": "申し込む、登録する",
+          "note": "für + Akk.; bei + Dat.",
+          "example": "Ich habe mich für den Kurs angemeldet.",
+          "exampleJa": "講座に申し込んだ。"
+        },
+        {
+          "id": "de-329",
+          "de": "sich abmelden",
+          "ja": "登録を解除する、欠席を届け出る",
+          "note": "von + Dat.",
+          "example": "Ich muss mich vom Kurs abmelden.",
+          "exampleJa": "講座の登録を取り消さなければならない。"
+        },
+        {
+          "id": "de-330",
+          "de": "sich umziehen",
+          "ja": "着替える",
+          "note": "zieht sich um – zog sich um – umgezogen",
+          "example": "Ich ziehe mich schnell um.",
+          "exampleJa": "急いで着替える。"
+        },
+        {
+          "id": "de-331",
+          "de": "sich verletzen",
+          "ja": "けがをする",
+          "note": "",
+          "example": "Er hat sich beim Sport verletzt.",
+          "exampleJa": "彼はスポーツ中にけがをした。"
+        },
+        {
+          "id": "de-332",
+          "de": "sich irren",
+          "ja": "間違える、勘違いする",
+          "note": "",
+          "example": "Da habe ich mich geirrt.",
+          "exampleJa": "そこは私の勘違いだった。"
+        },
+        {
+          "id": "de-333",
+          "de": "es handelt sich um",
+          "ja": "〜のことである",
+          "note": "es handelt sich um + Akk.",
+          "example": "Es handelt sich um ein Missverständnis.",
+          "exampleJa": "それは誤解です。"
+        },
+        {
+          "id": "de-334",
+          "de": "sich eignen",
+          "ja": "適している",
+          "note": "für + Akk.",
+          "example": "Dieser Raum eignet sich für kleine Gruppen.",
+          "exampleJa": "この部屋は少人数のグループに適している。"
+        },
+        {
+          "id": "de-335",
+          "de": "abhängen von",
+          "ja": "〜次第である",
+          "note": "von + Dat.; hängt ab",
+          "example": "Das hängt vom Wetter ab.",
+          "exampleJa": "それは天候次第だ。"
+        },
+        {
+          "id": "de-336",
+          "de": "achten auf",
+          "ja": "〜に注意する",
+          "note": "auf + Akk.",
+          "example": "Achten Sie auf die richtige Aussprache.",
+          "exampleJa": "正しい発音に注意してください。"
+        },
+        {
+          "id": "de-337",
+          "de": "teilnehmen an",
+          "ja": "〜に参加する",
+          "note": "an + Dat.; nimmt teil",
+          "example": "Ich nehme an der Besprechung teil.",
+          "exampleJa": "会議に参加する。"
+        },
+        {
+          "id": "de-338",
+          "de": "warten auf",
+          "ja": "〜を待つ",
+          "note": "auf + Akk.",
+          "example": "Wir warten auf den nächsten Bus.",
+          "exampleJa": "次のバスを待っている。"
+        },
+        {
+          "id": "de-339",
+          "de": "hoffen auf",
+          "ja": "〜を期待する",
+          "note": "auf + Akk.",
+          "example": "Wir hoffen auf besseres Wetter.",
+          "exampleJa": "天気がよくなることを期待している。"
+        },
+        {
+          "id": "de-340",
+          "de": "denken an",
+          "ja": "〜のことを考える、忘れずに覚えておく",
+          "note": "an + Akk.",
+          "example": "Denk bitte an den Termin morgen.",
+          "exampleJa": "明日の予定を忘れないでね。"
+        },
+        {
+          "id": "de-341",
+          "de": "leiden unter",
+          "ja": "〜に苦しむ",
+          "note": "unter + Dat.",
+          "example": "Viele Menschen leiden unter dem Lärm.",
+          "exampleJa": "多くの人が騒音に苦しんでいる。"
+        },
+        {
+          "id": "de-342",
+          "de": "gehören zu",
+          "ja": "〜の一部である",
+          "note": "zu + Dat.",
+          "example": "Das gehört nicht zu meinen Aufgaben.",
+          "exampleJa": "それは私の担当業務ではない。"
+        },
+        {
+          "id": "de-343",
+          "de": "bestehen auf",
+          "ja": "〜を強く求める",
+          "note": "auf + Dat.",
+          "example": "Sie besteht auf einer schriftlichen Antwort.",
+          "exampleJa": "彼女は書面での回答を強く求めている。"
+        },
+        {
+          "id": "de-344",
+          "de": "zählen zu",
+          "ja": "〜に数えられる、属する",
+          "note": "zu + Dat.",
+          "example": "Das zählt zu seinen größten Erfolgen.",
+          "exampleJa": "それは彼の最大の成功の一つに数えられる。"
+        },
+        {
+          "id": "de-345",
+          "de": "führen zu",
+          "ja": "〜につながる",
+          "note": "zu + Dat.",
+          "example": "Der Fehler führte zu Problemen.",
+          "exampleJa": "そのミスが問題につながった。"
+        },
+        {
+          "id": "de-346",
+          "de": "fragen nach",
+          "ja": "〜について尋ねる",
+          "note": "nach + Dat.",
+          "example": "Er fragte nach dem Preis.",
+          "exampleJa": "彼は値段について尋ねた。"
+        },
+        {
+          "id": "de-347",
+          "de": "suchen nach",
+          "ja": "〜を探す",
+          "note": "nach + Dat.",
+          "example": "Wir suchen nach einer Lösung.",
+          "exampleJa": "解決策を探している。"
+        },
+        {
+          "id": "de-348",
+          "de": "glauben an",
+          "ja": "〜を信じる",
+          "note": "an + Akk.",
+          "example": "Sie glaubt an den Erfolg des Projekts.",
+          "exampleJa": "彼女はプロジェクトの成功を信じている。"
+        },
+        {
+          "id": "de-349",
+          "de": "sich richten nach",
+          "ja": "〜に従う、〜を基準とする",
+          "note": "nach + Dat.",
+          "example": "Wir richten uns nach dem Zeitplan.",
+          "exampleJa": "時間割に従う。"
+        },
+        {
+          "id": "de-350",
+          "de": "sich einlassen auf",
+          "ja": "〜に応じる、関わることにする",
+          "note": "auf + Akk.; lässt sich ein",
+          "example": "Ich möchte mich darauf nicht einlassen.",
+          "exampleJa": "それには関わりたくない。"
+        }
+      ]
+    },
+    {
+      "id": "b1-04",
+      "title": "B1-04 · 生活・住居・買い物",
+      "words": [
+        {
+          "id": "de-351",
+          "de": "die Miete",
+          "ja": "家賃",
+          "note": "複数形：Mieten",
+          "example": "Die Miete ist dieses Jahr gestiegen.",
+          "exampleJa": "今年は家賃が上がった。"
+        },
+        {
+          "id": "de-352",
+          "de": "die Nebenkosten",
+          "ja": "家賃以外の付帯費用",
+          "note": "複数名詞",
+          "example": "Sind die Nebenkosten in der Miete enthalten?",
+          "exampleJa": "付帯費用は家賃に含まれていますか。"
+        },
+        {
+          "id": "de-353",
+          "de": "die Kaution",
+          "ja": "敷金、保証金",
+          "note": "複数形：Kautionen",
+          "example": "Wir müssen drei Monatsmieten als Kaution zahlen.",
+          "exampleJa": "家賃3か月分を敷金として払わなければならない。"
+        },
+        {
+          "id": "de-354",
+          "de": "der Vermieter",
+          "ja": "貸主、大家",
+          "note": "複数形：Vermieter",
+          "example": "Ich habe den Vermieter angerufen.",
+          "exampleJa": "大家に電話した。"
+        },
+        {
+          "id": "de-355",
+          "de": "der Mieter",
+          "ja": "借主、賃借人",
+          "note": "複数形：Mieter",
+          "example": "Die Mieter dürfen den Garten benutzen.",
+          "exampleJa": "借主は庭を利用してよい。"
+        },
+        {
+          "id": "de-356",
+          "de": "der Mietvertrag",
+          "ja": "賃貸契約",
+          "note": "複数形：Mietverträge",
+          "example": "Lesen Sie den Mietvertrag sorgfältig durch.",
+          "exampleJa": "賃貸契約書をよく読んでください。"
+        },
+        {
+          "id": "de-357",
+          "de": "der Haushalt",
+          "ja": "家庭、家計、世帯",
+          "note": "複数形：Haushalte",
+          "example": "Das Gerät spart Strom im Haushalt.",
+          "exampleJa": "その機器は家庭での電力を節約する。"
+        },
+        {
+          "id": "de-358",
+          "de": "die Heizung",
+          "ja": "暖房、暖房設備",
+          "note": "複数形：Heizungen",
+          "example": "Die Heizung funktioniert nicht.",
+          "exampleJa": "暖房が動かない。"
+        },
+        {
+          "id": "de-359",
+          "de": "der Wasserhahn",
+          "ja": "蛇口",
+          "note": "複数形：Wasserhähne",
+          "example": "Der Wasserhahn tropft.",
+          "exampleJa": "蛇口から水が滴っている。"
+        },
+        {
+          "id": "de-360",
+          "de": "der Abfluss",
+          "ja": "排水口、排水",
+          "note": "複数形：Abflüsse",
+          "example": "Der Abfluss ist verstopft.",
+          "exampleJa": "排水口が詰まっている。"
+        },
+        {
+          "id": "de-361",
+          "de": "die Steckdose",
+          "ja": "コンセント",
+          "note": "複数形：Steckdosen",
+          "example": "Wo ist die nächste Steckdose?",
+          "exampleJa": "最寄りのコンセントはどこですか。"
+        },
+        {
+          "id": "de-362",
+          "de": "die Sicherung",
+          "ja": "ヒューズ、ブレーカー、安全装置",
+          "note": "複数形：Sicherungen",
+          "example": "Die Sicherung ist herausgesprungen.",
+          "exampleJa": "ブレーカーが落ちた。"
+        },
+        {
+          "id": "de-363",
+          "de": "das Werkzeug",
+          "ja": "工具",
+          "note": "複数形：Werkzeuge",
+          "example": "Für die Reparatur brauche ich Werkzeug.",
+          "exampleJa": "修理には工具が必要だ。"
+        },
+        {
+          "id": "de-364",
+          "de": "das Schloss",
+          "ja": "錠、城",
+          "note": "複数形：Schlösser",
+          "example": "Wir müssen das Schloss austauschen.",
+          "exampleJa": "錠を交換しなければならない。"
+        },
+        {
+          "id": "de-365",
+          "de": "die Klingel",
+          "ja": "呼び鈴、ベル",
+          "note": "複数形：Klingeln",
+          "example": "Die Klingel ist kaputt.",
+          "exampleJa": "呼び鈴が壊れている。"
+        },
+        {
+          "id": "de-366",
+          "de": "die Treppe",
+          "ja": "階段",
+          "note": "複数形：Treppen",
+          "example": "Nehmen Sie die Treppe nach oben.",
+          "exampleJa": "階段で上に行ってください。"
+        },
+        {
+          "id": "de-367",
+          "de": "der Aufzug",
+          "ja": "エレベーター",
+          "note": "複数形：Aufzüge",
+          "example": "Der Aufzug ist außer Betrieb.",
+          "exampleJa": "エレベーターは運転停止中だ。"
+        },
+        {
+          "id": "de-368",
+          "de": "der Keller",
+          "ja": "地下室",
+          "note": "複数形：Keller",
+          "example": "Die Fahrräder stehen im Keller.",
+          "exampleJa": "自転車は地下室にある。"
+        },
+        {
+          "id": "de-369",
+          "de": "der Dachboden",
+          "ja": "屋根裏",
+          "note": "複数形：Dachböden",
+          "example": "Die alten Möbel stehen auf dem Dachboden.",
+          "exampleJa": "古い家具は屋根裏にある。"
+        },
+        {
+          "id": "de-370",
+          "de": "der Umzug",
+          "ja": "引っ越し",
+          "note": "複数形：Umzüge",
+          "example": "Der Umzug hat zwei Tage gedauert.",
+          "exampleJa": "引っ越しには2日かかった。"
+        },
+        {
+          "id": "de-371",
+          "de": "die Renovierung",
+          "ja": "改装、修繕",
+          "note": "複数形：Renovierungen",
+          "example": "Die Renovierung beginnt nächste Woche.",
+          "exampleJa": "改装は来週始まる。"
+        },
+        {
+          "id": "de-372",
+          "de": "die Müllabfuhr",
+          "ja": "ごみ収集",
+          "note": "",
+          "example": "Die Müllabfuhr kommt dienstags.",
+          "exampleJa": "ごみ収集は火曜日に来る。"
+        },
+        {
+          "id": "de-373",
+          "de": "der Abfall",
+          "ja": "廃棄物、ごみ",
+          "note": "複数形：Abfälle",
+          "example": "Bitte trennen Sie den Abfall.",
+          "exampleJa": "ごみを分別してください。"
+        },
+        {
+          "id": "de-374",
+          "de": "die Verpackung",
+          "ja": "包装、パッケージ",
+          "note": "複数形：Verpackungen",
+          "example": "Die Verpackung ist beschädigt.",
+          "exampleJa": "包装が破損している。"
+        },
+        {
+          "id": "de-375",
+          "de": "die Quittung",
+          "ja": "領収書",
+          "note": "複数形：Quittungen",
+          "example": "Kann ich bitte eine Quittung bekommen?",
+          "exampleJa": "領収書をいただけますか。"
+        },
+        {
+          "id": "de-376",
+          "de": "der Kassenbon",
+          "ja": "レシート",
+          "note": "複数形：Kassenbons",
+          "example": "Bewahren Sie den Kassenbon auf.",
+          "exampleJa": "レシートを保管してください。"
+        },
+        {
+          "id": "de-377",
+          "de": "der Rabatt",
+          "ja": "割引",
+          "note": "複数形：Rabatte",
+          "example": "Gibt es einen Rabatt für Studenten?",
+          "exampleJa": "学生割引はありますか。"
+        },
+        {
+          "id": "de-378",
+          "de": "das Sonderangebot",
+          "ja": "特売品、特別価格",
+          "note": "複数形：Sonderangebote",
+          "example": "Der Kaffee ist heute im Sonderangebot.",
+          "exampleJa": "コーヒーは今日特売だ。"
+        },
+        {
+          "id": "de-379",
+          "de": "das Wechselgeld",
+          "ja": "おつり",
+          "note": "",
+          "example": "Hier ist Ihr Wechselgeld.",
+          "exampleJa": "おつりです。"
+        },
+        {
+          "id": "de-380",
+          "de": "das Bargeld",
+          "ja": "現金",
+          "note": "",
+          "example": "Wir haben fast kein Bargeld dabei.",
+          "exampleJa": "現金をほとんど持っていない。"
+        },
+        {
+          "id": "de-381",
+          "de": "der Betrag",
+          "ja": "金額",
+          "note": "複数形：Beträge",
+          "example": "Bitte überprüfen Sie den Betrag.",
+          "exampleJa": "金額を確認してください。"
+        },
+        {
+          "id": "de-382",
+          "de": "die Rechnung",
+          "ja": "請求書、計算",
+          "note": "複数形：Rechnungen",
+          "example": "Können wir die Rechnung bekommen?",
+          "exampleJa": "お会計をお願いします。"
+        },
+        {
+          "id": "de-383",
+          "de": "die Lieferung",
+          "ja": "配送、納品",
+          "note": "複数形：Lieferungen",
+          "example": "Die Lieferung kommt morgen.",
+          "exampleJa": "配送は明日届く。"
+        },
+        {
+          "id": "de-384",
+          "de": "die Bestellung",
+          "ja": "注文",
+          "note": "複数形：Bestellungen",
+          "example": "Ich möchte meine Bestellung ändern.",
+          "exampleJa": "注文を変更したい。"
+        },
+        {
+          "id": "de-385",
+          "de": "die Rückgabe",
+          "ja": "返却、返品",
+          "note": "複数形：Rückgaben",
+          "example": "Die Rückgabe ist innerhalb von 14 Tagen möglich.",
+          "exampleJa": "14日以内に返品できる。"
+        },
+        {
+          "id": "de-386",
+          "de": "der Umtausch",
+          "ja": "交換、商品交換",
+          "note": "",
+          "example": "Ist ein Umtausch ohne Kassenbon möglich?",
+          "exampleJa": "レシートなしで交換できますか。"
+        },
+        {
+          "id": "de-387",
+          "de": "der Vorrat",
+          "ja": "蓄え、在庫",
+          "note": "複数形：Vorräte",
+          "example": "Wir haben noch einen kleinen Vorrat an Reis.",
+          "exampleJa": "米の蓄えがまだ少しある。"
+        },
+        {
+          "id": "de-388",
+          "de": "die Zutat",
+          "ja": "材料、食材",
+          "note": "複数形：Zutaten",
+          "example": "Welche Zutaten brauche ich dafür?",
+          "exampleJa": "そのためにはどんな材料が必要ですか。"
+        },
+        {
+          "id": "de-389",
+          "de": "das Haltbarkeitsdatum",
+          "ja": "賞味期限などの表示日",
+          "note": "複数形：Haltbarkeitsdaten",
+          "example": "Schau auf das Haltbarkeitsdatum.",
+          "exampleJa": "期限表示を確認してね。"
+        },
+        {
+          "id": "de-390",
+          "de": "die Portion",
+          "ja": "一人前、分量",
+          "note": "複数形：Portionen",
+          "example": "Eine Portion reicht für zwei Personen.",
+          "exampleJa": "一人前で二人分足りる。"
+        },
+        {
+          "id": "de-391",
+          "de": "die Mahlzeit",
+          "ja": "食事",
+          "note": "複数形：Mahlzeiten",
+          "example": "Wir essen drei Mahlzeiten am Tag.",
+          "exampleJa": "一日に3食食べる。"
+        },
+        {
+          "id": "de-392",
+          "de": "das Gericht",
+          "ja": "料理、裁判所",
+          "note": "複数形：Gerichte",
+          "example": "Dieses Gericht ist sehr beliebt.",
+          "exampleJa": "この料理はとても人気がある。"
+        },
+        {
+          "id": "de-393",
+          "de": "der Geschmack",
+          "ja": "味、好み",
+          "note": "複数形：Geschmäcker",
+          "example": "Das ist nicht mein Geschmack.",
+          "exampleJa": "それは私の好みではない。"
+        },
+        {
+          "id": "de-394",
+          "de": "die Wäsche",
+          "ja": "洗濯物、下着類",
+          "note": "",
+          "example": "Ich muss noch die Wäsche aufhängen.",
+          "exampleJa": "まだ洗濯物を干さなければならない。"
+        },
+        {
+          "id": "de-395",
+          "de": "das Waschmittel",
+          "ja": "洗剤",
+          "note": "複数形：Waschmittel",
+          "example": "Wir brauchen neues Waschmittel.",
+          "exampleJa": "新しい洗剤が必要だ。"
+        },
+        {
+          "id": "de-396",
+          "de": "der Fleck",
+          "ja": "染み、汚れ",
+          "note": "複数形：Flecken",
+          "example": "Der Fleck geht nicht weg.",
+          "exampleJa": "その染みは落ちない。"
+        },
+        {
+          "id": "de-397",
+          "de": "der Staubsauger",
+          "ja": "掃除機",
+          "note": "複数形：Staubsauger",
+          "example": "Der Staubsauger ist kaputt.",
+          "exampleJa": "掃除機が壊れた。"
+        },
+        {
+          "id": "de-398",
+          "de": "die Schublade",
+          "ja": "引き出し",
+          "note": "複数形：Schubladen",
+          "example": "Die Schlüssel liegen in der Schublade.",
+          "exampleJa": "鍵は引き出しにある。"
+        },
+        {
+          "id": "de-399",
+          "de": "das Regal",
+          "ja": "棚",
+          "note": "複数形：Regale",
+          "example": "Stell das Buch ins Regal.",
+          "exampleJa": "本を棚に置いてね。"
+        },
+        {
+          "id": "de-400",
+          "de": "das Geschirr",
+          "ja": "食器",
+          "note": "",
+          "example": "Ich spüle nach dem Essen das Geschirr.",
+          "exampleJa": "食後に食器を洗う。"
+        }
+      ]
+    },
+    {
+      "id": "b1-05",
+      "title": "B1-05 · 交通・旅行・各種手続き",
+      "words": [
+        {
+          "id": "de-401",
+          "de": "die Abfahrt",
+          "ja": "出発",
+          "note": "複数形：Abfahrten",
+          "example": "Die Abfahrt ist für 9 Uhr geplant.",
+          "exampleJa": "出発は9時の予定だ。"
+        },
+        {
+          "id": "de-402",
+          "de": "die Ankunft",
+          "ja": "到着",
+          "note": "複数形：Ankünfte",
+          "example": "Wann ist die voraussichtliche Ankunft?",
+          "exampleJa": "到着予定はいつですか。"
+        },
+        {
+          "id": "de-403",
+          "de": "die Verbindung",
+          "ja": "接続、交通便、つながり",
+          "note": "複数形：Verbindungen",
+          "example": "Gibt es eine direkte Verbindung nach Berlin?",
+          "exampleJa": "ベルリンへの直通便はありますか。"
+        },
+        {
+          "id": "de-404",
+          "de": "die Verspätung",
+          "ja": "遅れ、遅延",
+          "note": "複数形：Verspätungen",
+          "example": "Der Zug hat 20 Minuten Verspätung.",
+          "exampleJa": "列車は20分遅れている。"
+        },
+        {
+          "id": "de-405",
+          "de": "der Fahrplan",
+          "ja": "時刻表",
+          "note": "複数形：Fahrpläne",
+          "example": "Der Fahrplan hat sich geändert.",
+          "exampleJa": "時刻表が変わった。"
+        },
+        {
+          "id": "de-406",
+          "de": "das Gleis",
+          "ja": "線路、プラットホームの番線",
+          "note": "複数形：Gleise",
+          "example": "Der Zug fährt von Gleis 5 ab.",
+          "exampleJa": "列車は5番線から出発する。"
+        },
+        {
+          "id": "de-407",
+          "de": "der Bahnsteig",
+          "ja": "プラットホーム",
+          "note": "複数形：Bahnsteige",
+          "example": "Wir warten auf dem Bahnsteig.",
+          "exampleJa": "ホームで待っている。"
+        },
+        {
+          "id": "de-408",
+          "de": "die Haltestelle",
+          "ja": "停留所",
+          "note": "複数形：Haltestellen",
+          "example": "Wo ist die nächste Haltestelle?",
+          "exampleJa": "最寄りの停留所はどこですか。"
+        },
+        {
+          "id": "de-409",
+          "de": "die Strecke",
+          "ja": "区間、道のり",
+          "note": "複数形：Strecken",
+          "example": "Die Strecke ist wegen Bauarbeiten gesperrt.",
+          "exampleJa": "工事のためその区間は閉鎖されている。"
+        },
+        {
+          "id": "de-410",
+          "de": "die Fahrkarte",
+          "ja": "乗車券",
+          "note": "複数形：Fahrkarten",
+          "example": "Wo kann ich eine Fahrkarte kaufen?",
+          "exampleJa": "どこで乗車券を買えますか。"
+        },
+        {
+          "id": "de-411",
+          "de": "die Ermäßigung",
+          "ja": "割引、減額",
+          "note": "複数形：Ermäßigungen",
+          "example": "Mit dieser Karte bekommen Sie eine Ermäßigung.",
+          "exampleJa": "このカードがあれば割引を受けられる。"
+        },
+        {
+          "id": "de-412",
+          "de": "die Buchung",
+          "ja": "予約、取引記録",
+          "note": "複数形：Buchungen",
+          "example": "Ich habe die Buchung bestätigt.",
+          "exampleJa": "予約を確認した。"
+        },
+        {
+          "id": "de-413",
+          "de": "die Reservierung",
+          "ja": "予約",
+          "note": "複数形：Reservierungen",
+          "example": "Ich habe eine Reservierung auf den Namen Sato.",
+          "exampleJa": "佐藤の名前で予約しています。"
+        },
+        {
+          "id": "de-414",
+          "de": "die Unterkunft",
+          "ja": "宿泊施設、滞在先",
+          "note": "複数形：Unterkünfte",
+          "example": "Wir suchen eine günstige Unterkunft.",
+          "exampleJa": "安い宿泊先を探している。"
+        },
+        {
+          "id": "de-415",
+          "de": "das Gepäck",
+          "ja": "荷物",
+          "note": "",
+          "example": "Mein Gepäck ist nicht angekommen.",
+          "exampleJa": "荷物が届いていない。"
+        },
+        {
+          "id": "de-416",
+          "de": "das Handgepäck",
+          "ja": "機内持ち込み手荷物",
+          "note": "",
+          "example": "Darf ich das als Handgepäck mitnehmen?",
+          "exampleJa": "これは機内に持ち込めますか。"
+        },
+        {
+          "id": "de-417",
+          "de": "die Gepäckaufgabe",
+          "ja": "手荷物預け入れ",
+          "note": "",
+          "example": "Wo ist die Gepäckaufgabe?",
+          "exampleJa": "手荷物預け入れはどこですか。"
+        },
+        {
+          "id": "de-418",
+          "de": "die Abflughalle",
+          "ja": "出発ロビー",
+          "note": "複数形：Abflughallen",
+          "example": "Wir treffen uns in der Abflughalle.",
+          "exampleJa": "出発ロビーで会おう。"
+        },
+        {
+          "id": "de-419",
+          "de": "die Bordkarte",
+          "ja": "搭乗券",
+          "note": "複数形：Bordkarten",
+          "example": "Bitte zeigen Sie Ihre Bordkarte.",
+          "exampleJa": "搭乗券を提示してください。"
+        },
+        {
+          "id": "de-420",
+          "de": "der Anschluss",
+          "ja": "乗り継ぎ、接続",
+          "note": "複数形：Anschlüsse",
+          "example": "Wir haben den Anschluss verpasst.",
+          "exampleJa": "乗り継ぎに間に合わなかった。"
+        },
+        {
+          "id": "de-421",
+          "de": "der Schalter",
+          "ja": "窓口、スイッチ",
+          "note": "複数形：Schalter",
+          "example": "Gehen Sie bitte zu Schalter 3.",
+          "exampleJa": "3番窓口に行ってください。"
+        },
+        {
+          "id": "de-422",
+          "de": "die Maut",
+          "ja": "通行料金",
+          "note": "",
+          "example": "Für diese Autobahn muss man Maut zahlen.",
+          "exampleJa": "この高速道路では通行料金が必要だ。"
+        },
+        {
+          "id": "de-423",
+          "de": "der Stau",
+          "ja": "渋滞",
+          "note": "複数形：Staus",
+          "example": "Wir stehen seit einer Stunde im Stau.",
+          "exampleJa": "1時間前から渋滞にはまっている。"
+        },
+        {
+          "id": "de-424",
+          "de": "die Umleitung",
+          "ja": "迂回路、迂回措置",
+          "note": "複数形：Umleitungen",
+          "example": "Wegen der Baustelle gibt es eine Umleitung.",
+          "exampleJa": "工事のため迂回路がある。"
+        },
+        {
+          "id": "de-425",
+          "de": "die Ausfahrt",
+          "ja": "出口、（高速道路の）出口",
+          "note": "複数形：Ausfahrten",
+          "example": "Nehmen Sie die nächste Ausfahrt.",
+          "exampleJa": "次の出口で降りてください。"
+        },
+        {
+          "id": "de-426",
+          "de": "die Kreuzung",
+          "ja": "交差点",
+          "note": "複数形：Kreuzungen",
+          "example": "An der Kreuzung biegen Sie rechts ab.",
+          "exampleJa": "交差点を右折してください。"
+        },
+        {
+          "id": "de-427",
+          "de": "die Vorfahrt",
+          "ja": "優先通行権",
+          "note": "",
+          "example": "Hier haben die Autos von rechts Vorfahrt.",
+          "exampleJa": "ここでは右から来る車が優先だ。"
+        },
+        {
+          "id": "de-428",
+          "de": "der Führerschein",
+          "ja": "運転免許証",
+          "note": "複数形：Führerscheine",
+          "example": "Haben Sie Ihren Führerschein dabei?",
+          "exampleJa": "免許証を持っていますか。"
+        },
+        {
+          "id": "de-429",
+          "de": "die Panne",
+          "ja": "故障、トラブル",
+          "note": "複数形：Pannen",
+          "example": "Wir hatten auf der Autobahn eine Panne.",
+          "exampleJa": "高速道路で車が故障した。"
+        },
+        {
+          "id": "de-430",
+          "de": "der Ausweis",
+          "ja": "身分証明書",
+          "note": "複数形：Ausweise",
+          "example": "Bitte zeigen Sie Ihren Ausweis.",
+          "exampleJa": "身分証明書を提示してください。"
+        },
+        {
+          "id": "de-431",
+          "de": "der Reisepass",
+          "ja": "パスポート",
+          "note": "複数形：Reisepässe",
+          "example": "Mein Reisepass läuft bald ab.",
+          "exampleJa": "パスポートがもうすぐ期限切れになる。"
+        },
+        {
+          "id": "de-432",
+          "de": "der Antrag",
+          "ja": "申請、申請書",
+          "note": "複数形：Anträge",
+          "example": "Ich habe einen Antrag gestellt.",
+          "exampleJa": "申請をした。"
+        },
+        {
+          "id": "de-433",
+          "de": "das Formular",
+          "ja": "用紙、書式",
+          "note": "複数形：Formulare",
+          "example": "Das Formular ist vollständig ausgefüllt.",
+          "exampleJa": "用紙にはすべて記入されている。"
+        },
+        {
+          "id": "de-434",
+          "de": "die Unterschrift",
+          "ja": "署名",
+          "note": "複数形：Unterschriften",
+          "example": "Hier fehlt Ihre Unterschrift.",
+          "exampleJa": "ここにあなたの署名がありません。"
+        },
+        {
+          "id": "de-435",
+          "de": "die Unterlagen",
+          "ja": "書類、資料",
+          "note": "複数名詞（この意味）",
+          "example": "Bitte bringen Sie alle Unterlagen mit.",
+          "exampleJa": "必要書類をすべて持参してください。"
+        },
+        {
+          "id": "de-436",
+          "de": "die Bescheinigung",
+          "ja": "証明書",
+          "note": "複数形：Bescheinigungen",
+          "example": "Ich brauche eine schriftliche Bescheinigung.",
+          "exampleJa": "書面の証明書が必要だ。"
+        },
+        {
+          "id": "de-437",
+          "de": "die Behörde",
+          "ja": "官庁、行政機関",
+          "note": "複数形：Behörden",
+          "example": "Welche Behörde ist dafür zuständig?",
+          "exampleJa": "どの行政機関が担当していますか。"
+        },
+        {
+          "id": "de-438",
+          "de": "das Amt",
+          "ja": "役所、職務",
+          "note": "複数形：Ämter",
+          "example": "Ich muss morgen aufs Amt.",
+          "exampleJa": "明日役所に行かなければならない。"
+        },
+        {
+          "id": "de-439",
+          "de": "der Termin",
+          "ja": "予約日時、予定",
+          "note": "複数形：Termine",
+          "example": "Ich möchte einen Termin vereinbaren.",
+          "exampleJa": "予約を取りたいです。"
+        },
+        {
+          "id": "de-440",
+          "de": "die Anmeldung",
+          "ja": "申し込み、登録",
+          "note": "複数形：Anmeldungen",
+          "example": "Die Anmeldung ist bis Montag möglich.",
+          "exampleJa": "月曜日まで申し込める。"
+        },
+        {
+          "id": "de-441",
+          "de": "die Gebühr",
+          "ja": "手数料、料金",
+          "note": "複数形：Gebühren",
+          "example": "Für die Ausstellung fallen Gebühren an.",
+          "exampleJa": "発行には手数料がかかる。"
+        },
+        {
+          "id": "de-442",
+          "de": "die Gültigkeit",
+          "ja": "有効性、有効期間",
+          "note": "",
+          "example": "Die Gültigkeit der Karte endet im April.",
+          "exampleJa": "カードの有効期限は4月に切れる。"
+        },
+        {
+          "id": "de-443",
+          "de": "die Bestätigung",
+          "ja": "確認、確認書",
+          "note": "複数形：Bestätigungen",
+          "example": "Ich habe keine Bestätigung per E-Mail erhalten.",
+          "exampleJa": "メールで確認通知を受け取っていない。"
+        },
+        {
+          "id": "de-444",
+          "de": "die Erlaubnis",
+          "ja": "許可",
+          "note": "複数形：Erlaubnisse",
+          "example": "Dafür brauchen Sie eine Erlaubnis.",
+          "exampleJa": "そのためには許可が必要です。"
+        },
+        {
+          "id": "de-445",
+          "de": "die Änderung",
+          "ja": "変更",
+          "note": "複数形：Änderungen",
+          "example": "Die Änderung der Adresse ist kostenlos.",
+          "exampleJa": "住所変更は無料です。"
+        },
+        {
+          "id": "de-446",
+          "de": "die Überweisung",
+          "ja": "振り込み、（医療）紹介状",
+          "note": "複数形：Überweisungen",
+          "example": "Die Überweisung ist bereits erfolgt.",
+          "exampleJa": "振り込みはすでに済んでいる。"
+        },
+        {
+          "id": "de-447",
+          "de": "die Versicherung",
+          "ja": "保険、保険会社",
+          "note": "複数形：Versicherungen",
+          "example": "Welche Schäden deckt die Versicherung ab?",
+          "exampleJa": "保険はどんな損害を補償しますか。"
+        },
+        {
+          "id": "de-448",
+          "de": "der Vertrag",
+          "ja": "契約",
+          "note": "複数形：Verträge",
+          "example": "Bitte lesen Sie den Vertrag vor der Unterschrift.",
+          "exampleJa": "署名前に契約書を読んでください。"
+        },
+        {
+          "id": "de-449",
+          "de": "die Kündigung",
+          "ja": "解約、解雇",
+          "note": "複数形：Kündigungen",
+          "example": "Die Kündigung muss schriftlich erfolgen.",
+          "exampleJa": "解約は書面で行わなければならない。"
+        },
+        {
+          "id": "de-450",
+          "de": "der Nachweis",
+          "ja": "証明、証拠書類",
+          "note": "複数形：Nachweise",
+          "example": "Wir benötigen einen Nachweis über Ihre Zahlung.",
+          "exampleJa": "支払いの証明が必要です。"
+        }
+      ]
+    },
+    {
+      "id": "b1-06",
+      "title": "B1-06 · 人間関係・感情・性格",
+      "words": [
+        {
+          "id": "de-451",
+          "de": "die Beziehung",
+          "ja": "関係、交際",
+          "note": "複数形：Beziehungen",
+          "example": "Sie hat eine gute Beziehung zu ihrer Schwester.",
+          "exampleJa": "彼女は姉妹と良好な関係にある。"
+        },
+        {
+          "id": "de-452",
+          "de": "die Freundschaft",
+          "ja": "友情",
+          "note": "複数形：Freundschaften",
+          "example": "Unsere Freundschaft besteht seit vielen Jahren.",
+          "exampleJa": "私たちの友情は長年続いている。"
+        },
+        {
+          "id": "de-453",
+          "de": "die Bekanntschaft",
+          "ja": "知り合い、面識",
+          "note": "複数形：Bekanntschaften",
+          "example": "Ich habe auf der Reise neue Bekanntschaften gemacht.",
+          "exampleJa": "旅行で新しい知り合いができた。"
+        },
+        {
+          "id": "de-454",
+          "de": "der Bekannte / die Bekannte",
+          "ja": "知人",
+          "note": "形容詞変化：ein Bekannter / eine Bekannte",
+          "example": "Ich habe gestern einen Bekannten getroffen.",
+          "exampleJa": "昨日知人に会った。"
+        },
+        {
+          "id": "de-455",
+          "de": "der Nachbar / die Nachbarin",
+          "ja": "隣人",
+          "note": "複数形：Nachbarn / Nachbarinnen",
+          "example": "Unsere Nachbarn sind sehr freundlich.",
+          "exampleJa": "近所の人たちはとても親切だ。"
+        },
+        {
+          "id": "de-456",
+          "de": "der Kollege / die Kollegin",
+          "ja": "同僚",
+          "note": "複数形：Kollegen / Kolleginnen",
+          "example": "Ich bespreche das mit meiner Kollegin.",
+          "exampleJa": "女性の同僚とそれについて話し合う。"
+        },
+        {
+          "id": "de-457",
+          "de": "der Gast",
+          "ja": "客、来客",
+          "note": "複数形：Gäste",
+          "example": "Die Gäste kommen um sieben.",
+          "exampleJa": "お客さんは7時に来る。"
+        },
+        {
+          "id": "de-458",
+          "de": "die Einladung",
+          "ja": "招待",
+          "note": "複数形：Einladungen",
+          "example": "Vielen Dank für die Einladung.",
+          "exampleJa": "ご招待ありがとうございます。"
+        },
+        {
+          "id": "de-459",
+          "de": "das Gespräch",
+          "ja": "会話、話し合い",
+          "note": "複数形：Gespräche",
+          "example": "Das Gespräch war sehr angenehm.",
+          "exampleJa": "その話し合いはとても心地よかった。"
+        },
+        {
+          "id": "de-460",
+          "de": "der Streit",
+          "ja": "争い、口論",
+          "note": "通常単数",
+          "example": "Es gab einen Streit zwischen den beiden.",
+          "exampleJa": "二人の間で口論があった。"
+        },
+        {
+          "id": "de-461",
+          "de": "der Ärger",
+          "ja": "怒り、面倒",
+          "note": "",
+          "example": "Das hat mir viel Ärger bereitet.",
+          "exampleJa": "そのことでずいぶん面倒な思いをした。"
+        },
+        {
+          "id": "de-462",
+          "de": "die Wut",
+          "ja": "怒り、激怒",
+          "note": "",
+          "example": "Aus Wut sagte er nichts mehr.",
+          "exampleJa": "怒りのあまり彼は何も言わなくなった。"
+        },
+        {
+          "id": "de-463",
+          "de": "die Angst",
+          "ja": "恐怖、不安",
+          "note": "複数形：Ängste; vor + Dat.",
+          "example": "Sie hat Angst vor der Prüfung.",
+          "exampleJa": "彼女は試験が不安だ。"
+        },
+        {
+          "id": "de-464",
+          "de": "die Sorge",
+          "ja": "心配、懸念",
+          "note": "複数形：Sorgen",
+          "example": "Mach dir keine Sorgen.",
+          "exampleJa": "心配しないで。"
+        },
+        {
+          "id": "de-465",
+          "de": "die Freude",
+          "ja": "喜び",
+          "note": "複数形：Freuden",
+          "example": "Die Nachricht hat mir große Freude gemacht.",
+          "exampleJa": "その知らせは私を大いに喜ばせた。"
+        },
+        {
+          "id": "de-466",
+          "de": "die Hoffnung",
+          "ja": "希望",
+          "note": "複数形：Hoffnungen",
+          "example": "Wir haben noch Hoffnung.",
+          "exampleJa": "私たちにはまだ希望がある。"
+        },
+        {
+          "id": "de-467",
+          "de": "die Geduld",
+          "ja": "忍耐、我慢",
+          "note": "",
+          "example": "Danke für Ihre Geduld.",
+          "exampleJa": "お待ちいただきありがとうございます。"
+        },
+        {
+          "id": "de-468",
+          "de": "die Laune",
+          "ja": "機嫌、気分",
+          "note": "複数形：Launen",
+          "example": "Heute ist er guter Laune.",
+          "exampleJa": "今日彼は機嫌がいい。"
+        },
+        {
+          "id": "de-469",
+          "de": "das Gefühl",
+          "ja": "感情、感覚",
+          "note": "複数形：Gefühle",
+          "example": "Ich habe ein gutes Gefühl dabei.",
+          "exampleJa": "それについてよい予感がする。"
+        },
+        {
+          "id": "de-470",
+          "de": "das Mitleid",
+          "ja": "同情",
+          "note": "",
+          "example": "Ich habe Mitleid mit ihm.",
+          "exampleJa": "彼に同情している。"
+        },
+        {
+          "id": "de-471",
+          "de": "das Lob",
+          "ja": "称賛、ほめ言葉",
+          "note": "",
+          "example": "Ihr Lob hat mich sehr gefreut.",
+          "exampleJa": "あなたのほめ言葉がとてもうれしかった。"
+        },
+        {
+          "id": "de-472",
+          "de": "die Schuld",
+          "ja": "責任、罪；複数形では借金（Schulden）",
+          "note": "Schuld an + Dat.",
+          "example": "Wer trägt die Schuld an dem Fehler?",
+          "exampleJa": "そのミスの責任は誰にあるのか。"
+        },
+        {
+          "id": "de-473",
+          "de": "die Entschuldigung",
+          "ja": "謝罪、弁解",
+          "note": "複数形：Entschuldigungen",
+          "example": "Ich akzeptiere deine Entschuldigung.",
+          "exampleJa": "君の謝罪を受け入れる。"
+        },
+        {
+          "id": "de-474",
+          "de": "der Respekt",
+          "ja": "尊敬、敬意",
+          "note": "vor + Dat.",
+          "example": "Ich habe großen Respekt vor ihrer Arbeit.",
+          "exampleJa": "彼女の仕事に大きな敬意を抱いている。"
+        },
+        {
+          "id": "de-475",
+          "de": "die Ehrlichkeit",
+          "ja": "正直さ",
+          "note": "",
+          "example": "Ich schätze deine Ehrlichkeit.",
+          "exampleJa": "君の正直さを評価している。"
+        },
+        {
+          "id": "de-476",
+          "de": "die Höflichkeit",
+          "ja": "礼儀正しさ",
+          "note": "",
+          "example": "Höflichkeit ist im Umgang mit Kunden wichtig.",
+          "exampleJa": "顧客とのやり取りでは礼儀正しさが重要だ。"
+        },
+        {
+          "id": "de-477",
+          "de": "die Stimmung",
+          "ja": "雰囲気、気分",
+          "note": "複数形：Stimmungen",
+          "example": "Die Stimmung bei der Feier war gut.",
+          "exampleJa": "パーティーの雰囲気はよかった。"
+        },
+        {
+          "id": "de-478",
+          "de": "das Vorurteil",
+          "ja": "偏見",
+          "note": "複数形：Vorurteile",
+          "example": "Wir sollten keine Vorurteile haben.",
+          "exampleJa": "偏見を持つべきではない。"
+        },
+        {
+          "id": "de-479",
+          "de": "einsam",
+          "ja": "孤独な",
+          "note": "",
+          "example": "Seit dem Umzug fühlt er sich einsam.",
+          "exampleJa": "引っ越してから彼は孤独を感じている。"
+        },
+        {
+          "id": "de-480",
+          "de": "enttäuscht",
+          "ja": "がっかりした",
+          "note": "von + Dat.; über + Akk.",
+          "example": "Sie war vom Ergebnis enttäuscht.",
+          "exampleJa": "彼女は結果にがっかりした。"
+        },
+        {
+          "id": "de-481",
+          "de": "erleichtert",
+          "ja": "ほっとした",
+          "note": "",
+          "example": "Ich bin erleichtert, dass alles gut gegangen ist.",
+          "exampleJa": "すべてうまくいってほっとした。"
+        },
+        {
+          "id": "de-482",
+          "de": "begeistert",
+          "ja": "熱狂した、感激した",
+          "note": "von + Dat.",
+          "example": "Die Kinder waren von dem Film begeistert.",
+          "exampleJa": "子供たちは映画に夢中だった。"
+        },
+        {
+          "id": "de-483",
+          "de": "zufrieden",
+          "ja": "満足した",
+          "note": "mit + Dat.",
+          "example": "Sind Sie mit dem Service zufrieden?",
+          "exampleJa": "サービスに満足していますか。"
+        },
+        {
+          "id": "de-484",
+          "de": "unzufrieden",
+          "ja": "不満な",
+          "note": "mit + Dat.",
+          "example": "Er ist mit seiner Arbeit unzufrieden.",
+          "exampleJa": "彼は仕事に不満を持っている。"
+        },
+        {
+          "id": "de-485",
+          "de": "neidisch",
+          "ja": "うらやましがる、ねたむ",
+          "note": "auf + Akk.",
+          "example": "Sie ist neidisch auf seinen Erfolg.",
+          "exampleJa": "彼女は彼の成功をねたんでいる。"
+        },
+        {
+          "id": "de-486",
+          "de": "eifersüchtig",
+          "ja": "嫉妬深い、嫉妬している",
+          "note": "auf + Akk.",
+          "example": "Er wird schnell eifersüchtig.",
+          "exampleJa": "彼はすぐに嫉妬する。"
+        },
+        {
+          "id": "de-487",
+          "de": "verlegen",
+          "ja": "当惑した、恥ずかしがった",
+          "note": "",
+          "example": "Sie lächelte verlegen.",
+          "exampleJa": "彼女は照れくさそうにほほ笑んだ。"
+        },
+        {
+          "id": "de-488",
+          "de": "stolz",
+          "ja": "誇らしい、誇りに思う",
+          "note": "auf + Akk.",
+          "example": "Ich bin stolz auf dich.",
+          "exampleJa": "君を誇りに思う。"
+        },
+        {
+          "id": "de-489",
+          "de": "nervös",
+          "ja": "緊張した、神経質な",
+          "note": "",
+          "example": "Vor dem Gespräch war ich nervös.",
+          "exampleJa": "話し合いの前は緊張していた。"
+        },
+        {
+          "id": "de-490",
+          "de": "gelassen",
+          "ja": "落ち着いた、冷静な",
+          "note": "",
+          "example": "Trotz des Problems blieb sie gelassen.",
+          "exampleJa": "問題があったにもかかわらず彼女は冷静だった。"
+        },
+        {
+          "id": "de-491",
+          "de": "verwirrt",
+          "ja": "混乱した、戸惑った",
+          "note": "",
+          "example": "Ich war von der Erklärung etwas verwirrt.",
+          "exampleJa": "その説明に少し戸惑った。"
+        },
+        {
+          "id": "de-492",
+          "de": "verletzt",
+          "ja": "傷ついた、負傷した",
+          "note": "",
+          "example": "Sie fühlte sich durch seine Worte verletzt.",
+          "exampleJa": "彼女は彼の言葉に傷ついた。"
+        },
+        {
+          "id": "de-493",
+          "de": "beleidigt",
+          "ja": "気分を害した",
+          "note": "",
+          "example": "Er war wegen des Witzes beleidigt.",
+          "exampleJa": "彼はその冗談に気分を害した。"
+        },
+        {
+          "id": "de-494",
+          "de": "hilfsbereit",
+          "ja": "人助けをする気がある、親切な",
+          "note": "",
+          "example": "Die Mitarbeiter waren sehr hilfsbereit.",
+          "exampleJa": "従業員はとても親切だった。"
+        },
+        {
+          "id": "de-495",
+          "de": "rücksichtsvoll",
+          "ja": "思いやりのある",
+          "note": "",
+          "example": "Sei bitte rücksichtsvoll gegenüber den anderen.",
+          "exampleJa": "ほかの人に配慮してね。"
+        },
+        {
+          "id": "de-496",
+          "de": "ehrgeizig",
+          "ja": "野心的な、向上心のある",
+          "note": "",
+          "example": "Sie ist ehrgeizig und arbeitet viel.",
+          "exampleJa": "彼女は向上心があり、よく働く。"
+        },
+        {
+          "id": "de-497",
+          "de": "vernünftig",
+          "ja": "分別のある、合理的な",
+          "note": "",
+          "example": "Das klingt nach einem vernünftigen Vorschlag.",
+          "exampleJa": "それは合理的な提案に聞こえる。"
+        },
+        {
+          "id": "de-498",
+          "de": "gerecht",
+          "ja": "公正な、正当な",
+          "note": "",
+          "example": "Das ist keine gerechte Lösung.",
+          "exampleJa": "それは公正な解決策ではない。"
+        },
+        {
+          "id": "de-499",
+          "de": "ungeduldig",
+          "ja": "せっかちな、いらいらした",
+          "note": "",
+          "example": "Die wartenden Gäste wurden ungeduldig.",
+          "exampleJa": "待っている客はしびれを切らした。"
+        },
+        {
+          "id": "de-500",
+          "de": "verständnisvoll",
+          "ja": "理解のある、思いやりのある",
+          "note": "",
+          "example": "Mein Chef reagierte sehr verständnisvoll.",
+          "exampleJa": "上司はとても理解のある対応をした。"
+        }
+      ]
+    },
+    {
+      "id": "b1-07",
+      "title": "B1-07 · 仕事・教育・健康",
+      "words": [
+        {
+          "id": "de-501",
+          "de": "die Ausbildung",
+          "ja": "職業訓練、養成",
+          "note": "複数：Ausbildungen",
+          "example": "Nach der Schule hat sie eine Ausbildung zur Bankkauffrau gemacht.",
+          "exampleJa": "学校卒業後、彼女は銀行員になるための職業訓練を受けた。"
+        },
+        {
+          "id": "de-502",
+          "de": "die Weiterbildung",
+          "ja": "継続教育、能力向上のための研修",
+          "note": "複数：Weiterbildungen",
+          "example": "Die Firma bezahlt die Weiterbildung ihrer Mitarbeiter.",
+          "exampleJa": "会社は従業員の研修費を負担する。"
+        },
+        {
+          "id": "de-503",
+          "de": "die Bewerbung",
+          "ja": "応募、応募書類",
+          "note": "複数：Bewerbungen",
+          "example": "Ich habe gestern meine Bewerbung abgeschickt.",
+          "exampleJa": "昨日、応募書類を送った。"
+        },
+        {
+          "id": "de-504",
+          "de": "der Lebenslauf",
+          "ja": "履歴書、経歴",
+          "note": "複数：Lebensläufe",
+          "example": "Schicken Sie uns bitte Ihren Lebenslauf.",
+          "exampleJa": "履歴書を送ってください。"
+        },
+        {
+          "id": "de-505",
+          "de": "das Vorstellungsgespräch",
+          "ja": "採用面接",
+          "note": "複数：Vorstellungsgespräche",
+          "example": "Morgen habe ich ein Vorstellungsgespräch.",
+          "exampleJa": "明日は採用面接がある。"
+        },
+        {
+          "id": "de-506",
+          "de": "die Stelle",
+          "ja": "職、勤務先、箇所",
+          "note": "複数：Stellen",
+          "example": "Sie hat eine neue Stelle gefunden.",
+          "exampleJa": "彼女は新しい職を見つけた。"
+        },
+        {
+          "id": "de-507",
+          "de": "der Arbeitgeber",
+          "ja": "雇用主",
+          "note": "複数：Arbeitgeber；女性形：Arbeitgeberin",
+          "example": "Mein Arbeitgeber bietet flexible Arbeitszeiten an.",
+          "exampleJa": "私の雇用主は柔軟な勤務時間制度を提供している。"
+        },
+        {
+          "id": "de-508",
+          "de": "der Arbeitnehmer",
+          "ja": "被雇用者、労働者",
+          "note": "複数：Arbeitnehmer；女性形：Arbeitnehmerin",
+          "example": "Arbeitnehmer haben Anspruch auf Urlaub.",
+          "exampleJa": "労働者には休暇を取得する権利がある。"
+        },
+        {
+          "id": "de-509",
+          "de": "die Abteilung",
+          "ja": "部門、部署",
+          "note": "複数：Abteilungen",
+          "example": "In welcher Abteilung arbeiten Sie?",
+          "exampleJa": "どの部署で働いていますか？"
+        },
+        {
+          "id": "de-510",
+          "de": "die Arbeitszeit",
+          "ja": "勤務時間",
+          "note": "複数：Arbeitszeiten",
+          "example": "Meine Arbeitszeit beginnt um acht Uhr.",
+          "exampleJa": "私の勤務時間は8時からだ。"
+        },
+        {
+          "id": "de-511",
+          "de": "die Überstunde",
+          "ja": "時間外労働、残業（1時間）",
+          "note": "複数：Überstunden",
+          "example": "Diese Woche musste ich viele Überstunden machen.",
+          "exampleJa": "今週はたくさん残業しなければならなかった。"
+        },
+        {
+          "id": "de-512",
+          "de": "das Gehalt",
+          "ja": "給料、月給",
+          "note": "複数：Gehälter",
+          "example": "Mit ihrem neuen Job bekommt sie ein höheres Gehalt.",
+          "exampleJa": "新しい職に就いて彼女の給料は上がった。"
+        },
+        {
+          "id": "de-513",
+          "de": "der Lohn",
+          "ja": "賃金、労働の対価",
+          "note": "複数：Löhne",
+          "example": "Die Löhne sind in diesem Jahr gestiegen.",
+          "exampleJa": "今年は賃金が上がった。"
+        },
+        {
+          "id": "de-514",
+          "de": "die Schicht",
+          "ja": "交代勤務、層",
+          "note": "複数：Schichten",
+          "example": "Heute arbeite ich in der späten Schicht.",
+          "exampleJa": "今日は遅番で働く。"
+        },
+        {
+          "id": "de-515",
+          "de": "die Besprechung",
+          "ja": "打ち合わせ、会議",
+          "note": "複数：Besprechungen",
+          "example": "Die Besprechung dauert ungefähr eine Stunde.",
+          "exampleJa": "打ち合わせはおよそ1時間続く。"
+        },
+        {
+          "id": "de-516",
+          "de": "die Aufgabe",
+          "ja": "課題、任務",
+          "note": "複数：Aufgaben",
+          "example": "Das ist nicht meine Aufgabe.",
+          "exampleJa": "それは私の担当ではない。"
+        },
+        {
+          "id": "de-517",
+          "de": "die Arbeitslosigkeit",
+          "ja": "失業",
+          "note": "通常単数",
+          "example": "Die Arbeitslosigkeit ist in der Region gesunken.",
+          "exampleJa": "その地域では失業が減少した。"
+        },
+        {
+          "id": "de-518",
+          "de": "die Beschäftigung",
+          "ja": "雇用、従事、活動",
+          "note": "複数：Beschäftigungen",
+          "example": "Er sucht eine Beschäftigung in seiner Nähe.",
+          "exampleJa": "彼は近所で仕事を探している。"
+        },
+        {
+          "id": "de-519",
+          "de": "die Prüfung",
+          "ja": "試験、検査",
+          "note": "複数：Prüfungen",
+          "example": "Sie hat die Prüfung beim ersten Versuch bestanden.",
+          "exampleJa": "彼女は一度目の受験で試験に合格した。"
+        },
+        {
+          "id": "de-520",
+          "de": "das Zeugnis",
+          "ja": "成績証明書、証明書",
+          "note": "複数：Zeugnisse",
+          "example": "Er hat ein gutes Zeugnis bekommen.",
+          "exampleJa": "彼は良い成績の通知表をもらった。"
+        },
+        {
+          "id": "de-521",
+          "de": "der Abschluss",
+          "ja": "修了、学位、締結",
+          "note": "複数：Abschlüsse",
+          "example": "Für diese Stelle braucht man einen akademischen Abschluss.",
+          "exampleJa": "この職には大学等の学位が必要だ。"
+        },
+        {
+          "id": "de-522",
+          "de": "das Fach",
+          "ja": "教科、専門、仕切り",
+          "note": "複数：Fächer",
+          "example": "Mathematik war mein Lieblingsfach.",
+          "exampleJa": "数学は私の好きな教科だった。"
+        },
+        {
+          "id": "de-523",
+          "de": "die Vorlesung",
+          "ja": "大学の講義",
+          "note": "複数：Vorlesungen",
+          "example": "Die Vorlesung beginnt erst um zehn Uhr.",
+          "exampleJa": "講義は10時になってようやく始まる。"
+        },
+        {
+          "id": "de-524",
+          "de": "das Praktikum",
+          "ja": "実習、インターンシップ",
+          "note": "複数：Praktika",
+          "example": "Im Sommer mache ich ein Praktikum bei einer Firma.",
+          "exampleJa": "夏にある会社でインターンをする。"
+        },
+        {
+          "id": "de-525",
+          "de": "die Hausaufgabe",
+          "ja": "宿題",
+          "note": "複数：Hausaufgaben",
+          "example": "Hast du deine Hausaufgaben schon gemacht?",
+          "exampleJa": "もう宿題をした？"
+        },
+        {
+          "id": "de-526",
+          "de": "der Unterricht",
+          "ja": "授業",
+          "note": "通常単数",
+          "example": "Morgen fällt der Unterricht aus.",
+          "exampleJa": "明日は授業が休講になる。"
+        },
+        {
+          "id": "de-527",
+          "de": "die Kenntnis",
+          "ja": "知識、知っていること",
+          "note": "複数：Kenntnisse；語学力などは複数形が一般的",
+          "example": "Für den Beruf sind gute Deutschkenntnisse wichtig.",
+          "exampleJa": "その職業には高いドイツ語力が重要だ。"
+        },
+        {
+          "id": "de-528",
+          "de": "die Teilnahme",
+          "ja": "参加",
+          "note": "Teilnahme an + Dat.",
+          "example": "Die Teilnahme am Kurs ist kostenlos.",
+          "exampleJa": "その講座への参加は無料だ。"
+        },
+        {
+          "id": "de-529",
+          "de": "die Fortbildung",
+          "ja": "専門能力の向上を目的とした研修",
+          "note": "複数：Fortbildungen",
+          "example": "Nächste Woche nehme ich an einer Fortbildung teil.",
+          "exampleJa": "来週は研修に参加する。"
+        },
+        {
+          "id": "de-530",
+          "de": "die Notaufnahme",
+          "ja": "救急外来",
+          "note": "複数：Notaufnahmen",
+          "example": "Er wurde direkt in die Notaufnahme gebracht.",
+          "exampleJa": "彼は直接救急外来に運ばれた。"
+        },
+        {
+          "id": "de-531",
+          "de": "die Untersuchung",
+          "ja": "診察、検査、調査",
+          "note": "複数：Untersuchungen",
+          "example": "Die Untersuchung hat nur zehn Minuten gedauert.",
+          "exampleJa": "診察はわずか10分だった。"
+        },
+        {
+          "id": "de-532",
+          "de": "die Behandlung",
+          "ja": "治療、取り扱い",
+          "note": "複数：Behandlungen",
+          "example": "Die Behandlung war erfolgreich.",
+          "exampleJa": "治療は成功した。"
+        },
+        {
+          "id": "de-533",
+          "de": "das Rezept",
+          "ja": "処方箋、料理のレシピ",
+          "note": "複数：Rezepte",
+          "example": "Für dieses Medikament braucht man ein Rezept.",
+          "exampleJa": "この薬には処方箋が必要だ。"
+        },
+        {
+          "id": "de-534",
+          "de": "das Medikament",
+          "ja": "薬、医薬品",
+          "note": "複数：Medikamente",
+          "example": "Nehmen Sie das Medikament wie besprochen ein.",
+          "exampleJa": "相談したとおりに薬を服用してください。"
+        },
+        {
+          "id": "de-535",
+          "de": "die Tablette",
+          "ja": "錠剤",
+          "note": "複数：Tabletten",
+          "example": "Die Tabletten liegen auf dem Tisch.",
+          "exampleJa": "錠剤は机の上にある。"
+        },
+        {
+          "id": "de-536",
+          "de": "die Nebenwirkung",
+          "ja": "副作用",
+          "note": "複数：Nebenwirkungen",
+          "example": "Welche Nebenwirkungen kann das Medikament haben?",
+          "exampleJa": "その薬にはどのような副作用があり得ますか？"
+        },
+        {
+          "id": "de-537",
+          "de": "die Erkältung",
+          "ja": "風邪",
+          "note": "複数：Erkältungen",
+          "example": "Wegen einer Erkältung bin ich zu Hause geblieben.",
+          "exampleJa": "風邪のため家にいた。"
+        },
+        {
+          "id": "de-538",
+          "de": "der Husten",
+          "ja": "咳",
+          "note": "通常単数",
+          "example": "Der Husten ist noch nicht ganz weg.",
+          "exampleJa": "咳がまだ完全には治まっていない。"
+        },
+        {
+          "id": "de-539",
+          "de": "der Schnupfen",
+          "ja": "鼻風邪、鼻水",
+          "note": "通常単数",
+          "example": "Ich habe seit gestern Schnupfen.",
+          "exampleJa": "昨日から鼻風邪をひいている。"
+        },
+        {
+          "id": "de-540",
+          "de": "das Fieber",
+          "ja": "発熱",
+          "note": "通常単数",
+          "example": "Das Kind hat seit gestern Fieber.",
+          "exampleJa": "その子は昨日から熱がある。"
+        },
+        {
+          "id": "de-541",
+          "de": "der Schmerz",
+          "ja": "痛み",
+          "note": "複数：Schmerzen；Schmerzen haben：痛みがある",
+          "example": "Seit gestern habe ich starke Schmerzen im Rücken.",
+          "exampleJa": "昨日から背中に強い痛みがある。"
+        },
+        {
+          "id": "de-542",
+          "de": "die Verletzung",
+          "ja": "けが、損傷",
+          "note": "複数：Verletzungen",
+          "example": "Zum Glück war die Verletzung nicht schwer.",
+          "exampleJa": "幸いけがは重くなかった。"
+        },
+        {
+          "id": "de-543",
+          "de": "die Wunde",
+          "ja": "傷、傷口",
+          "note": "複数：Wunden",
+          "example": "Die Wunde ist gut verheilt.",
+          "exampleJa": "傷は順調に治った。"
+        },
+        {
+          "id": "de-544",
+          "de": "die Entzündung",
+          "ja": "炎症",
+          "note": "複数：Entzündungen",
+          "example": "Der Arzt hat eine Entzündung festgestellt.",
+          "exampleJa": "医師は炎症を確認した。"
+        },
+        {
+          "id": "de-545",
+          "de": "die Allergie",
+          "ja": "アレルギー",
+          "note": "複数：Allergien；Allergie gegen + Akk.",
+          "example": "Sie hat eine Allergie gegen Nüsse.",
+          "exampleJa": "彼女はナッツ類にアレルギーがある。"
+        },
+        {
+          "id": "de-546",
+          "de": "der Blutdruck",
+          "ja": "血圧",
+          "note": "通常単数",
+          "example": "Die Ärztin hat meinen Blutdruck gemessen.",
+          "exampleJa": "医師が私の血圧を測った。"
+        },
+        {
+          "id": "de-547",
+          "de": "die Impfung",
+          "ja": "予防接種",
+          "note": "複数：Impfungen",
+          "example": "Ich habe einen Termin für die Impfung vereinbart.",
+          "exampleJa": "予防接種の予約を取った。"
+        },
+        {
+          "id": "de-548",
+          "de": "die Sprechstunde",
+          "ja": "診察時間、面談時間",
+          "note": "複数：Sprechstunden",
+          "example": "Die Ärztin hat heute keine Sprechstunde.",
+          "exampleJa": "その医師は今日は診察を行っていない。"
+        },
+        {
+          "id": "de-549",
+          "de": "die Krankmeldung",
+          "ja": "病欠の届け出",
+          "note": "複数：Krankmeldungen",
+          "example": "Bitte schicken Sie die Krankmeldung an die Personalabteilung.",
+          "exampleJa": "病欠の届け出を人事部に送ってください。"
+        },
+        {
+          "id": "de-550",
+          "de": "die Apotheke",
+          "ja": "薬局",
+          "note": "複数：Apotheken",
+          "example": "Gibt es hier in der Nähe eine Apotheke?",
+          "exampleJa": "この近くに薬局はありますか？"
+        }
+      ]
+    },
+    {
+      "id": "b1-08",
+      "title": "B1-08 · 形容詞・副詞・接続表現",
+      "words": [
+        {
+          "id": "de-551",
+          "de": "ähnlich",
+          "ja": "似ている、類似した",
+          "note": "jemandem ähnlich sein：〜に似ている（Dat.）",
+          "example": "Das neue Modell ist dem alten sehr ähnlich.",
+          "exampleJa": "新しいモデルは古いものによく似ている。"
+        },
+        {
+          "id": "de-552",
+          "de": "anders",
+          "ja": "違って、別の方法で",
+          "note": "",
+          "example": "Das habe ich mir anders vorgestellt.",
+          "exampleJa": "それは違うものを想像していた。"
+        },
+        {
+          "id": "de-553",
+          "de": "bequem",
+          "ja": "快適な、楽な",
+          "note": "",
+          "example": "Die Schuhe sind sehr bequem.",
+          "exampleJa": "その靴はとても履き心地がよい。"
+        },
+        {
+          "id": "de-554",
+          "de": "eng",
+          "ja": "狭い、きつい、密接な",
+          "note": "",
+          "example": "Für zwei Personen ist das Zimmer zu eng.",
+          "exampleJa": "二人にはその部屋は狭すぎる。"
+        },
+        {
+          "id": "de-555",
+          "de": "breit",
+          "ja": "幅の広い",
+          "note": "",
+          "example": "Wie breit ist die Straße?",
+          "exampleJa": "その道路はどのくらいの幅がある？"
+        },
+        {
+          "id": "de-556",
+          "de": "knapp",
+          "ja": "不足した、わずかに、ぎりぎりの",
+          "note": "",
+          "example": "Die Zeit wird langsam knapp.",
+          "exampleJa": "だんだん時間がなくなってきた。"
+        },
+        {
+          "id": "de-557",
+          "de": "vollständig",
+          "ja": "完全な、欠けのない",
+          "note": "",
+          "example": "Bitte schicken Sie uns die vollständigen Unterlagen.",
+          "exampleJa": "必要書類をすべて送ってください。"
+        },
+        {
+          "id": "de-558",
+          "de": "gültig",
+          "ja": "有効な",
+          "note": "",
+          "example": "Die Fahrkarte ist bis morgen gültig.",
+          "exampleJa": "その切符は明日まで有効だ。"
+        },
+        {
+          "id": "de-559",
+          "de": "kostenlos",
+          "ja": "無料の",
+          "note": "",
+          "example": "Der Eintritt ist für Kinder kostenlos.",
+          "exampleJa": "子どもは入場無料だ。"
+        },
+        {
+          "id": "de-560",
+          "de": "umsonst",
+          "ja": "無料で、無駄に",
+          "note": "文脈によって意味が異なる",
+          "example": "Wir haben eine Stunde lang umsonst gewartet.",
+          "exampleJa": "私たちは1時間も無駄に待った。"
+        },
+        {
+          "id": "de-561",
+          "de": "günstig",
+          "ja": "安い、好都合な",
+          "note": "",
+          "example": "Wir haben ein günstiges Hotel gefunden.",
+          "exampleJa": "私たちは安いホテルを見つけた。"
+        },
+        {
+          "id": "de-562",
+          "de": "dringend",
+          "ja": "緊急の、至急",
+          "note": "",
+          "example": "Ich muss dringend mit dir sprechen.",
+          "exampleJa": "至急君と話す必要がある。"
+        },
+        {
+          "id": "de-563",
+          "de": "rechtzeitig",
+          "ja": "間に合って、時間内に",
+          "note": "",
+          "example": "Zum Glück sind wir rechtzeitig angekommen.",
+          "exampleJa": "幸い私たちは時間に間に合った。"
+        },
+        {
+          "id": "de-564",
+          "de": "pünktlich",
+          "ja": "時間どおりに、時間を守る",
+          "note": "",
+          "example": "Der Zug ist pünktlich abgefahren.",
+          "exampleJa": "列車は定刻どおり出発した。"
+        },
+        {
+          "id": "de-565",
+          "de": "vorläufig",
+          "ja": "暫定的な、ひとまず",
+          "note": "",
+          "example": "Wir lassen alles vorläufig so, wie es ist.",
+          "exampleJa": "ひとまずすべて現状のままにしておこう。"
+        },
+        {
+          "id": "de-566",
+          "de": "endgültig",
+          "ja": "最終的な、確定した",
+          "note": "",
+          "example": "Die endgültige Entscheidung fällt nächste Woche.",
+          "exampleJa": "最終決定は来週下される。"
+        },
+        {
+          "id": "de-567",
+          "de": "wahrscheinlich",
+          "ja": "おそらく、可能性が高い",
+          "note": "",
+          "example": "Er kommt wahrscheinlich etwas später.",
+          "exampleJa": "彼はおそらく少し遅れて来る。"
+        },
+        {
+          "id": "de-568",
+          "de": "tatsächlich",
+          "ja": "実際に、本当に",
+          "note": "",
+          "example": "Hat er das tatsächlich gesagt?",
+          "exampleJa": "彼は本当にそう言ったの？"
+        },
+        {
+          "id": "de-569",
+          "de": "anscheinend",
+          "ja": "どうやら〜らしい",
+          "note": "",
+          "example": "Anscheinend ist das Geschäft heute geschlossen.",
+          "exampleJa": "どうやらその店は今日は閉まっているらしい。"
+        },
+        {
+          "id": "de-570",
+          "de": "angeblich",
+          "ja": "〜とのことだ（真偽は未確認）",
+          "note": "",
+          "example": "Angeblich soll das Restaurant sehr gut sein.",
+          "exampleJa": "そのレストランはとても良いらしい。"
+        },
+        {
+          "id": "de-571",
+          "de": "ungefähr",
+          "ja": "およそ、だいたい",
+          "note": "",
+          "example": "Die Fahrt dauert ungefähr zwei Stunden.",
+          "exampleJa": "移動にはおよそ2時間かかる。"
+        },
+        {
+          "id": "de-572",
+          "de": "mindestens",
+          "ja": "少なくとも",
+          "note": "",
+          "example": "Wir brauchen mindestens drei Tage dafür.",
+          "exampleJa": "それには少なくとも3日必要だ。"
+        },
+        {
+          "id": "de-573",
+          "de": "höchstens",
+          "ja": "多くとも、最大で",
+          "note": "",
+          "example": "Das dauert höchstens eine halbe Stunde.",
+          "exampleJa": "それは長くとも30分だ。"
+        },
+        {
+          "id": "de-574",
+          "de": "kaum",
+          "ja": "ほとんど〜ない",
+          "note": "",
+          "example": "Ich kann dich kaum verstehen.",
+          "exampleJa": "君の言っていることがほとんど聞き取れない。"
+        },
+        {
+          "id": "de-575",
+          "de": "besonders",
+          "ja": "特に、特別に",
+          "note": "",
+          "example": "Das hat mir besonders gut gefallen.",
+          "exampleJa": "それは特に気に入った。"
+        },
+        {
+          "id": "de-576",
+          "de": "ziemlich",
+          "ja": "かなり、相当",
+          "note": "",
+          "example": "Es ist heute ziemlich kalt.",
+          "exampleJa": "今日はかなり寒い。"
+        },
+        {
+          "id": "de-577",
+          "de": "völlig",
+          "ja": "完全に、まったく",
+          "note": "",
+          "example": "Das ist völlig normal.",
+          "exampleJa": "それはまったく普通のことだ。"
+        },
+        {
+          "id": "de-578",
+          "de": "etwa",
+          "ja": "およそ、例えば、ひょっとして",
+          "note": "",
+          "example": "Hast du den Schlüssel etwa vergessen?",
+          "exampleJa": "ひょっとして鍵を忘れたの？"
+        },
+        {
+          "id": "de-579",
+          "de": "bereits",
+          "ja": "すでに（schon に近い）",
+          "note": "",
+          "example": "Die Veranstaltung hat bereits begonnen.",
+          "exampleJa": "その催しはすでに始まっている。"
+        },
+        {
+          "id": "de-580",
+          "de": "nochmals",
+          "ja": "もう一度、改めて",
+          "note": "",
+          "example": "Ich möchte mich nochmals bei Ihnen bedanken.",
+          "exampleJa": "改めてお礼を申し上げたいです。"
+        },
+        {
+          "id": "de-581",
+          "de": "bisher",
+          "ja": "これまでのところ",
+          "note": "",
+          "example": "Bisher hat alles gut funktioniert.",
+          "exampleJa": "今のところすべてうまくいっている。"
+        },
+        {
+          "id": "de-582",
+          "de": "zunächst",
+          "ja": "まず、当初は",
+          "note": "",
+          "example": "Zunächst möchte ich das Problem erklären.",
+          "exampleJa": "まず問題について説明したい。"
+        },
+        {
+          "id": "de-583",
+          "de": "anschließend",
+          "ja": "その後、引き続いて",
+          "note": "",
+          "example": "Anschließend gehen wir gemeinsam essen.",
+          "exampleJa": "その後、一緒に食事に行く。"
+        },
+        {
+          "id": "de-584",
+          "de": "unterwegs",
+          "ja": "移動中で、途中で",
+          "note": "",
+          "example": "Ich bin noch unterwegs.",
+          "exampleJa": "私はまだ移動中だ。"
+        },
+        {
+          "id": "de-585",
+          "de": "neulich",
+          "ja": "つい最近、この間",
+          "note": "",
+          "example": "Neulich habe ich einen alten Freund getroffen.",
+          "exampleJa": "この間、古い友人に会った。"
+        },
+        {
+          "id": "de-586",
+          "de": "gelegentlich",
+          "ja": "時々、たまに",
+          "note": "",
+          "example": "Wir treffen uns gelegentlich zum Abendessen.",
+          "exampleJa": "私たちは時々夕食を共にする。"
+        },
+        {
+          "id": "de-587",
+          "de": "häufig",
+          "ja": "頻繁に、よく",
+          "note": "",
+          "example": "In dieser Gegend regnet es häufig.",
+          "exampleJa": "この地域はよく雨が降る。"
+        },
+        {
+          "id": "de-588",
+          "de": "selten",
+          "ja": "めったに〜ない、まれな",
+          "note": "",
+          "example": "Ich sehe meine Nachbarn nur selten.",
+          "exampleJa": "隣人にはめったに会わない。"
+        },
+        {
+          "id": "de-589",
+          "de": "nirgendwo",
+          "ja": "どこにも〜ない",
+          "note": "",
+          "example": "Ich kann meine Brille nirgendwo finden.",
+          "exampleJa": "眼鏡がどこにも見つからない。"
+        },
+        {
+          "id": "de-590",
+          "de": "obwohl",
+          "ja": "〜にもかかわらず",
+          "note": "従属接続詞：定動詞は節末",
+          "example": "Obwohl es regnet, gehen wir spazieren.",
+          "exampleJa": "雨が降っているにもかかわらず、散歩に行く。"
+        },
+        {
+          "id": "de-591",
+          "de": "während",
+          "ja": "〜する間に、一方で",
+          "note": "従属接続詞；前置詞では Gen. が標準",
+          "example": "Während ich koche, deckt er den Tisch.",
+          "exampleJa": "私が料理している間に、彼は食卓を整える。"
+        },
+        {
+          "id": "de-592",
+          "de": "sobald",
+          "ja": "〜するとすぐに",
+          "note": "従属接続詞：定動詞は節末",
+          "example": "Ich rufe dich an, sobald ich angekommen bin.",
+          "exampleJa": "着いたらすぐ電話するね。"
+        },
+        {
+          "id": "de-593",
+          "de": "falls",
+          "ja": "もし〜なら",
+          "note": "従属接続詞：定動詞は節末",
+          "example": "Falls du Fragen hast, kannst du mich anrufen.",
+          "exampleJa": "何か質問があれば電話してくれていいよ。"
+        },
+        {
+          "id": "de-594",
+          "de": "damit",
+          "ja": "〜するために、それによって",
+          "note": "目的の従属接続詞、または代名詞的副詞",
+          "example": "Ich schreibe es auf, damit ich es nicht vergesse.",
+          "exampleJa": "忘れないように書き留めておく。"
+        },
+        {
+          "id": "de-595",
+          "de": "deshalb",
+          "ja": "そのため、それゆえ",
+          "note": "接続副詞：文頭では次に定動詞",
+          "example": "Ich bin krank, deshalb bleibe ich zu Hause.",
+          "exampleJa": "病気なので家にいる。"
+        },
+        {
+          "id": "de-596",
+          "de": "trotzdem",
+          "ja": "それにもかかわらず",
+          "note": "接続副詞：文頭では次に定動詞",
+          "example": "Es regnet, trotzdem fahren wir mit dem Rad.",
+          "exampleJa": "雨が降っているが、それでも自転車で行く。"
+        },
+        {
+          "id": "de-597",
+          "de": "außerdem",
+          "ja": "その上、さらに",
+          "note": "",
+          "example": "Das Hotel ist günstig und außerdem sehr zentral gelegen.",
+          "exampleJa": "そのホテルは安く、しかも中心部にある。"
+        },
+        {
+          "id": "de-598",
+          "de": "stattdessen",
+          "ja": "その代わりに",
+          "note": "",
+          "example": "Wir fahren nicht mit dem Auto, sondern nehmen stattdessen den Zug.",
+          "exampleJa": "車では行かず、代わりに列車を使う。"
+        },
+        {
+          "id": "de-599",
+          "de": "entweder … oder",
+          "ja": "〜か、あるいは〜",
+          "note": "",
+          "example": "Wir können entweder heute oder morgen fahren.",
+          "exampleJa": "今日か明日のどちらかに出発できる。"
+        },
+        {
+          "id": "de-600",
+          "de": "weder … noch",
+          "ja": "〜も〜もない",
+          "note": "",
+          "example": "Ich habe weder Zeit noch Lust dazu.",
+          "exampleJa": "それをする時間も意欲もない。"
+        }
+      ]
     }
   ]
 }

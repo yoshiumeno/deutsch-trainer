@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.4.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
+const VERSION='0.5.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
 const $=id=>document.getElementById(id);
 const GRADES=['know','partial','miss'], MODES=['all','new','miss','partial','weak','know'];
 let sets=[], bySet=new Map(), byId=new Map(), db, screen='menu', revealed=false;
