@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.3.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
+const VERSION='0.4.0', STORAGE='deutsch-trainer-state-v2', OLD='deutsch-trainer-session-v1';
 const $=id=>document.getElementById(id);
 const GRADES=['know','partial','miss'], MODES=['all','new','miss','partial','weak','know'];
 let sets=[], bySet=new Map(), byId=new Map(), db, screen='menu', revealed=false;
@@ -112,16 +112,39 @@ function grade(g){
 }
 
 const STATUS_TEXT={new:'未学習',know:'覚えた',partial:'うろ覚え',miss:'覚えていない'};
+function matchesListFilter(id,filter){
+ const g=status(id);return filter==='all'||(filter==='weak'?['partial','miss'].includes(g):g===filter);
+}
+function changeListStatus(id,g){
+ if(!byId.has(id)||!GRADES.includes(g)||status(id)===g)return false;
+ const old=db.records[id];
+ // An explicit classification is not a quiz answer. Keep counts and last answer date.
+ db.records[id]=old?{...old,last:g}:{last:g,at:0,counts:{know:0,partial:0,miss:0}};
+ save();return true;
+}
 function renderList(){
  const set=bySet.get($('list-set').value);if(!set)return;
  const filter=$('list-filter').value;
- const shown=set.words.filter(w=>filter==='all'||(filter==='weak'?['partial','miss'].includes(status(w.id)):status(w.id)===filter));
+ const shown=set.words.filter(w=>matchesListFilter(w.id,filter));
  const body=$('list-body');body.replaceChildren();
  for(const w of shown){
-  const row=document.createElement('tr'),de=document.createElement('td'),ja=document.createElement('td'),st=document.createElement('td'),tag=document.createElement('span'),g=status(w.id);
+  const row=document.createElement('tr'),de=document.createElement('td'),ja=document.createElement('td'),st=document.createElement('td'),tag=document.createElement('select'),g=status(w.id);
   de.className='list-de';de.lang='de';de.textContent=w.de;
   ja.className='list-ja';ja.textContent=w.ja;
-  st.className='list-status';tag.className='learning-label '+g;tag.textContent=STATUS_TEXT[g];st.append(tag);
+  st.className='list-status';tag.className='learning-label '+g;tag.setAttribute('aria-label',w.de+' の習得状況');
+  if(g==='new'){
+   const initial=document.createElement('option');initial.value='new';initial.textContent=STATUS_TEXT.new;initial.disabled=true;tag.append(initial);
+  }
+  for(const value of GRADES){const opt=document.createElement('option');opt.value=value;opt.textContent=STATUS_TEXT[value];tag.append(opt);}
+  tag.value=g;
+  tag.onchange=()=>{
+   if(!changeListStatus(w.id,tag.value))return;
+   if(!matchesListFilter(w.id,$('list-filter').value)){renderList();return;}
+   // Keep the control and scroll position when the word still matches the filter.
+   tag.className='learning-label '+status(w.id);
+   if(g==='new'&&tag.options?.[0]?.value==='new')tag.remove(0);
+  };
+  st.append(tag);
   row.append(de,ja,st);body.append(row);
  }
  $('list-count').textContent=shown.length+' / '+set.words.length+'語';
